@@ -1,0 +1,27 @@
+1
+00:00:00,250 --> 00:00:04,051
+Most of the air going into a jet engine never touches the fire.
+
+2
+00:00:04,451 --> 00:00:08,940
+This giant fan pushes it around the outside, and that makes most of the thrust.
+
+3
+00:00:09,340 --> 00:00:13,864
+The rest is squeezed by rows of spinning blades, until it is packed tight and hot.
+
+4
+00:00:14,264 --> 00:00:16,402
+Fuel burns in it without stopping.
+
+5
+00:00:16,402 --> 00:00:18,980
+The gas expands, and rushes for the exit.
+
+6
+00:00:19,381 --> 00:00:24,088
+On the way out it spins a turbine, joined by a shaft to the fan at the front.
+
+7
+00:00:24,088 --> 00:00:27,512
+So the fire drives the fan, and the fan moves the plane.

@@ -1,0 +1,8 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Your tap water may have started out looking like this."],
+ ["s_clump", "First, a chemical makes the dirt stick together, and slow paddles stir it into clumps."],
+ ["s_settle", "In a still tank the heavy clumps sink, and clearer water flows off the top."],
+ ["s_filter", "Then it trickles down through sand and gravel, which catch most of what is left."],
+ ["s_kill", "A small dose of disinfectant kills the germs you cannot see."],
+ ["s_end", "And a pump lifts it up a tower, so that gravity can push it to your tap."]],
+ "fx": [{"type": "bubbles", "from": "s_hook", "to": "end", "f0": 260, "f1": 700, "rate": 7, "gain": 0.03}, {"type": "hiss", "from": "s_hook", "to": "end", "f0": 300, "f1": 1600, "gain": 0.022}, {"type": "hum", "from": "s_clump", "to": "s_settle", "f0": 60, "gain": 0.03}, {"type": "whine", "from": "s_end", "to": "end", "f0": 120, "f1": 300, "gain": 0.03}]}

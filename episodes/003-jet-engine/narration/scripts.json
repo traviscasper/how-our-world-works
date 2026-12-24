@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Most of the air going into a jet engine never touches the fire."],
+ ["s_fan", "This giant fan pushes it around the outside, and that makes most of the thrust."],
+ ["s_squeeze", "The rest is squeezed by rows of spinning blades, until it is packed tight and hot."],
+ ["s_burn", "Fuel burns in it without stopping. The gas expands, and rushes for the exit."],
+ ["s_drive", "On the way out it spins a turbine, joined by a shaft to the fan at the front. So the fire drives the fan, and the fan moves the plane."]],
+ "fx": [{"type": "whine", "from": "s_hook", "to": "end", "f0": 260, "f1": 430, "gain": 0.022}, {"type": "hiss", "from": "s_hook", "to": "end", "f0": 200, "f1": 1800, "gain": 0.05}, {"type": "whine", "from": "s_squeeze", "to": "s_burn", "f0": 700, "f1": 1500, "gain": 0.014}, {"type": "hiss", "from": "s_burn", "to": "end", "f0": 60, "f1": 500, "gain": 0.09}]}

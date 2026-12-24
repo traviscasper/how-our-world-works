@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,416
+This lake is a giant battery, and the rain charges it.
+
+2
+00:00:03,816 --> 00:00:06,506
+Open a gate, and water drops through a long pipe.
+
+3
+00:00:06,506 --> 00:00:09,581
+The higher the lake, the harder it pushes at the bottom.
+
+4
+00:00:09,981 --> 00:00:12,992
+A ring of small gates aims that water at a wheel.
+
+5
+00:00:12,992 --> 00:00:16,742
+It spins the wheel, and leaves with most of its push used up.
+
+6
+00:00:17,142 --> 00:00:21,420
+The wheel turns a shaft, and the shaft turns magnets past copper coils.
+
+7
+00:00:21,420 --> 00:00:22,807
+That makes electricity.
+
+8
+00:00:23,207 --> 00:00:26,602
+Good turbines catch about ninety percent of the water's energy.

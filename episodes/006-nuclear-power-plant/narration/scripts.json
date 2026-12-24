@@ -1,0 +1,8 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "A nuclear plant is a very complicated way to boil water."],
+ ["s_split", "In the core, uranium atoms split. Each one throws out tiny neutrons that split more atoms, and it all makes heat."],
+ ["s_control", "Control rods soak up neutrons. Push them in, and the reaction slows down."],
+ ["s_boil", "The hot water from the core stays sealed in its own loop. It heats a second loop, and that water boils."],
+ ["s_spin", "The steam spins a turbine, which turns a generator."],
+ ["s_end", "A third loop carries the leftover heat away. The cloud from the tower is only water."]],
+ "fx": [{"type": "hum", "from": "s_hook", "to": "end", "f0": 58, "gain": 0.03}, {"type": "ticks", "from": "s_split", "to": "s_control", "rate": 16, "f0": 2400, "gain": 0.018}, {"type": "ticks", "from": "s_control", "to": "s_boil", "rate": 5, "f0": 2400, "gain": 0.015}, {"type": "bubbles", "from": "s_boil", "to": "s_spin", "d0": 1.5, "f0": 260, "f1": 900, "rate": 16, "gain": 0.035}, {"type": "whine", "from": "s_spin", "to": "end", "f0": 90, "f1": 320, "gain": 0.035}, {"type": "hiss", "from": "s_spin", "to": "end", "f0": 300, "f1": 2500, "gain": 0.035}]}

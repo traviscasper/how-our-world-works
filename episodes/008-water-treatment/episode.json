@@ -1,0 +1,8 @@
+{
+ "number": 8,
+ "title": "How a city\u2019s water treatment system works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "water-treatment.glb"
+ }
+}

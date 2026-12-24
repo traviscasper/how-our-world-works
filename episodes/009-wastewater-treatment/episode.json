@@ -1,0 +1,8 @@
+{
+ "number": 9,
+ "title": "How a wastewater treatment plant works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "wastewater-treatment.glb"
+ }
+}

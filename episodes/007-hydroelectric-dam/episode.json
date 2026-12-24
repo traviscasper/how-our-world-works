@@ -1,0 +1,8 @@
+{
+ "number": 7,
+ "title": "How a hydroelectric dam works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "hydroelectric-dam.glb"
+ }
+}

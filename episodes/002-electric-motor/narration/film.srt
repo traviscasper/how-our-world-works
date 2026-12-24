@@ -1,0 +1,67 @@
+1
+00:00:00,450 --> 00:00:03,462
+This car has no engine, and nothing in it burns.
+
+2
+00:00:03,462 --> 00:00:07,166
+The motor that drives it is about the size of a watermelon.
+
+3
+00:00:07,766 --> 00:00:09,285
+Here is the strange part.
+
+4
+00:00:09,285 --> 00:00:11,535
+Nothing touches the piece that spins.
+
+5
+00:00:12,535 --> 00:00:13,987
+Take off the end cover.
+
+6
+00:00:13,987 --> 00:00:18,030
+Around the outside, twelve coils of copper wire that never move.
+
+7
+00:00:18,030 --> 00:00:21,504
+In the middle, a steel rotor with eight magnets inside.
+
+8
+00:00:22,404 --> 00:00:25,468
+Send current through a coil, and it becomes a magnet.
+
+9
+00:00:25,468 --> 00:00:27,781
+Reverse the current, and its poles swap.
+
+10
+00:00:28,481 --> 00:00:30,812
+Now feed three sets of coils in turn.
+
+11
+00:00:30,812 --> 00:00:34,655
+The magnetism steps around the ring, and the rotor chases it.
+
+12
+00:00:35,355 --> 00:00:36,530
+It never catches up.
+
+13
+00:00:36,530 --> 00:00:40,055
+A computer tracks the rotor, and keeps the field just ahead.
+
+14
+00:00:40,755 --> 00:00:43,111
+Slow the car, and it all works backward.
+
+15
+00:00:43,111 --> 00:00:48,945
+The wheels turn the rotor, its magnets push current out through the coils, and the battery charges.
+
+16
+00:00:49,745 --> 00:00:52,586
+One moving part, pulled along by magnetism.
+
+17
+00:00:52,586 --> 00:00:54,965
+That is how an electric motor works.

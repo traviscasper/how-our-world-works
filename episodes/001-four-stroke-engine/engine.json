@@ -1,0 +1,13 @@
+{
+  "_note": "Single source of truth for the pilot engine. Millimetres and degrees. Read by Blender, the web page, the film and the QA tests. It is an original, generic 2.0 L engine, not a copy of any manufacturer's product.",
+  "bore": 86, "stroke": 86, "rod": 143, "pitch": 96, "compHeight": 30, "gasket": 1.2, "dishRadius": 30, "dishDepth": 1.6,
+  "cylX": [144, 48, -48, -144],
+  "firingOffset": [0, 540, 180, 360],
+  "firingOrder": [1, 3, 4, 2],
+  "valveAngle": 16, "valveY": 21, "valveX": 17,
+  "intakeDia": 32, "exhaustDia": 28,
+  "maxLift": 8.5, "camDuration": 240, "liftExponent": 1.6, "camBase": 19, "camDist": 119, "bucketTop": 100,
+  "intakeCentre": 110, "exhaustCentre": 610,
+  "port": [[10, null], [28, null], [62, 258], [105, 262]],
+  "crankSprocketR": 25, "camSprocketR": 50, "beltX": 216
+}

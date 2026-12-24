@@ -1,0 +1,39 @@
+1
+00:00:00,200 --> 00:00:01,920
+Nothing is touching this rotor.
+
+2
+00:00:01,920 --> 00:00:03,142
+So what makes it spin?
+
+3
+00:00:03,562 --> 00:00:06,205
+Around it are twelve coils of copper wire.
+
+4
+00:00:06,205 --> 00:00:08,535
+Current turns each one into a magnet.
+
+5
+00:00:08,955 --> 00:00:12,618
+Power them in turn, and the magnetism steps around the ring.
+
+6
+00:00:12,618 --> 00:00:14,693
+The magnets in the rotor chase it.
+
+7
+00:00:15,114 --> 00:00:16,247
+They never catch it.
+
+8
+00:00:16,247 --> 00:00:18,400
+A computer keeps the field just ahead.
+
+9
+00:00:18,820 --> 00:00:20,911
+Slow the car, and it works backward.
+
+10
+00:00:20,911 --> 00:00:24,456
+The wheels turn the rotor, and the motor charges the battery.

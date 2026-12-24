@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "A submarine dives by letting the sea in."],
+ ["s_float", "On the surface, big tanks full of air keep it light enough to float."],
+ ["s_dive", "Open the vents on top, and the air rushes out. Water pours in from below, and the boat gets heavy enough to sink."],
+ ["s_hover", "Small trim tanks fine tune its weight, until it matches the water it pushes aside. Now it can hang there."],
+ ["s_rise", "To come up, it shuts the vents and blows in compressed air. The water is forced out, and up it goes."]],
+ "fx": [{"type": "hiss", "from": "s_hook", "to": "s_dive", "f0": 200, "f1": 1500, "gain": 0.03}, {"type": "hiss", "from": "s_dive", "to": "s_hover", "d0": 0.6, "f0": 500, "f1": 5000, "gain": 0.05}, {"type": "bubbles", "from": "s_dive", "to": "s_hover", "d0": 0.8, "f0": 260, "f1": 900, "rate": 22, "gain": 0.04}, {"type": "hum", "from": "s_dive", "to": "end", "f0": 55, "gain": 0.035}, {"type": "hiss", "from": "s_rise", "to": "end", "d0": 1.4, "f0": 400, "f1": 6000, "gain": 0.05}, {"type": "bubbles", "from": "s_rise", "to": "end", "d0": 1.5, "f0": 300, "f1": 1200, "rate": 24, "gain": 0.04}]}

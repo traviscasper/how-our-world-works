@@ -1,0 +1,87 @@
+1
+00:00:00,450 --> 00:00:06,518
+At highway speed, an ordinary four-cylinder engine lights about eighty small fires every second.
+
+2
+00:00:07,018 --> 00:00:10,299
+Its whole job is to turn those fires into rotation.
+
+3
+00:00:11,199 --> 00:00:12,712
+Cut one cylinder open.
+
+4
+00:00:12,712 --> 00:00:14,775
+The piston slides up and down.
+
+5
+00:00:14,775 --> 00:00:19,040
+A connecting rod and a crankshaft turn that slide into a spin.
+
+6
+00:00:19,040 --> 00:00:20,554
+It takes four strokes.
+
+7
+00:00:21,174 --> 00:00:21,634
+Intake.
+
+8
+00:00:21,634 --> 00:00:26,037
+The piston drops, the intake valves open, and air and fuel flow in.
+
+9
+00:00:26,657 --> 00:00:27,413
+Compression.
+
+10
+00:00:27,413 --> 00:00:28,673
+Every valve is shut.
+
+11
+00:00:28,673 --> 00:00:33,084
+The rising piston squeezes the mixture to about a tenth of its volume.
+
+12
+00:00:33,704 --> 00:00:34,115
+Power.
+
+13
+00:00:34,115 --> 00:00:37,816
+A spark lights it, and hot gas drives the piston down.
+
+14
+00:00:37,816 --> 00:00:40,284
+This is the only stroke that pushes.
+
+15
+00:00:40,904 --> 00:00:41,387
+Exhaust.
+
+16
+00:00:41,387 --> 00:00:45,256
+The other valves open, and the piston sweeps the burned gas out.
+
+17
+00:00:46,006 --> 00:00:48,509
+That took two full turns of the crankshaft.
+
+18
+00:00:48,509 --> 00:00:52,236
+So four cylinders take turns, and one of them is always pushing.
+
+19
+00:00:52,986 --> 00:00:53,903
+Four strokes.
+
+20
+00:00:53,903 --> 00:00:54,609
+Two turns.
+
+21
+00:00:54,609 --> 00:00:55,244
+One push.
+
+22
+00:00:55,244 --> 00:00:57,997
+That is how a four-stroke engine works.

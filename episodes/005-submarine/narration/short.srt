@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:02,482
+A submarine dives by letting the sea in.
+
+2
+00:00:02,882 --> 00:00:06,323
+On the surface, big tanks full of air keep it light enough to float.
+
+3
+00:00:06,723 --> 00:00:09,495
+Open the vents on top, and the air rushes out.
+
+4
+00:00:09,495 --> 00:00:13,474
+Water pours in from below, and the boat gets heavy enough to sink.
+
+5
+00:00:13,874 --> 00:00:18,920
+Small trim tanks fine tune its weight, until it matches the water it pushes aside.
+
+6
+00:00:18,920 --> 00:00:20,274
+Now it can hang there.
+
+7
+00:00:20,674 --> 00:00:24,140
+To come up, it shuts the vents and blows in compressed air.
+
+8
+00:00:24,140 --> 00:00:26,490
+The water is forced out, and up it goes.

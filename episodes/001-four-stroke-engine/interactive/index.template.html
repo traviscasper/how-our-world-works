@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a four-stroke engine works</title>
+<meta name="claude:search" content="An interactive 3D cutaway of a four-cylinder, four-stroke gasoline engine with a five-minute narrated episode. You can turn the crankshaft by hand along a cycle strip, change speed, throttle and spark timing, pull the engine apart, break parts of it and solve three challenges. Grey studio look with red cut surfaces, like a museum cutaway engine model or engine simulator.">
+<style>
+/*FONTS*/
+:root{color-scheme:light;--petrol:#12303B;--ink:#0E1E26;--paper:#fff;--mist:#E3E9E7;--line:#C3CDCA;--cut:#D63A1E;--back:#AEB7B5}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}
+body{background:var(--back);color:var(--ink);font:400 16px/1.5 Overpass,'Highway Gothic','Arial Narrow',sans-serif;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) 392px;overflow:hidden}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #1C7BD4;outline-offset:2px}
+h1{font-size:clamp(23px,2vw,32px);font-weight:800;line-height:1.05;margin:0;max-width:7em}h2{font-size:24px;line-height:1.15;font-weight:800;margin:0 0 8px}h3{font-size:17px;font-weight:800;margin:22px 0 6px}p{margin:0 0 12px}
+#stage{position:relative;grid-area:1/1}#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}#over{touch-action:none;cursor:grab}#over:active{cursor:grabbing}
+#stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 35%,rgba(14,30,38,.30) 100%);z-index:1}#over{z-index:2}
+#head{position:absolute;left:22px;top:18px;z-index:3;pointer-events:none;display:flex;gap:12px;align-items:flex-start}#head svg{flex:none;width:34px;height:34px;margin-top:1px}
+#card{position:absolute;left:22px;bottom:18px;z-index:3;background:var(--paper);border-radius:6px;padding:12px 44px 12px 14px;max-width:min(330px,calc(100% - 44px));font-size:15px;line-height:1.4}#card b{display:block;font-size:17px}#card button{position:absolute;right:2px;top:2px;width:44px;height:44px;border:0;background:none;font-size:22px;line-height:1}
+#reset{position:absolute;right:16px;top:16px;z-index:3;background:var(--paper);border:0;border-radius:6px;min-height:44px;padding:0 14px;font-weight:600}
+#load{position:absolute;inset:0;z-index:5;display:grid;place-content:center;font-weight:600;font-size:18px;text-align:center}
+[hidden]{display:none!important}
+#strip{grid-area:2/1;background:var(--petrol);display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch}
+#run{width:76px;border:0;background:var(--cut);color:#fff;display:grid;place-items:center}#run svg{width:30px;height:30px;fill:#fff}
+#cyc{width:100%;height:132px;display:block;touch-action:none;cursor:ew-resize}
+aside{grid-area:1/2/3/3;background:var(--paper);display:flex;flex-direction:column}
+nav{display:grid;grid-template-columns:repeat(3,1fr);background:var(--petrol);flex:none}nav button{border:0;background:none;color:#fff;min-height:56px;font-weight:600}nav button[aria-selected=true]{background:var(--paper);color:var(--ink);font-weight:800}
+.pane{overflow-y:auto;padding:20px 22px 28px;flex:1}
+.big{width:100%;min-height:52px;border:0;border-radius:6px;background:var(--cut);color:#fff;font-weight:800;font-size:18px}.plain{min-height:44px;border:2px solid var(--petrol);background:none;border-radius:6px;font-weight:600;padding:0 14px}
+#chaps{list-style:none;margin:14px 0 0;padding:0}#chaps button{width:100%;border:0;border-top:1px solid var(--line);background:none;text-align:left;min-height:50px;padding:6px 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;font-weight:600}#chaps small{font-weight:400;font-size:14px;color:#42545c}#chaps [aria-current=true] span{font-weight:800;color:var(--cut)}
+#now{background:var(--mist);border-radius:6px;padding:16px;margin:14px 0}#now p{color:#56666d}#now p.on{color:var(--ink);font-weight:600}#now p:last-child{margin:0}
+.bar{display:flex;gap:8px}.bar .big{flex:1}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:2px solid var(--petrol);border-radius:6px;overflow:hidden}.seg button{border:0;background:none;min-height:44px;font-weight:600;padding:0 4px}.seg button+button{border-left:2px solid var(--petrol)}.seg [aria-pressed=true]{background:var(--petrol);color:#fff}
+label.r{display:grid;grid-template-columns:1fr auto;margin-top:14px;font-weight:600}label.r output{font-weight:800}label.r input{grid-column:1/3;width:100%;height:32px;margin:0;accent-color:var(--cut)}
+.meters{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border-block:2px solid var(--line);margin:18px 0 0}.meters div{background:#fff;padding:10px 0 8px}.meters div:nth-child(even){padding-left:14px}.meters b{display:block;font-size:27px;font-weight:800;line-height:1.1}.meters span{font-size:14px;color:#42545c}
+.f{display:grid;gap:6px}.f button{border:2px solid var(--line);background:none;border-radius:6px;min-height:44px;text-align:left;padding:8px 12px;font-weight:600}.f [aria-pressed=true]{border-color:var(--cut);background:#fdeeea}
+#fnote,.note{background:var(--mist);border-radius:6px;padding:12px 14px;margin-top:10px;font-size:15px;line-height:1.45}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600}.chk input{width:22px;height:22px;accent-color:var(--cut)}
+.task{border-top:2px solid var(--petrol);padding:16px 0 18px}.task h3{margin-top:0}.task .res{font-weight:600;margin:10px 0 0}.ok{color:#0b6b3a}.no{color:#a82a12}
+details{margin-top:20px;border-top:1px solid var(--line);padding-top:12px;font-size:15px}summary{font-weight:600;min-height:32px;cursor:pointer}
+@media(max-width:899px){body{grid-template:minmax(0,50%) auto minmax(0,1fr)/minmax(0,1fr)}#strip{grid-area:2/1}aside{grid-area:3/1}#cyc{height:96px}#run{width:60px}nav button{min-height:46px}h1{font-size:18px;max-width:none}#head{left:14px;top:12px;gap:9px}#head svg{width:20px;height:20px;margin-top:-1px}#reset{top:42px!important}#card{left:12px;bottom:12px;font-size:14px}#reset{right:10px;top:10px}.pane{padding:16px 16px 28px}}
+@media(max-width:899px) and (orientation:landscape){body{grid-template:minmax(0,1fr) auto/minmax(0,1fr) 300px}aside{grid-area:1/2/3/3}#cyc{height:84px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<main id="stage"><canvas id="gl"></canvas><canvas id="over" tabindex="0" aria-label="3D engine. Drag to rotate, pinch or scroll to zoom, tap a part to identify it."></canvas>
+<div id="head"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0 0V-10A10 10 0 1 0 10 0Z" fill="#12303B"/><path d="M0-10h2V0H0zM0-2h10V0H0z" fill="#D63A1E"/></svg><h1>How a four-stroke engine works</h1></div>
+<button id="reset" hidden>Reset view</button><div id="card" hidden aria-live="polite"><b></b><span></span><button aria-label="Close">×</button></div><div id="load">Assembling the engine…</div></main>
+<div id="strip"><button id="run" aria-label="Pause"></button><canvas id="cyc" tabindex="0" role="slider" aria-label="Crank angle through one four-stroke cycle" aria-valuemin="0" aria-valuemax="720"></canvas></div>
+<aside><nav role="tablist"><button role="tab" data-tab="episode">Episode</button><button role="tab" data-tab="explore">Explore</button><button role="tab" data-tab="challenge">Challenges</button></nav>
+<section class="pane" id="episode"><h2>Watch it, guided</h2><p>A five-minute narrated tour. Turn the engine while it plays.</p><div class="bar"><button class="big" id="play">Play the episode</button><button class="plain" id="mute" aria-pressed="false">Mute</button></div><div id="now" hidden aria-live="off"></div><ol id="chaps"></ol></section>
+<section class="pane" id="explore" hidden><div class="seg" id="views" role="group" aria-label="View"><button data-v="front">One cylinder</button><button data-v="side">All four</button><button data-v="full">Outside</button></div>
+<label class="r" id="exl">Pull apart<output></output><input type="range" id="ex" min="0" max="100" value="0"></label>
+<label class="r">Engine speed<output></output><input type="range" id="rpm" min="800" max="6500" step="50" value="2400"></label><label class="r">Slow motion<output></output><input type="range" id="slow" min="0" max="100" value="45"></label><label class="r">Throttle<output></output><input type="range" id="thr" min="5" max="100" value="100"></label><label class="r">Spark timing<output></output><input type="range" id="spk" min="0" max="60" value="24"></label>
+<div class="meters" id="meters"></div>
+<h3>Break something</h3><div class="f" id="faults"></div><div id="fnote" hidden aria-live="polite"></div>
+<h3>Show</h3><label class="chk"><input type="checkbox" id="lab" checked>Part labels</label><label class="chk"><input type="checkbox" id="gas" checked>Gas and flow</label>
+<details><summary>How accurate is this?</summary><p>The motion is exact for this engine: bore and stroke 86 mm, connecting rod 143 mm, compression 10.5 to 1, 2.0 litres. The cam lobes are cut from the valve lift curve, so they really do touch the valve buckets.</p><p>Pressure, temperature and torque come from a simplified one-zone combustion model. Its numbers sit in the normal range for an engine of this type, but it is a teaching model, not a measurement. It does not model knock, which limits spark timing in real engines.</p><p>Air and fuel dots are symbols. By weight there is about 14.7 times as much air as gasoline.</p><p>The engine is an original, generic design, not a copy of a real product.</p></details></section>
+<section class="pane" id="challenge" hidden><h2>Three things to try</h2>
+<div class="task"><h3>Catch the spark</h3><p>Drag the strip until cylinder 1 is where the spark plug should fire. The marker is hidden.</p><button class="plain" id="c1s">Start</button> <button class="plain" id="c1c" hidden>Check</button><p class="res" id="c1r" aria-live="polite"></p></div>
+<div class="task"><h3>Tune for torque</h3><p>At 3,000 rpm and full throttle the spark is firing too late. Move it until torque is within 1% of the best this engine can do.</p><button class="plain" id="c2s">Start</button><div id="c2" hidden><label class="r">Spark timing<output></output><input type="range" id="c2i" min="0" max="60" value="4"></label><p><b id="c2t" style="font-size:27px;font-weight:800"></b></p><button class="plain" id="c2c">Check</button></div><p class="res" id="c2r" aria-live="polite"></p></div>
+<div class="task"><h3>Find the fault</h3><p>Something is wrong with cylinder 1. Watch the gas, the spark and the pressure trace, then decide.</p><button class="plain" id="c3s">Break it</button><div class="f" id="c3" hidden style="margin-top:12px"></div><p class="res" id="c3r" aria-live="polite"></p></div></section></aside>
+<script>/*APP*/</script></body></html>

@@ -1,0 +1,23 @@
+1
+00:00:00,250 --> 00:00:02,832
+Your tap water may have started out looking like this.
+
+2
+00:00:03,231 --> 00:00:08,023
+First, a chemical makes the dirt stick together, and slow paddles stir it into clumps.
+
+3
+00:00:08,424 --> 00:00:12,634
+In a still tank the heavy clumps sink, and clearer water flows off the top.
+
+4
+00:00:13,033 --> 00:00:17,262
+Then it trickles down through sand and gravel, which catch most of what is left.
+
+5
+00:00:17,663 --> 00:00:21,340
+A small dose of disinfectant kills the germs you cannot see.
+
+6
+00:00:21,740 --> 00:00:25,570
+And a pump lifts it up a tower, so that gravity can push it to your tap.

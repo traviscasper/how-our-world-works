@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 3.621,
+  "s_split": 7.294,
+  "s_control": 4.724,
+  "s_boil": 5.836,
+  "s_spin": 3.043,
+  "s_end": 5.041
+ },
+ "episode": {}
+}

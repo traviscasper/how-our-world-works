@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "A helicopter can hang perfectly still in the air, because its wings are the part that moves."],
+ ["s_up", "Each blade is a wing. Raise this plate, and every blade tilts to a steeper angle. More lift, so it climbs."],
+ ["s_fwd", "Tilt the plate instead, and each blade changes its angle as it goes around. The rotor dips at the front, and pulls the helicopter forward."],
+ ["s_tail", "But turning the rotor one way pushes the body the other way. This small rotor pushes back."],
+ ["s_end", "Without it, the whole machine would spin."]],
+ "fx": [{"type": "chop", "from": "s_hook", "to": "end", "f0": 9, "gain": 0.12}, {"type": "whine", "from": "s_hook", "to": "end", "f0": 330, "gain": 0.010}, {"type": "hiss", "from": "s_up", "to": "s_fwd", "d0": 3, "f0": 200, "f1": 1200, "gain": 0.04}, {"type": "whine", "from": "s_tail", "to": "end", "f0": 520, "gain": 0.012}]}

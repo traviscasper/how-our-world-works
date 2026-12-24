@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:05,245
+A helicopter can hang perfectly still in the air, because its wings are the part that moves.
+
+2
+00:00:05,645 --> 00:00:07,011
+Each blade is a wing.
+
+3
+00:00:07,011 --> 00:00:10,849
+Raise this plate, and every blade tilts to a steeper angle.
+
+4
+00:00:10,849 --> 00:00:12,411
+More lift, so it climbs.
+
+5
+00:00:12,811 --> 00:00:17,483
+Tilt the plate instead, and each blade changes its angle as it goes around.
+
+6
+00:00:17,483 --> 00:00:21,347
+The rotor dips at the front, and pulls the helicopter forward.
+
+7
+00:00:21,747 --> 00:00:25,313
+But turning the rotor one way pushes the body the other way.
+
+8
+00:00:25,313 --> 00:00:27,037
+This small rotor pushes back.
+
+9
+00:00:27,437 --> 00:00:29,311
+Without it, the whole machine would spin.

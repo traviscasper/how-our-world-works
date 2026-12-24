@@ -1,0 +1,12 @@
+{
+ "number": 1,
+ "title": "How a four-stroke engine works",
+ "spec": "engine.json",
+ "models": {
+  "engine": "four-stroke-engine.glb",
+  "car": "generic-hatchback.glb"
+ },
+ "data": {
+  "belt": "model/belt.json"
+ }
+}

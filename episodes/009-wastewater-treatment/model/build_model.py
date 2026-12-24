@@ -1,0 +1,21 @@
+"""Wastewater plant as cut-open stages in a row along +Y. Not to scale."""
+import sys, os; H = os.path.dirname(os.path.abspath(__file__)); R0 = os.path.join(H, '../../..'); sys.path.insert(0, os.path.join(R0, 'pipeline'))
+from blender_kit import *
+reset()
+basin('tank_screen', -110, 100, h=110); water('water_screen', [(-101, 0), (91, 0), (91, 74), (-101, 74)]); pipe('sewer', [(-30, -260, 60), (-30, -180, 60), (-30, -104, 60)], 24, 'concrete')
+bars = [];
+for i in range(12): b = box('b', (-77+9*i, -74+9*i), (-1.5, 1.5), (0, 128), 'steel', .5); b.data.transform(Matrix.Rotation(math.radians(18), 4, 'X') if False else Matrix.Rotation(math.radians(-18), 4, 'X')); bars.append(b)
+join('screen', bars).location = (0, -10, 0); join('rake', [box('r', (-80, 26), (-9, -2), (-3, 3), 'gold', .8)]+[box('rt', (-72+9*i, -69+9*i), (-9, 3), (-1.5, 1.5), 'gold') for i in range(11)]).location = (0, -10, 0); box('skip', (-70, 20), (40, 90), (112, 146), 'painted', 2)
+def clarifier(n, y, col):
+    R = 105; t = lathe('t', [(0, -48), (18, -48), (30, -30), (R, -8), (R, 118), (R+9, 118), (R+9, -20), (30, -42), (18, -60), (0, -60)], 'concrete', 96); section(t, x=(16, 900)); bpy.data.objects.remove(bpy.data.objects['t_full']); o = bpy.data.objects['t_cut']; o.name = f'clar_{n}'; o.location = (-20, y, 0)
+    w = lathe('w', [(0, -47), (17, -47), (29, -29), (R-.5, -7.5), (R-.5, 100), (0, 100)], 'water', 96); boolean(w, box('c', (15.5, 900), (-900, 900), (-900, 900), 'water')); w.name = f'cwater_{n}'; w.location = (-20, y, 0)
+    s = lathe('s', [(0, -46.5), (16.6, -46.5), (28.6, -28.6), (R-1, -7), (R-1, 0), (30, -14), (0, -26)], 'mud', 96); boolean(s, box('c', (15.8, 900), (-900, 900), (-900, 900), 'mud')); s.name = f'sludge_{n}'; s.location = (-20, y, 0)
+    arm = [cyl('s', 4, -30, 150, 'steel')]+[box('a', (0, 98), (-2, 2), (4, 9), 'forged', .8)]+[box('b', (18+13*k, 20+13*k), (-7, 7), (-14+1.5*k, 6), 'forged') for k in range(6)]+[box('br', (-104, 0), (-3, 3), (4, 9), 'forged', .8)]+[box('b2', (-20-13*k, -18-13*k), (-7, 7), (-14+1.5*k, 6), 'forged') for k in range(6)]; join(f'scraper_{n}', arm).location = (-20, y, 0)
+    join(f'bridge_{n}', [box('d', (-6, 6), (-112, 112), (128, 133), 'painted', 1), cyl('m', 12, 133, 156, 'painted', bevel=3), lathe('fw', [(24, 60), (26, 60), (26, 122), (24, 122), (24, 60)], 'machined', 64)]+[box('p', (-6, 6), sorted((q*106, q*112)), (112, 130), 'painted') for q in (-1, 1)]).location = (-20, y, 0)
+clarifier('1', 240, 0)
+basin('tank_air', 375, 605); water('water_air', [(384, 0), (596, 0), (596, 122), (384, 122)]); join('diffusers', [cyl('d', 3.4, 390, 590, 'machined', 'Y', c=(x, 9), n=20) for x in (-60, -30, 0)]+[cyl('dd', 9, 12, 16, 'white', c=(x, y), n=28) for x in (-60, -30, 0) for y in range(404, 590, 29)]); pipe('airpipe', bezier([(-60, 384, 230), (-60, 384, 150), (-60, 392, 60), (-60, 392, 9)], 12), 5, 'accent'); join('blower', [turn('v', [(8, -12), (28, -10), (28, 10), (8, 12), (8, -12)], 'accent'), cyl('m', 15, -60, -12, 'painted', 'X', bevel=3), box('bs', (-60, 14), (-30, 30), (-42, -30), 'dark_steel', 1)]).location = (-40, 420, 240); box('blower_deck', (-90, -20), (380, 470), (188, 196), 'painted', 1)
+clarifier('2', 740, 0)
+for a, b, z, n in ((98, 136, 60, 'a'), (352, 380, 96, 'b'), (600, 628, 96, 'c')): pipe('link_'+n, [(-30, a, z), (-30, (a+b)/2, z), (-30, b, z)], 8)
+rv = box('bank', (-160, 30), (870, 1160), (-40, 40), 'grass', 6); boolean(rv, prism('rc', [(920, 60), (950, -10), (1120, -10), (1170, 60)], -300, 100, 'sand')); boolean(rv, box('c', (24, 200), (0, 2000), (-200, 200), 'mud')); rv.name = 'bank'; water('river', [(933, 24), (950, -9), (1120, -9), (1160, 24)], -158, 24); pipe('outfall', bezier([(-30, 852, 92), (-30, 890, 92), (-30, 900, 64), (-30, 940, 34)], 16), 10, 'concrete')
+dg = lathe('digester', [(0, -8), (70, -8), (70, 120), (74, 124), (60, 150), (34, 168), (0, 174)], 'painted', 72); dg.location = (-150, 500, 0) if False else (-190, 740, 0); fl = lathe('gas_flame', [(0, 0), (6, 6), (8, 16), (5, 28), (0, 40)], 'lamp', 24); pipe('flare', [(-190, 740, 170), (-190, 740, 200), (-190, 740, 222)], 3.5, 'steel', up=(0, 1, 0)); fl.location = (-190, 740, 222)
+export(os.path.join(R0, 'assets/models/wastewater-treatment.glb')); print('ok', os.path.getsize(os.path.join(R0, 'assets/models/wastewater-treatment.glb'))//1024, 'KB')

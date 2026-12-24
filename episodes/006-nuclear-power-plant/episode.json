@@ -1,0 +1,8 @@
+{
+ "number": 6,
+ "title": "How a nuclear power plant works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "nuclear-power-plant.glb"
+ }
+}

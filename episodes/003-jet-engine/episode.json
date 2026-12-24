@@ -1,0 +1,8 @@
+{
+ "number": 3,
+ "title": "How a jet engine works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "jet-engine.glb"
+ }
+}

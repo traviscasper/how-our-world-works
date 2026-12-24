@@ -1,0 +1,9 @@
+{
+ "number": 2,
+ "title": "How an electric motor works",
+ "spec": "spec.json",
+ "models": {
+  "motor": "electric-motor.glb", "car": "generic-hatchback.glb"
+ },
+ "data": {}
+}

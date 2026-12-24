@@ -1,0 +1,8 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Everything you flush ends up feeding something alive."],
+ ["s_screen", "First, metal bars catch the rags and trash."],
+ ["s_settle", "In a quiet tank the heavy solids sink, and a slow scraper gathers them up."],
+ ["s_feed", "Then comes the clever part. Air bubbles keep billions of bacteria alive, and they eat the waste still dissolved in the water."],
+ ["s_clean", "Well fed, the bacteria clump together and sink. Many are sent back to eat again."],
+ ["s_end", "The clean water is disinfected, and goes back to the river."]],
+ "fx": [{"type": "bubbles", "from": "s_hook", "to": "s_feed", "f0": 160, "f1": 420, "rate": 5, "gain": 0.03}, {"type": "hiss", "from": "s_hook", "to": "end", "f0": 200, "f1": 1200, "gain": 0.025}, {"type": "bubbles", "from": "s_feed", "to": "s_clean", "f0": 380, "f1": 1300, "rate": 17, "gain": 0.035}, {"type": "whine", "from": "s_feed", "to": "s_clean", "f0": 190, "gain": 0.018}, {"type": "hiss", "from": "s_end", "to": "end", "f0": 500, "f1": 3000, "gain": 0.04}]}

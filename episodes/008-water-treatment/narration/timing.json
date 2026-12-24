@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 2.582,
+  "s_clump": 4.792,
+  "s_settle": 4.21,
+  "s_filter": 4.229,
+  "s_kill": 3.677,
+  "s_end": 3.83
+ },
+ "episode": {}
+}

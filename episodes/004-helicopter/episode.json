@@ -1,0 +1,8 @@
+{
+ "number": 4,
+ "title": "How a helicopter flies",
+ "spec": "spec.json",
+ "models": {
+  "machine": "helicopter.glb"
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "_note": "Single source of truth for the electric motor episode. Millimetres and degrees. An original, generic 12-slot 8-pole interior-magnet traction motor with a two-stage reduction gear.",
+  "slots": 12, "poles": 8, "statorOD": 230, "bore": 140, "gap": 1, "stack": 120, "toothW": 20, "shoeT": 5, "slotOpen": 5, "yokeT": 14,
+  "magnetW": 36, "magnetT": 6, "magnetR": 57, "shaftR": 20, "housingR": 130,
+  "gears": {"m1": 3, "z1": 20, "z2": 60, "m2": 4, "z3": 16, "z4": 48, "mid": [-96, -72], "out": [-223, -88], "x1": -105, "x2": -138},
+  "elec": {"lambda": 0.068, "Ld": 0.00010, "Lq": 0.00023, "R": 0.012, "Imax": 480, "Vdc": 360, "kFe": 1.3, "kMech": 0.0000012}
+}

@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:03,871
+A nuclear plant is a very complicated way to boil water.
+
+2
+00:00:04,271 --> 00:00:06,420
+In the core, uranium atoms split.
+
+3
+00:00:06,420 --> 00:00:11,565
+Each one throws out tiny neutrons that split more atoms, and it all makes heat.
+
+4
+00:00:11,965 --> 00:00:13,933
+Control rods soak up neutrons.
+
+5
+00:00:13,933 --> 00:00:16,689
+Push them in, and the reaction slows down.
+
+6
+00:00:17,089 --> 00:00:20,350
+The hot water from the core stays sealed in its own loop.
+
+7
+00:00:20,350 --> 00:00:22,924
+It heats a second loop, and that water boils.
+
+8
+00:00:23,325 --> 00:00:26,368
+The steam spins a turbine, which turns a generator.
+
+9
+00:00:26,768 --> 00:00:29,440
+A third loop carries the leftover heat away.
+
+10
+00:00:29,440 --> 00:00:31,809
+The cloud from the tower is only water.

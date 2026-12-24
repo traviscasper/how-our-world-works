@@ -1,0 +1,17 @@
+// Frame-by-frame renderer for the film and the Short. window.setup(kind) then window.frame(i) -> JPEG data URL.
+import * as THREE from 'three'; import A from '../../../build/assets.js'; import timing from '../narration/timing.json'; import scripts from '../narration/scripts.json';
+import { makeStage, applyCam, clamp01 } from '../../../kit/stage.js'; import { makeMotor } from '../../../kit/motor-core.js'; import { MotorView, drawWaves } from '../../../kit/motor-view.js'; import { setupCar, makeRoad, poseRoad, followKey } from '../../../kit/car.js'; import { drawCallouts } from '../../../kit/callouts.js'; import { drawEndCard, drawShortPanel, vignette } from '../../../kit/overlay.js'; import { loadModel, loadFonts } from '../../../kit/load.js'; import * as D from './director.js';
+const tok = A.tokens; let S, V, car, M, W, H, out, ctx, kind, cues, road;
+window.setup = async (k, scale = 1) => {
+  kind = k;[W, H] = (k === 'short' ? [1080, 1920] : [1920, 1080]).map(v => Math.round(v * scale)); const gl = document.createElement('canvas'); S = makeStage(gl, tok, { shadow: 1536, preserve: true }); S.renderer.setPixelRatio(1); S.renderer.setSize(W, H, false); S.camera.aspect = W / H; await loadFonts(A.fonts); M = makeMotor(A.spec);
+  V = new MotorView(await loadModel(A.motor), M, tok); S.scene.add(V.group); car = setupCar(await loadModel(A.car), tok, [-1.25, -.88, 2.23]); S.scene.add(car.group); road = makeRoad(); S.scene.add(road); out = document.createElement('canvas'); out.width = W; out.height = H; ctx = out.getContext('2d');
+  cues = k === 'short' ? D.cueSheet(timing.short, scripts.short.map(x => x[0]), .2, D.SHORT_GAPS) : D.cueSheet(timing.film, scripts.film.map(x => x[0]), .45, D.FILM_GAPS); const total = k === 'short' ? cues.total + .9 : 60; return { cues, frames: Math.round(total * 30), total };
+};
+window.frame = (i, q = .93) => {
+  const t = i / 30, short = kind === 'short', s = (short ? D.short : D.film)(t, cues), u = H / (short ? 1920 : 1080); poseRoad(S, car, road, s); S.floor.position.y = s.floor; V.update({ ...s, time: t }); followKey(S, s.cam.az); applyCam(S.camera, s.cam); S.camera.setViewOffset(W, H, -(s.shift || 0) * W * .2, short ? 0 : s.strip * H * .062, W, H); S.renderer.render(S.scene, S.camera); ctx.globalAlpha = 1; ctx.drawImage(S.renderer.domElement, 0, 0); vignette(ctx, W, H);
+  drawCallouts(ctx, W, H, S.camera, s.labels.map(l => ({ ...l, pos: V.anchor(l.name) })), { size: 30 * u * (short ? 1.35 : 1), ink: tok.studio.ink, left: W * (short ? .02 : .1), right: W * (short ? .02 : .1), top: H * (short ? .26 : .04), bottom: H * (short ? .28 : .2) });
+  if (!short) { const h = 172 * u, m = 60 * u; if (s.strip > 0) drawWaves(ctx, m, H - (h + 44 * u) * s.strip, W - 2 * m, h, M, s.sol, s.theta, tok, { size: 26 * u }); if (s.title) { ctx.globalAlpha = 1; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = tok.studio.ink; ctx.font = `800 ${84 * u}px Overpass`; s.title[0].split('|').forEach((l, j) => ctx.fillText(l, 100 * u, (160 + 86 * j) * u)); ctx.font = `600 ${34 * u}px Overpass`; ctx.fillText(s.title[1], 104 * u, 306 * u); } if (s.card > 0) drawEndCard(ctx, u, s.card, tok, 'The electric motor'); }
+  else { drawShortPanel(ctx, W, u, t, cues, scripts.short, tok); if (s.strip > 0) { ctx.globalAlpha = s.strip; drawWaves(ctx, W * .05, H * .735, W * .82, 210 * u, M, s.sol, s.theta, tok, { size: 29 * u }); ctx.globalAlpha = 1; } }
+  return out.toDataURL('image/jpeg', q);
+};
+import { bakeScene } from '../../../kit/bake.js'; window.bake = i => { window.frame(i, .1); return bakeScene(S, V, car); };

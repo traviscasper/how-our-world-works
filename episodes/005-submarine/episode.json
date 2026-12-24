@@ -1,0 +1,8 @@
+{
+ "number": 5,
+ "title": "How a submarine dives and surfaces",
+ "spec": "spec.json",
+ "models": {
+  "machine": "submarine.glb"
+ }
+}

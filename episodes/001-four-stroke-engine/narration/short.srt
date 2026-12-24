@@ -1,0 +1,55 @@
+1
+00:00:00,250 --> 00:00:03,295
+Your car engine lights about eighty fires a second.
+
+2
+00:00:03,295 --> 00:00:05,625
+Here is one of them, slowed right down.
+
+3
+00:00:05,975 --> 00:00:06,413
+Intake.
+
+4
+00:00:06,413 --> 00:00:09,104
+The piston drops, and air and fuel flow in.
+
+5
+00:00:09,484 --> 00:00:10,170
+Compression.
+
+6
+00:00:10,170 --> 00:00:14,636
+The valves shut, and the mixture gets squeezed to about a tenth of its volume.
+
+7
+00:00:15,016 --> 00:00:15,433
+Power.
+
+8
+00:00:15,433 --> 00:00:16,686
+A spark lights it.
+
+9
+00:00:16,686 --> 00:00:18,843
+Hot gas drives the piston down.
+
+10
+00:00:18,843 --> 00:00:21,348
+This is the only stroke that pushes.
+
+11
+00:00:21,729 --> 00:00:22,216
+Exhaust.
+
+12
+00:00:22,216 --> 00:00:24,469
+The piston sweeps the burned gas out.
+
+13
+00:00:24,919 --> 00:00:27,277
+Two turns of the crankshaft, one push.
+
+14
+00:00:27,277 --> 00:00:30,753
+So four cylinders take turns, and one is always pushing.

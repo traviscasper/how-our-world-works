@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "This lake is a giant battery, and the rain charges it."],
+ ["s_drop", "Open a gate, and water drops through a long pipe. The higher the lake, the harder it pushes at the bottom."],
+ ["s_spin", "A ring of small gates aims that water at a wheel. It spins the wheel, and leaves with most of its push used up."],
+ ["s_power", "The wheel turns a shaft, and the shaft turns magnets past copper coils. That makes electricity."],
+ ["s_end", "Good turbines catch about ninety percent of the water's energy."]],
+ "fx": [{"type": "hiss", "from": "s_hook", "to": "end", "f0": 120, "f1": 900, "gain": 0.045}, {"type": "hiss", "from": "s_drop", "to": "s_power", "d0": 1, "f0": 300, "f1": 2600, "gain": 0.055}, {"type": "whine", "from": "s_spin", "to": "end", "f0": 70, "f1": 190, "gain": 0.035}, {"type": "hum", "from": "s_power", "to": "end", "f0": 60, "gain": 0.04}]}

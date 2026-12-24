@@ -1,0 +1,11 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 3.166,
+  "s_drop": 5.765,
+  "s_spin": 6.761,
+  "s_power": 5.665,
+  "s_end": 3.395
+ },
+ "episode": {}
+}
