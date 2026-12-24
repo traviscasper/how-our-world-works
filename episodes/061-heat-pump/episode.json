@@ -1,0 +1,8 @@
+{
+ "number": 61,
+ "title": "How a heat pump finds warmth in cold air",
+ "spec": "spec.json",
+ "models": {
+  "machine": "heat-pump.glb"
+ }
+}

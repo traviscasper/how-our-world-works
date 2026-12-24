@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:03,973
+On the Moon, the best building material may be the dust under your feet.
+
+2
+00:00:04,373 --> 00:00:09,471
+There is no air, no shield from radiation, and tiny rocks keep falling from space.
+
+3
+00:00:09,871 --> 00:00:11,885
+So one plan starts with a balloon.
+
+4
+00:00:11,885 --> 00:00:15,380
+A tough, airtight shelter, brought from Earth and blown up.
+
+5
+00:00:15,780 --> 00:00:20,317
+Then robots scoop up moon dust, and print it over the top, one layer at a time.
+
+6
+00:00:20,717 --> 00:00:23,155
+A thick shell could block much of the danger.
+
+7
+00:00:23,155 --> 00:00:25,161
+And nobody has to ship it from Earth.
+
+8
+00:00:25,561 --> 00:00:26,845
+This is still a plan.
+
+9
+00:00:26,845 --> 00:00:31,310
+So far, test blocks have only been printed on Earth, with fake moon dust.

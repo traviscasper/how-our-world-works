@@ -1,0 +1,8 @@
+{
+ "number": 64,
+ "title": "How a wind turbine turns to face the wind",
+ "spec": "spec.json",
+ "models": {
+  "machine": "wind-turbine.glb"
+ }
+}

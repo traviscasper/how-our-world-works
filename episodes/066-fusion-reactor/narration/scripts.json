@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Ten times hotter than the center of the Sun. That is what this machine tries to hold."
+  ],
+  [
+   "s_wall",
+   "No solid wall could survive touching it. So the trick is to never let it touch."
+  ],
+  [
+   "s_plasma",
+   "At that heat, gas becomes plasma, made of charged particles. And charged particles follow magnetic fields."
+  ],
+  [
+   "s_coils",
+   "Rings of magnets bend the field into a loop, with a twist. The plasma races around inside it."
+  ],
+  [
+   "s_fuse",
+   "Some particles slam together and fuse. Out flies a neutron, carrying most of the energy."
+  ],
+  [
+   "s_now",
+   "Someday, that heat could make electricity. So far, there are only experiments, and no working power plant."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 55,
+   "f1": 110,
+   "gain": 0.08
+  },
+  {
+   "type": "hiss",
+   "from": "s_plasma",
+   "to": "s_now",
+   "d0": 0,
+   "d1": 0,
+   "f0": 600,
+   "f1": 2600,
+   "gain": 0.03
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "number": 66,
+ "title": "How a fusion reactor would hold something hotter than the Sun",
+ "spec": "spec.json",
+ "models": {
+  "machine": "fusion-reactor.glb"
+ }
+}

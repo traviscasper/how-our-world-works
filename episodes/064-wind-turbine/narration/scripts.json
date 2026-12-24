@@ -1,0 +1,67 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "The wind keeps changing direction, so the whole top of this tower has to turn and follow it."
+  ],
+  [
+   "s_vane",
+   "A small vane on the roof feels where the wind is coming from, and tells the computer."
+  ],
+  [
+   "s_yaw",
+   "Then motors push small gears around one giant ring, and everything up here swings slowly into the wind."
+  ],
+  [
+   "s_gear",
+   "The blades turn only eight to twenty times a minute. Gears speed that up to a thousand or more for the generator."
+  ],
+  [
+   "s_pitch",
+   "And when the wind gets too strong, each blade twists edge on, and the wind slips right past."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hiss",
+   "from": "s_hook",
+   "to": "end",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 150,
+   "f1": 900,
+   "gain": 0.05
+  },
+  {
+   "type": "whine",
+   "from": "s_yaw",
+   "to": "s_gear",
+   "d0": 1,
+   "d1": -0.3,
+   "f0": 120,
+   "f1": 120,
+   "gain": 0.04
+  },
+  {
+   "type": "whine",
+   "from": "s_gear",
+   "to": "s_pitch",
+   "d0": 2.5,
+   "d1": 0,
+   "f0": 260,
+   "f1": 420,
+   "gain": 0.025
+  },
+  {
+   "type": "chop",
+   "from": "s_hook",
+   "to": "s_vane",
+   "d0": 0,
+   "d1": 0,
+   "f0": 1.1,
+   "gain": 0.08
+  }
+ ]
+}

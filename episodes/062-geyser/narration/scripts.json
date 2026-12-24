@@ -1,0 +1,64 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "A geyser is just a plumbing problem."
+  ],
+  [
+   "s_heat",
+   "Water seeps deep underground and meets hot rock. Down there, it gets far hotter than boiling, but it does not boil."
+  ],
+  [
+   "s_press",
+   "The weight of all the water above squeezes it. And squeezed water needs more heat to boil."
+  ],
+  [
+   "s_trap",
+   "Then steam bubbles jam in a narrow spot, and push a little water out of the top."
+  ],
+  [
+   "s_flash",
+   "Now there is less weight pressing down. The deep water is suddenly too hot to stay liquid. It flashes to steam, and throws everything above it into the sky."
+  ],
+  [
+   "s_again",
+   "The pipe empties, goes quiet, and starts to refill."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "bubbles",
+   "from": "s_heat",
+   "to": "s_flash",
+   "d0": 0,
+   "d1": 0,
+   "f0": 80,
+   "f1": 260,
+   "rate": 9,
+   "gain": 0.08
+  },
+  {
+   "type": "hiss",
+   "from": "s_flash",
+   "to": "s_again",
+   "d0": 2.0,
+   "d1": 1.6,
+   "f0": 300,
+   "f1": 3200,
+   "gain": 0.13
+  },
+  {
+   "type": "bubbles",
+   "from": "s_again",
+   "to": "end",
+   "d0": 1.4,
+   "d1": 0,
+   "f0": 100,
+   "f1": 240,
+   "rate": 5,
+   "gain": 0.06
+  }
+ ]
+}

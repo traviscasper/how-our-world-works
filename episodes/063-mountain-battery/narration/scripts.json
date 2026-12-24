@@ -1,0 +1,61 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This mountain is a battery."
+  ],
+  [
+   "s_up",
+   "When there is extra power, pumps push water from a low lake, up to a high one."
+  ],
+  [
+   "s_hold",
+   "Then it just waits. Lifted water is stored energy."
+  ],
+  [
+   "s_down",
+   "When people need power, the gates open. The water rushes down, and spins the same machine the other way."
+  ],
+  [
+   "s_loss",
+   "You get back about eighty percent. The rest is lost along the way, mostly as friction and heat."
+  ],
+  [
+   "s_size",
+   "The idea is more than a century old. And in the United States, it still holds most of the energy stored for the grid."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_up",
+   "to": "s_hold",
+   "d0": 0,
+   "d1": 0,
+   "f0": 80,
+   "f1": 120,
+   "gain": 0.08
+  },
+  {
+   "type": "hiss",
+   "from": "s_down",
+   "to": "s_loss",
+   "d0": 2,
+   "d1": 0,
+   "f0": 200,
+   "f1": 2200,
+   "gain": 0.07
+  },
+  {
+   "type": "hum",
+   "from": "s_down",
+   "to": "s_loss",
+   "d0": 2,
+   "d1": 0,
+   "f0": 90,
+   "gain": 0.07
+  }
+ ]
+}

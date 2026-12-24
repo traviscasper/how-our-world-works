@@ -1,0 +1,8 @@
+{
+ "number": 68,
+ "title": "How to pull drinking water out of desert air",
+ "spec": "spec.json",
+ "models": {
+  "machine": "desert-water.glb"
+ }
+}

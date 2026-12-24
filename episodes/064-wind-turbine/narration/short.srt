@@ -1,0 +1,23 @@
+1
+00:00:00,250 --> 00:00:05,359
+The wind keeps changing direction, so the whole top of this tower has to turn and follow it.
+
+2
+00:00:05,759 --> 00:00:10,296
+A small vane on the roof feels where the wind is coming from, and tells the computer.
+
+3
+00:00:10,696 --> 00:00:16,811
+Then motors push small gears around one giant ring, and everything up here swings slowly into the wind.
+
+4
+00:00:17,211 --> 00:00:20,202
+The blades turn only eight to twenty times a minute.
+
+5
+00:00:20,202 --> 00:00:23,654
+Gears speed that up to a thousand or more for the generator.
+
+6
+00:00:24,054 --> 00:00:29,339
+And when the wind gets too strong, each blade twists edge on, and the wind slips right past.

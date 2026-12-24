@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:01,850
+This mountain is a battery.
+
+2
+00:00:02,250 --> 00:00:06,717
+When there is extra power, pumps push water from a low lake, up to a high one.
+
+3
+00:00:07,117 --> 00:00:08,270
+Then it just waits.
+
+4
+00:00:08,270 --> 00:00:10,092
+Lifted water is stored energy.
+
+5
+00:00:10,492 --> 00:00:12,792
+When people need power, the gates open.
+
+6
+00:00:12,792 --> 00:00:16,568
+The water rushes down, and spins the same machine the other way.
+
+7
+00:00:16,968 --> 00:00:18,915
+You get back about eighty percent.
+
+8
+00:00:18,915 --> 00:00:22,351
+The rest is lost along the way, mostly as friction and heat.
+
+9
+00:00:22,751 --> 00:00:24,939
+The idea is more than a century old.
+
+10
+00:00:24,939 --> 00:00:29,803
+And in the United States, it still holds most of the energy stored for the grid.

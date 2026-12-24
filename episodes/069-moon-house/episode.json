@@ -1,0 +1,8 @@
+{
+ "number": 69,
+ "title": "How to build a house on the Moon out of dust",
+ "spec": "spec.json",
+ "models": {
+  "machine": "moon-house.glb"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "On the Moon, the best building material may be the dust under your feet."
+  ],
+  [
+   "s_why",
+   "There is no air, no shield from radiation, and tiny rocks keep falling from space."
+  ],
+  [
+   "s_tent",
+   "So one plan starts with a balloon. A tough, airtight shelter, brought from Earth and blown up."
+  ],
+  [
+   "s_print",
+   "Then robots scoop up moon dust, and print it over the top, one layer at a time."
+  ],
+  [
+   "s_shell",
+   "A thick shell could block much of the danger. And nobody has to ship it from Earth."
+  ],
+  [
+   "s_now",
+   "This is still a plan. So far, test blocks have only been printed on Earth, with fake moon dust."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hiss",
+   "from": "s_tent",
+   "to": "s_print",
+   "d0": 1.6,
+   "d1": -1,
+   "f0": 200,
+   "f1": 900,
+   "gain": 0.05
+  },
+  {
+   "type": "hum",
+   "from": "s_print",
+   "to": "s_now",
+   "d0": 0,
+   "d1": 0,
+   "f0": 75,
+   "f1": 90,
+   "gain": 0.05
+  }
+ ]
+}

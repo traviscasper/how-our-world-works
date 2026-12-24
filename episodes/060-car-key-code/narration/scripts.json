@@ -1,0 +1,51 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Press this button in a full parking lot, and only one car answers."
+  ],
+  [
+   "s_send",
+   "The key sends a long code by radio. Every car nearby can hear it. Only yours expects it."
+  ],
+  [
+   "s_copy",
+   "But what if a thief records the code, and plays it back?"
+  ],
+  [
+   "s_roll",
+   "The car says no. The code changes with every press. The key and the car share a secret recipe, and they count together."
+  ],
+  [
+   "s_drift",
+   "Press it by accident in your pocket, and the car just skips ahead to catch up."
+  ],
+  [
+   "s_start",
+   "Starting the engine takes one more check. A tiny chip in the key has to give the right answer."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "ticks",
+   "from": "s_send",
+   "to": "s_copy",
+   "d0": 0,
+   "d1": 0,
+   "f0": 2600,
+   "rate": 9,
+   "gain": 0.03
+  },
+  {
+   "type": "thump",
+   "from": "s_roll",
+   "to": "end",
+   "d0": 0.3,
+   "d1": 0,
+   "f0": 130,
+   "gain": 0.16
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "number": 63,
+ "title": "How a mountain can store electricity",
+ "spec": "spec.json",
+ "models": {
+  "machine": "mountain-battery.glb"
+ }
+}

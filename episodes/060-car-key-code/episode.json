@@ -1,0 +1,8 @@
+{
+ "number": 60,
+ "title": "How a car key talks to only one car",
+ "spec": "spec.json",
+ "models": {
+  "machine": "car-key-code.glb"
+ }
+}

@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,389
+No salmon can jump a dam this tall.
+
+2
+00:00:02,389 --> 00:00:04,284
+So people built it a staircase.
+
+3
+00:00:04,684 --> 00:00:08,139
+Each step is a pool, a little higher than the last one.
+
+4
+00:00:08,139 --> 00:00:10,589
+Water spills down from one to the next.
+
+5
+00:00:10,989 --> 00:00:13,967
+The fish leaps up one step, rests, and goes again.
+
+6
+00:00:14,367 --> 00:00:16,453
+But first, it has to find the door.
+
+7
+00:00:16,453 --> 00:00:21,223
+Salmon swim against the current, so a strong stream at the bottom calls them in.
+
+8
+00:00:21,623 --> 00:00:23,017
+Too weak, and they miss it.
+
+9
+00:00:23,017 --> 00:00:24,567
+Too strong, and they wear out.
+
+10
+00:00:24,967 --> 00:00:28,007
+Get it right, and a wall becomes a set of small jumps.

@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 2.046,
+  "s_pack": 4.822,
+  "s_crack": 5.234,
+  "s_eat": 4.638,
+  "s_seal": 3.392,
+  "s_limit": 6.018
+ },
+ "episode": {}
+}

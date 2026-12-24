@@ -1,0 +1,53 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This concrete can close its own cracks."
+  ],
+  [
+   "s_pack",
+   "Mixed inside are tiny capsules. They hold sleeping bacteria, and food for them."
+  ],
+  [
+   "s_crack",
+   "When a crack opens, it breaks the capsules. Water seeps in, and the bacteria wake up."
+  ],
+  [
+   "s_eat",
+   "They eat the food, and leave behind limestone. It is the same mineral as chalk."
+  ],
+  [
+   "s_seal",
+   "Over weeks, the stone fills the crack, and shuts the water out."
+  ],
+  [
+   "s_limit",
+   "It works on cracks thinner than a millimeter. It has been tried in real structures, but it is still rare."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "thump",
+   "from": "s_crack",
+   "to": "s_eat",
+   "d0": 0.3,
+   "d1": 0,
+   "f0": 300,
+   "decay": 16,
+   "gain": 0.2
+  },
+  {
+   "type": "bubbles",
+   "from": "s_eat",
+   "to": "s_seal",
+   "d0": 0,
+   "d1": 0,
+   "f0": 400,
+   "f1": 900,
+   "rate": 8,
+   "gain": 0.03
+  }
+ ]
+}

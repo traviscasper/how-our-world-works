@@ -1,0 +1,8 @@
+{
+ "number": 62,
+ "title": "How a geyser is just plumbing",
+ "spec": "spec.json",
+ "models": {
+  "machine": "geyser.glb"
+ }
+}

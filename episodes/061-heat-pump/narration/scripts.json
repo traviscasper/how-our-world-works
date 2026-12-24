@@ -1,0 +1,62 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "It is freezing outside, and this machine heats a house with that cold air."
+  ],
+  [
+   "s_soak",
+   "Cold air still holds heat. The fluid in this coil is even colder, so heat flows in, and the fluid boils."
+  ],
+  [
+   "s_squeeze",
+   "A compressor squeezes that gas, and squeezing makes it hot."
+  ],
+  [
+   "s_give",
+   "Indoors, the hot gas warms the room, and turns back into liquid."
+  ],
+  [
+   "s_drop",
+   "A tiny valve drops the pressure. The fluid turns icy cold, and goes around again."
+  ],
+  [
+   "s_end",
+   "It moves heat instead of making it. That can deliver two to four times the energy it uses."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 100,
+   "gain": 0.07
+  },
+  {
+   "type": "hiss",
+   "from": "s_drop",
+   "to": "s_end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 1800,
+   "f1": 6000,
+   "gain": 0.03
+  },
+  {
+   "type": "bubbles",
+   "from": "s_soak",
+   "to": "s_squeeze",
+   "d0": 3,
+   "d1": 0,
+   "f0": 200,
+   "f1": 700,
+   "rate": 12,
+   "gain": 0.03
+  }
+ ]
+}

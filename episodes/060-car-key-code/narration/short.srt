@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:04,080
+Press this button in a full parking lot, and only one car answers.
+
+2
+00:00:04,481 --> 00:00:06,909
+The key sends a long code by radio.
+
+3
+00:00:06,909 --> 00:00:08,921
+Every car nearby can hear it.
+
+4
+00:00:08,921 --> 00:00:10,448
+Only yours expects it.
+
+5
+00:00:10,847 --> 00:00:13,851
+But what if a thief records the code, and plays it back?
+
+6
+00:00:14,251 --> 00:00:15,273
+The car says no.
+
+7
+00:00:15,273 --> 00:00:17,446
+The code changes with every press.
+
+8
+00:00:17,446 --> 00:00:21,728
+The key and the car share a secret recipe, and they count together.
+
+9
+00:00:22,128 --> 00:00:26,171
+Press it by accident in your pocket, and the car just skips ahead to catch up.
+
+10
+00:00:26,571 --> 00:00:28,993
+Starting the engine takes one more check.
+
+11
+00:00:28,993 --> 00:00:32,066
+A tiny chip in the key has to give the right answer.

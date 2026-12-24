@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Even desert air has water in it. You just cannot see it."
+  ],
+  [
+   "s_cage",
+   "This powder is mostly empty space. Every grain is full of tiny cages that catch water."
+  ],
+  [
+   "s_night",
+   "At night, the air turns cooler and a little damper. Water drifts in, and sticks."
+  ],
+  [
+   "s_day",
+   "In the morning, the box is shut. Sunlight warms the powder, and the water lets go."
+  ],
+  [
+   "s_drip",
+   "It meets a cooler surface, and turns into drops."
+  ],
+  [
+   "s_much",
+   "In Death Valley, a test box made a little under a cup a day, for every two pounds of powder. So it is real, but still small."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hiss",
+   "from": "s_night",
+   "to": "s_day",
+   "d0": 0,
+   "d1": 0,
+   "f0": 200,
+   "f1": 600,
+   "gain": 0.04
+  },
+  {
+   "type": "ticks",
+   "from": "s_drip",
+   "to": "end",
+   "d0": 0.8,
+   "d1": 0,
+   "f0": 1500,
+   "rate": 2,
+   "gain": 0.06
+  }
+ ]
+}

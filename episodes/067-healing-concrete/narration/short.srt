@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,296
+This concrete can close its own cracks.
+
+2
+00:00:02,695 --> 00:00:04,612
+Mixed inside are tiny capsules.
+
+3
+00:00:04,612 --> 00:00:07,518
+They hold sleeping bacteria, and food for them.
+
+4
+00:00:07,918 --> 00:00:10,597
+When a crack opens, it breaks the capsules.
+
+5
+00:00:10,597 --> 00:00:13,152
+Water seeps in, and the bacteria wake up.
+
+6
+00:00:13,552 --> 00:00:16,287
+They eat the food, and leave behind limestone.
+
+7
+00:00:16,287 --> 00:00:18,189
+It is the same mineral as chalk.
+
+8
+00:00:18,590 --> 00:00:21,982
+Over weeks, the stone fills the crack, and shuts the water out.
+
+9
+00:00:22,381 --> 00:00:24,985
+It works on cracks thinner than a millimeter.
+
+10
+00:00:24,985 --> 00:00:28,400
+It has been tried in real structures, but it is still rare.

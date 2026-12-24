@@ -1,0 +1,20 @@
+"""Moon ground, an air-filled shelter cut open, a dust shell in 16 printed layers and a small printer robot. An imagined design."""
+import sys, os; H = os.path.dirname(os.path.abspath(__file__)); R0 = os.path.join(H, '../../..'); sys.path.insert(0, os.path.join(R0, 'pipeline'))
+from blender_kit import *
+reset(); out = lambda n: (export(os.path.join(R0, f'assets/models/{n}.glb')), print('ok', os.path.getsize(os.path.join(R0, f'assets/models/{n}.glb'))//1024, 'KB'))
+import random; random.seed(9)
+g = box('g', (-460, 320), (-560, 560), (-30, 0), 'cast_aluminium', 2); cr = []
+for x, y, r in ((-300, -380, 90), (-360, 60, 70), (-270, 400, 110), (160, -330, 50), (190, 330, 44), (-150, -250, 34), (120, 200, 22), (230, -120, 26)): cr.append(shift(turn('c', [(r*.72, -.5), (r*.9, r*.13), (r, r*.15), (r*1.25, -.5), (r*.72, -.5)], 'cast_aluminium', 'Z', 40), x, y, 0)); cr.append(cyl('f', r*.76, -1, .6, 'forged', c=(x, y), n=40))
+cr += [shift(lathe('h', [(0, 0), (r, 0), (r*.7, r*.18), (r*.3, r*.3), (0, r*.33)], 'cast_aluminium', 40), x, y, -2) for x, y, r in ((-440, -240, 170), (-450, 220, 200))]+[shift(lathe('r', [(0, 0), (r, 0), (r*.8, r*.5), (0, r*.7)], 'forged', 8), random.uniform(-380, 280), random.choice((-1, 1))*random.uniform(190, 520), -1) for r in [random.uniform(3, 12) for _ in range(60)]]; join('ground', [g]+cr)
+A = [math.radians(a) for a in range(0, 91, 6)]; R = 100
+d = turn('tent', [(R*math.cos(a), R*1.02*math.sin(a)) for a in A[:-1]]+[(.4, R*1.02), (.4, R*1.02-4)]+[((R-4)*math.cos(a), (R-4)*1.02*math.sin(a)) for a in A[:-1][::-1]]+[(R, 0)], 'white', 'Z', 72); boolean(d, box('c', (4, 300), (-300, 300), (-50, 300), 'cut_face')); d.name = 'tent'
+N = 16
+for i in range(N): # outer shell follows a taller arch, about a quarter as thick as the room is wide
+    h0, h1 = 150*i/N, 150*(i+1)/N; q = lambda h, a, b: a*math.sqrt(max(0, 1-(h/b)**2)); hm = (h0+h1)/2; ro = max(9, q(hm, 150, 152)); ri = q(h1, 104, 108) if h1 < 108 else 0.4; ri = max(.4, ri)
+    o = turn('l', [(ri, h0), (ro-2, h0), (ro, h0+2), (ro, h1-2), (ro-2, h1), (ri, h1), (ri, h0)], 'cast_aluminium' if i % 2 else 'forged', 'Z', 72); boolean(o, box('c', (2, 300), (-300, 300), (-50, 300), 'cut_face')); o.name = f'layer_{i}'
+join('room', [cyl('f', 95, .5, 4, 'insulation', c=(0, 0), n=72)]+[box('bd', (-60, -26), (-70, -20), (4, 16), 'accent', 2), box('tb', (-30, -4), (20, 50), (18, 21), 'separator', 1), cyl('tl', 2, 4, 18, 'steel', c=(-17, 35), n=12), box('sc', (-74, -70), (18, 62), (34, 60), 'glass_dark', 1), box('pl', (-62, -44), (66, 78), (4, 14), 'cable', 1)]+[shift(tree('t', -53, y, .55), 0, 0, 13) for y in (69, 75)]); rm_ = bpy.data.objects['room']; boolean(rm_, box('c', (6, 200), (-200, 200), (-10, 200), 'insulation')); rm_.name = 'room'
+def person(n, m): join(n, [cyl('b', 5, 12, 26, m, c=(0, 0), n=20, bevel=2)]+[cyl('l', 2.2, 0, 13, m, c=(0, s*2.7), n=12) for s in (-1, 1)]+[cyl('a', 1.7, 13, 25, m, c=(0, s*6.4), n=12) for s in (-1, 1)]+[shift(lathe('h', [(0, -5)]+[(5*math.cos(a), 5*math.sin(a)) for a in [math.radians(k) for k in range(-60, 61, 20)]]+[(0, 5)], 'insulation', 20), 0, 0, 31)])
+person('person_0', 'accent'); person('person_1', 'cut_face')
+join('robot', [box('b', (-16, 16), (-24, 24), (9, 22), 'white', 2), box('hp', (-13, 13), (-22, 4), (22, 34), 'gold', 1.5)]+[cyl('w', 8, *sorted((s*16, s*22)), 'dark_steel', 'X', c=(y, 8), n=24, bevel=1) for s in (-1, 1) for y in (-17, 0, 17)]+[box('sc', (-15, 15), (24, 34), (2, 8), 'steel', 1), cyl('m', 5, 22, 40, 'painted', c=(0, 14), n=24)])
+cyl('arm_a', 3.4, 0, 100, 'accent', n=20); cyl('arm_b', 2.6, 0, 100, 'accent', n=20); join('nozzle', [lathe('n', [(0, 0), (2, 0), (6, 10), (6, 20), (0, 20)], 'cut_face', 24)]); join('pack', [cyl('p', 40, 0, 26, 'white', c=(0, 0), n=48, bevel=5), turn('s', [(40, 6), (42, 6), (42, 10), (40, 10), (40, 6)], 'cut_face', 'Z', 48), turn('s', [(40, 16), (42, 16), (42, 20), (40, 20), (40, 16)], 'cut_face', 'Z', 48)])
+e = lathe('earth', [(0, -44)]+[(44*math.cos(a), 44*math.sin(a)) for a in [math.radians(k) for k in range(-80, 81, 10)]]+[(0, 44)], 'accent', 48); e.location = (-1500, 620, 620); out('moon-house')

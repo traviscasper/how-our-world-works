@@ -1,0 +1,47 @@
+1
+00:00:00,250 --> 00:00:02,797
+Ten times hotter than the center of the Sun.
+
+2
+00:00:02,797 --> 00:00:05,114
+That is what this machine tries to hold.
+
+3
+00:00:05,514 --> 00:00:07,855
+No solid wall could survive touching it.
+
+4
+00:00:07,855 --> 00:00:10,080
+So the trick is to never let it touch.
+
+5
+00:00:10,480 --> 00:00:14,488
+At that heat, gas becomes plasma, made of charged particles.
+
+6
+00:00:14,488 --> 00:00:17,494
+And charged particles follow magnetic fields.
+
+7
+00:00:17,894 --> 00:00:21,652
+Rings of magnets bend the field into a loop, with a twist.
+
+8
+00:00:21,652 --> 00:00:23,856
+The plasma races around inside it.
+
+9
+00:00:24,256 --> 00:00:26,771
+Some particles slam together and fuse.
+
+10
+00:00:26,771 --> 00:00:30,016
+Out flies a neutron, carrying most of the energy.
+
+11
+00:00:30,416 --> 00:00:33,016
+Someday, that heat could make electricity.
+
+12
+00:00:33,016 --> 00:00:36,916
+So far, there are only experiments, and no working power plant.

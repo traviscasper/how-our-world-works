@@ -1,0 +1,8 @@
+{
+ "number": 65,
+ "title": "How fish climb past a dam",
+ "spec": "spec.json",
+ "models": {
+  "machine": "fish-ladder.glb"
+ }
+}

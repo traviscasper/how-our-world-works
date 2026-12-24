@@ -1,0 +1,8 @@
+{
+ "number": 67,
+ "title": "How concrete could heal its own cracks",
+ "spec": "spec.json",
+ "models": {
+  "machine": "healing-concrete.glb"
+ }
+}

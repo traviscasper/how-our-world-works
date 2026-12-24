@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:04,282
+It is freezing outside, and this machine heats a house with that cold air.
+
+2
+00:00:04,682 --> 00:00:06,349
+Cold air still holds heat.
+
+3
+00:00:06,349 --> 00:00:11,286
+The fluid in this coil is even colder, so heat flows in, and the fluid boils.
+
+4
+00:00:11,686 --> 00:00:15,016
+A compressor squeezes that gas, and squeezing makes it hot.
+
+5
+00:00:15,416 --> 00:00:19,390
+Indoors, the hot gas warms the room, and turns back into liquid.
+
+6
+00:00:19,790 --> 00:00:21,957
+A tiny valve drops the pressure.
+
+7
+00:00:21,957 --> 00:00:25,209
+The fluid turns icy cold, and goes around again.
+
+8
+00:00:25,609 --> 00:00:27,701
+It moves heat instead of making it.
+
+9
+00:00:27,701 --> 00:00:30,930
+That can deliver two to four times the energy it uses.

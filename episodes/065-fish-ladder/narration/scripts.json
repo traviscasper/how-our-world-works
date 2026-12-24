@@ -1,0 +1,53 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "No salmon can jump a dam this tall. So people built it a staircase."
+  ],
+  [
+   "s_step",
+   "Each step is a pool, a little higher than the last one. Water spills down from one to the next."
+  ],
+  [
+   "s_jump",
+   "The fish leaps up one step, rests, and goes again."
+  ],
+  [
+   "s_find",
+   "But first, it has to find the door. Salmon swim against the current, so a strong stream at the bottom calls them in."
+  ],
+  [
+   "s_flow",
+   "Too weak, and they miss it. Too strong, and they wear out."
+  ],
+  [
+   "s_top",
+   "Get it right, and a wall becomes a set of small jumps."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hiss",
+   "from": "s_hook",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 500,
+   "f1": 2600,
+   "gain": 0.03
+  },
+  {
+   "type": "bubbles",
+   "from": "s_jump",
+   "to": "s_find",
+   "d0": 0,
+   "d1": 0,
+   "f0": 160,
+   "f1": 420,
+   "rate": 6,
+   "gain": 0.06
+  }
+ ]
+}

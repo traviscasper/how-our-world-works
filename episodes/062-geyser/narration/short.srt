@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,400
+A geyser is just a plumbing problem.
+
+2
+00:00:02,800 --> 00:00:05,754
+Water seeps deep underground and meets hot rock.
+
+3
+00:00:05,754 --> 00:00:09,818
+Down there, it gets far hotter than boiling, but it does not boil.
+
+4
+00:00:10,218 --> 00:00:12,764
+The weight of all the water above squeezes it.
+
+5
+00:00:12,764 --> 00:00:15,144
+And squeezed water needs more heat to boil.
+
+6
+00:00:15,544 --> 00:00:19,886
+Then steam bubbles jam in a narrow spot, and push a little water out of the top.
+
+7
+00:00:20,286 --> 00:00:22,685
+Now there is less weight pressing down.
+
+8
+00:00:22,685 --> 00:00:25,761
+The deep water is suddenly too hot to stay liquid.
+
+9
+00:00:25,761 --> 00:00:29,761
+It flashes to steam, and throws everything above it into the sky.
+
+10
+00:00:30,161 --> 00:00:33,035
+The pipe empties, goes quiet, and starts to refill.
