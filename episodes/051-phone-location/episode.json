@@ -1,0 +1,8 @@
+{
+ "number": 51,
+ "title": "How your phone finds itself with clocks",
+ "spec": "spec.json",
+ "models": {
+  "machine": "phone-location.glb"
+ }
+}

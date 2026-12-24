@@ -1,0 +1,51 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This microphone is smaller than a grain of rice, and there is probably one in your phone."
+  ],
+  [
+   "s_skin",
+   "Sound comes in through a hole, and pushes on a skin of silicon, far thinner than a hair."
+  ],
+  [
+   "s_plate",
+   "Just above it sits a stiff plate full of holes. Air slips through, so the plate stays still."
+  ],
+  [
+   "s_gap",
+   "Both hold electric charge. When the skin moves closer, or farther, the charge shifts."
+  ],
+  [
+   "s_chip",
+   "A second chip feels that tiny shift, and turns it into numbers, thousands of times a second."
+  ],
+  [
+   "s_end",
+   "Your voice just became a wobble too small to see."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_skin",
+   "to": "s_chip",
+   "d0": 0,
+   "d1": 0,
+   "f0": 220,
+   "gain": 0.04
+  },
+  {
+   "type": "ticks",
+   "from": "s_chip",
+   "to": "s_end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 3200,
+   "rate": 12,
+   "gain": 0.03
+  }
+ ]
+}

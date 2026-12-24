@@ -1,0 +1,8 @@
+{
+ "number": 54,
+ "title": "How a bank card works with no battery",
+ "spec": "spec.json",
+ "models": {
+  "machine": "contactless-card.glb"
+ }
+}

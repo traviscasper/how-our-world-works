@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 4.06,
+  "s_shade": 4.922,
+  "s_wings": 4.249,
+  "s_blur": 4.015,
+  "s_align": 3.917,
+  "s_one": 3.297
+ },
+ "episode": {}
+}

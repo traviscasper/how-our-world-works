@@ -1,0 +1,8 @@
+{
+ "number": 50,
+ "title": "How a space telescope unfolds its mirror",
+ "spec": "spec.json",
+ "models": {
+  "machine": "folding-telescope.glb"
+ }
+}

@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,202
+This space telescope was too big for any rocket.
+
+2
+00:00:03,202 --> 00:00:04,310
+So it had to fold.
+
+3
+00:00:04,710 --> 00:00:06,789
+First, a giant sunshade opens.
+
+4
+00:00:06,789 --> 00:00:09,632
+Five thin layers keep the telescope cold.
+
+5
+00:00:10,032 --> 00:00:14,280
+Next, the sides of the mirror swing out, like the leaves of a folding table.
+
+6
+00:00:14,681 --> 00:00:18,696
+Now it has eighteen small mirrors, and they make eighteen blurry pictures.
+
+7
+00:00:19,096 --> 00:00:23,012
+So tiny motors nudge each mirror, in steps far smaller than a hair.
+
+8
+00:00:23,413 --> 00:00:26,710
+And when all eighteen line up, they work as one giant mirror.

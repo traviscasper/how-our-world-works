@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "There is no battery in your bank card. So what powers the tap?"],
+ ["s_field", "The reader does. A coil inside it makes a magnetic field, and flips it back and forth, millions of times a second."],
+ ["s_coil", "Hidden in the card is a loop of wire. The changing field pushes electrons around that loop, just enough to wake the chip."],
+ ["s_code", "The chip mixes a secret key with a counter, to make a code that only works once. It answers by tugging on the reader's own field."],
+ ["s_end", "So a copied code is no use to a thief. The next tap needs a new one."]],
+ "fx": [{"type": "hum", "from": "s_field", "to": "end", "f0": 120, "gain": 0.022}, {"type": "whine", "from": "s_coil", "to": "end", "f0": 420, "f1": 520, "gain": 0.01}, {"type": "ticks", "from": "s_code", "to": "s_end", "d0": 0.6, "rate": 14, "f0": 2100, "gain": 0.02}, {"type": "whine", "from": "s_end", "to": "end", "d0": 0.4, "f0": 880, "f1": 880, "gain": 0.02}]}

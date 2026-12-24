@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Your phone can find itself on a whole planet, using clocks."
+  ],
+  [
+   "s_send",
+   "Satellites high above you carry atomic clocks. Each one keeps calling out the time, and where it is."
+  ],
+  [
+   "s_late",
+   "That call takes a moment to arrive. The later it sounds, the farther away the satellite."
+  ],
+  [
+   "s_rings",
+   "One distance puts you somewhere on a ring. Two rings cross at two points. A third picks the right one."
+  ],
+  [
+   "s_fourth",
+   "But the clock in your phone is a cheap one. So it listens to a fourth satellite, and corrects its own time."
+  ],
+  [
+   "s_end",
+   "It has to. Off by a billionth of a second, and you are off by about a foot."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "ticks",
+   "from": "s_hook",
+   "to": "s_rings",
+   "d0": 0,
+   "d1": 0,
+   "f0": 2600,
+   "rate": 4,
+   "gain": 0.04
+  },
+  {
+   "type": "ticks",
+   "from": "s_fourth",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 2100,
+   "rate": 4,
+   "gain": 0.04
+  }
+ ]
+}

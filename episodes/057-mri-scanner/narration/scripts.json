@@ -1,0 +1,51 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This machine makes a picture of you, by listening to your water."
+  ],
+  [
+   "s_align",
+   "Water is full of hydrogen, and each hydrogen atom acts like a tiny magnet. A huge magnet lines some of them up."
+  ],
+  [
+   "s_tip",
+   "Then a radio pulse tips them over."
+  ],
+  [
+   "s_ring",
+   "When the pulse stops, they swing back, and give off a faint radio signal of their own."
+  ],
+  [
+   "s_tissue",
+   "Fat, muscle, and fluid swing back at different speeds. That difference makes the picture."
+  ],
+  [
+   "s_place",
+   "And smaller magnets give each spot its own note, so the computer can tell where every signal came from."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 62,
+   "gain": 0.06
+  },
+  {
+   "type": "ticks",
+   "from": "s_place",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 700,
+   "rate": 7,
+   "gain": 0.05
+  }
+ ]
+}

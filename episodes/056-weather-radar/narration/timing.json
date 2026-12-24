@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 4.8,
+  "s_pulse": 4.959,
+  "s_echo": 5.66,
+  "s_size": 4.985,
+  "s_move": 6.108,
+  "s_spin": 6.051
+ },
+ "episode": {}
+}

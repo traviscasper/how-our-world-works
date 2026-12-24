@@ -1,0 +1,8 @@
+{
+ "number": 53,
+ "title": "How a touchscreen feels your finger",
+ "spec": "spec.json",
+ "models": {
+  "machine": "touchscreen.glb"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 3.33,
+  "s_align": 7.346,
+  "s_tip": 1.846,
+  "s_ring": 4.762,
+  "s_tissue": 4.958,
+  "s_place": 5.878
+ },
+ "episode": {}
+}

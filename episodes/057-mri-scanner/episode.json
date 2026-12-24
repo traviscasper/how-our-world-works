@@ -1,0 +1,8 @@
+{
+ "number": 57,
+ "title": "How an MRI listens to the water in you",
+ "spec": "spec.json",
+ "models": {
+  "machine": "mri-scanner.glb"
+ }
+}

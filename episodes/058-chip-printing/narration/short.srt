@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,674
+The tiny parts inside a chip are not built.
+
+2
+00:00:02,674 --> 00:00:04,310
+They are printed, with light.
+
+3
+00:00:04,710 --> 00:00:08,812
+It starts with a slice of silicon, coated in a film that reacts to light.
+
+4
+00:00:09,213 --> 00:00:12,625
+Light bounces off a mask, the master drawing of the pattern.
+
+5
+00:00:12,625 --> 00:00:14,331
+Then curved mirrors shrink it.
+
+6
+00:00:14,731 --> 00:00:16,427
+It lands on one small square.
+
+7
+00:00:16,427 --> 00:00:18,768
+The slice shifts over, and prints again.
+
+8
+00:00:19,168 --> 00:00:21,650
+Where the light hit, the film washes away.
+
+9
+00:00:21,650 --> 00:00:25,316
+Then the bare silicon gets carved, and the rest stays covered.
+
+10
+00:00:25,716 --> 00:00:32,430
+For the finest lines, the light itself comes from hitting drops of tin with a laser, fifty thousand times a second.

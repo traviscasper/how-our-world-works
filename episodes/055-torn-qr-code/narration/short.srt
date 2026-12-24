@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:03,069
+There is a hole ripped in this code, and it still scans.
+
+2
+00:00:03,469 --> 00:00:05,954
+First, your phone looks for three big squares.
+
+3
+00:00:05,954 --> 00:00:08,602
+They show where the code is, and which way is up.
+
+4
+00:00:09,002 --> 00:00:13,022
+Then it reads the small squares, dark or light, as ones and zeros.
+
+5
+00:00:13,422 --> 00:00:15,740
+But most of this grid is not the message.
+
+6
+00:00:15,740 --> 00:00:19,077
+It is math about the message, added when the code was made.
+
+7
+00:00:19,477 --> 00:00:22,336
+So a missing piece is like a puzzle with extra clues.
+
+8
+00:00:22,336 --> 00:00:25,142
+The phone works out what must have been in the hole.
+
+9
+00:00:25,542 --> 00:00:29,130
+At the strongest setting, it can rebuild about thirty percent.
+
+10
+00:00:29,130 --> 00:00:31,156
+Lose too much, and it stays silent.

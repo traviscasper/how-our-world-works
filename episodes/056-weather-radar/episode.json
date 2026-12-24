@@ -1,0 +1,8 @@
+{
+ "number": 56,
+ "title": "How weather radar looks inside a storm",
+ "spec": "spec.json",
+ "models": {
+  "machine": "weather-radar.glb"
+ }
+}

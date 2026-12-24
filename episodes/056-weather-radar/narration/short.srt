@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:03,118
+This dish shouts for about seven seconds an hour.
+
+2
+00:00:03,118 --> 00:00:05,050
+The rest of the time, it listens.
+
+3
+00:00:05,450 --> 00:00:10,408
+Each shout is a burst of radio waves, over in less than two millionths of a second.
+
+4
+00:00:10,809 --> 00:00:13,243
+Raindrops scatter a tiny bit of it back.
+
+5
+00:00:13,243 --> 00:00:16,469
+The longer the echo takes, the farther away the rain.
+
+6
+00:00:16,869 --> 00:00:19,717
+Heavier rain and hail send back a stronger echo.
+
+7
+00:00:19,717 --> 00:00:21,854
+That is the red on your weather map.
+
+8
+00:00:22,254 --> 00:00:28,362
+Moving rain also shifts the wave, one way if it is coming closer, and the other way if it is leaving.
+
+9
+00:00:28,762 --> 00:00:32,302
+When those two sit side by side, the storm is spinning.
+
+10
+00:00:32,302 --> 00:00:34,813
+That can be an early sign of a tornado.

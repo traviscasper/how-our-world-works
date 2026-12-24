@@ -1,0 +1,59 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "A touchscreen does not feel you push. It feels you take a little of its electric field."
+  ],
+  [
+   "s_grid",
+   "Under the glass are two sets of see-through wires, crossing like streets on a map."
+  ],
+  [
+   "s_field",
+   "A chip sends pulses down the rows and listens on the columns. At every crossing, a tiny electric field links the two."
+  ],
+  [
+   "s_steal",
+   "Your finger conducts electricity. When it comes close, it pulls some of that field away."
+  ],
+  [
+   "s_find",
+   "The chip sees which crossings got weaker, and finds the middle of the dip. That is where you are touching."
+  ],
+  [
+   "s_glove",
+   "A thick glove keeps your finger too far away, so the screen never notices you."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "ticks",
+   "from": "s_field",
+   "to": "s_steal",
+   "d0": 0,
+   "d1": 0,
+   "f0": 1900,
+   "rate": 8,
+   "gain": 0.045
+  },
+  {
+   "type": "hum",
+   "from": "s_steal",
+   "to": "s_glove",
+   "d0": 1,
+   "d1": 0,
+   "f0": 160,
+   "gain": 0.04
+  },
+  {
+   "type": "thump",
+   "from": "s_steal",
+   "to": "s_find",
+   "d0": 2.6,
+   "f0": 210,
+   "gain": 0.1
+  }
+ ]
+}

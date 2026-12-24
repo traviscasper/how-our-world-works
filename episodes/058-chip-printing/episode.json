@@ -1,0 +1,8 @@
+{
+ "number": 58,
+ "title": "How to print a chip with light",
+ "spec": "spec.json",
+ "models": {
+  "machine": "chip-printing.glb"
+ }
+}

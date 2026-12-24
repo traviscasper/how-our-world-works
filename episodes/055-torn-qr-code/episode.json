@@ -1,0 +1,8 @@
+{
+ "number": 55,
+ "title": "How a torn QR code still scans",
+ "spec": "spec.json",
+ "models": {
+  "machine": "torn-qr-code.glb"
+ }
+}

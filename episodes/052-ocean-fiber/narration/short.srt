@@ -1,0 +1,51 @@
+1
+00:00:00,250 --> 00:00:03,723
+This video may have crossed an ocean, inside a thread of glass.
+
+2
+00:00:04,122 --> 00:00:06,407
+The thread is about as thin as a hair.
+
+3
+00:00:06,407 --> 00:00:09,652
+At one end, a laser blinks billions of times a second.
+
+4
+00:00:10,053 --> 00:00:12,110
+So why does the light not leak out?
+
+5
+00:00:12,110 --> 00:00:15,049
+The core is wrapped in a slightly different glass.
+
+6
+00:00:15,049 --> 00:00:17,519
+Light that skims the edge bounces back in.
+
+7
+00:00:17,919 --> 00:00:20,800
+After about sixty miles, the light grows faint.
+
+8
+00:00:20,800 --> 00:00:24,050
+So a sealed tube on the seabed makes it bright again.
+
+9
+00:00:24,050 --> 00:00:24,663
+And again.
+
+10
+00:00:25,064 --> 00:00:27,436
+The rest of the cable is just armor.
+
+11
+00:00:27,436 --> 00:00:31,126
+Steel, copper, and plastic, around a few hairs of glass.
+
+12
+00:00:31,527 --> 00:00:35,040
+Almost all the data between continents travels this way.
+
+13
+00:00:35,040 --> 00:00:36,107
+Not by satellite.

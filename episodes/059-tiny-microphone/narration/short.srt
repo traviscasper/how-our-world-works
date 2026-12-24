@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:04,935
+This microphone is smaller than a grain of rice, and there is probably one in your phone.
+
+2
+00:00:05,335 --> 00:00:10,535
+Sound comes in through a hole, and pushes on a skin of silicon, far thinner than a hair.
+
+3
+00:00:10,935 --> 00:00:13,610
+Just above it sits a stiff plate full of holes.
+
+4
+00:00:13,610 --> 00:00:16,116
+Air slips through, so the plate stays still.
+
+5
+00:00:16,516 --> 00:00:18,123
+Both hold electric charge.
+
+6
+00:00:18,123 --> 00:00:21,708
+When the skin moves closer, or farther, the charge shifts.
+
+7
+00:00:22,108 --> 00:00:27,575
+A second chip feels that tiny shift, and turns it into numbers, thousands of times a second.
+
+8
+00:00:27,975 --> 00:00:30,773
+Your voice just became a wobble too small to see.

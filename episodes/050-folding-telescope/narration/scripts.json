@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This space telescope was too big for any rocket. So it had to fold."
+  ],
+  [
+   "s_shade",
+   "First, a giant sunshade opens. Five thin layers keep the telescope cold."
+  ],
+  [
+   "s_wings",
+   "Next, the sides of the mirror swing out, like the leaves of a folding table."
+  ],
+  [
+   "s_blur",
+   "Now it has eighteen small mirrors, and they make eighteen blurry pictures."
+  ],
+  [
+   "s_align",
+   "So tiny motors nudge each mirror, in steps far smaller than a hair."
+  ],
+  [
+   "s_one",
+   "And when all eighteen line up, they work as one giant mirror."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_shade",
+   "to": "s_blur",
+   "d0": 0,
+   "d1": 0,
+   "f0": 60,
+   "f1": 90,
+   "gain": 0.05
+  },
+  {
+   "type": "ticks",
+   "from": "s_align",
+   "to": "s_one",
+   "d0": 0,
+   "d1": 0,
+   "f0": 1500,
+   "rate": 8,
+   "gain": 0.04
+  }
+ ]
+}

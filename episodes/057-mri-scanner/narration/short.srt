@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,580
+This machine makes a picture of you, by listening to your water.
+
+2
+00:00:03,980 --> 00:00:08,921
+Water is full of hydrogen, and each hydrogen atom acts like a tiny magnet.
+
+3
+00:00:08,921 --> 00:00:11,326
+A huge magnet lines some of them up.
+
+4
+00:00:11,726 --> 00:00:13,572
+Then a radio pulse tips them over.
+
+5
+00:00:13,972 --> 00:00:18,734
+When the pulse stops, they swing back, and give off a faint radio signal of their own.
+
+6
+00:00:19,134 --> 00:00:22,176
+Fat, muscle, and fluid swing back at different speeds.
+
+7
+00:00:22,176 --> 00:00:24,092
+That difference makes the picture.
+
+8
+00:00:24,492 --> 00:00:30,370
+And smaller magnets give each spot its own note, so the computer can tell where every signal came from.

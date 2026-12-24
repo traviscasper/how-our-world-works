@@ -1,0 +1,62 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "There is a hole ripped in this code, and it still scans."
+  ],
+  [
+   "s_find",
+   "First, your phone looks for three big squares. They show where the code is, and which way is up."
+  ],
+  [
+   "s_grid",
+   "Then it reads the small squares, dark or light, as ones and zeros."
+  ],
+  [
+   "s_spare",
+   "But most of this grid is not the message. It is math about the message, added when the code was made."
+  ],
+  [
+   "s_fix",
+   "So a missing piece is like a puzzle with extra clues. The phone works out what must have been in the hole."
+  ],
+  [
+   "s_limit",
+   "At the strongest setting, it can rebuild about thirty percent. Lose too much, and it stays silent."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hiss",
+   "from": "s_hook",
+   "to": "s_find",
+   "d0": 0.5,
+   "d1": -1.6,
+   "f0": 1500,
+   "f1": 5000,
+   "gain": 0.05
+  },
+  {
+   "type": "ticks",
+   "from": "s_grid",
+   "to": "s_spare",
+   "d0": 0,
+   "d1": 0,
+   "f0": 3000,
+   "rate": 9,
+   "gain": 0.03
+  },
+  {
+   "type": "ticks",
+   "from": "s_fix",
+   "to": "s_limit",
+   "d0": 2.4,
+   "d1": -0.5,
+   "f0": 2200,
+   "rate": 7,
+   "gain": 0.04
+  }
+ ]
+}

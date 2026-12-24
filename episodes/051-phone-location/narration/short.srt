@@ -1,0 +1,47 @@
+1
+00:00:00,250 --> 00:00:03,605
+Your phone can find itself on a whole planet, using clocks.
+
+2
+00:00:04,005 --> 00:00:06,763
+Satellites high above you carry atomic clocks.
+
+3
+00:00:06,763 --> 00:00:09,942
+Each one keeps calling out the time, and where it is.
+
+4
+00:00:10,342 --> 00:00:12,427
+That call takes a moment to arrive.
+
+5
+00:00:12,427 --> 00:00:15,524
+The later it sounds, the farther away the satellite.
+
+6
+00:00:15,925 --> 00:00:18,327
+One distance puts you somewhere on a ring.
+
+7
+00:00:18,327 --> 00:00:20,043
+Two rings cross at two points.
+
+8
+00:00:20,043 --> 00:00:21,645
+A third picks the right one.
+
+9
+00:00:22,045 --> 00:00:24,439
+But the clock in your phone is a cheap one.
+
+10
+00:00:24,439 --> 00:00:27,947
+So it listens to a fourth satellite, and corrects its own time.
+
+11
+00:00:28,347 --> 00:00:28,945
+It has to.
+
+12
+00:00:28,945 --> 00:00:32,777
+Off by a billionth of a second, and you are off by about a foot.

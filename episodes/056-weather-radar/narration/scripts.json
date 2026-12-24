@@ -1,0 +1,51 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This dish shouts for about seven seconds an hour. The rest of the time, it listens."
+  ],
+  [
+   "s_pulse",
+   "Each shout is a burst of radio waves, over in less than two millionths of a second."
+  ],
+  [
+   "s_echo",
+   "Raindrops scatter a tiny bit of it back. The longer the echo takes, the farther away the rain."
+  ],
+  [
+   "s_size",
+   "Heavier rain and hail send back a stronger echo. That is the red on your weather map."
+  ],
+  [
+   "s_move",
+   "Moving rain also shifts the wave, one way if it is coming closer, and the other way if it is leaving."
+  ],
+  [
+   "s_spin",
+   "When those two sit side by side, the storm is spinning. That can be an early sign of a tornado."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "s_echo",
+   "d0": 0,
+   "d1": 0,
+   "f0": 70,
+   "gain": 0.05
+  },
+  {
+   "type": "hiss",
+   "from": "s_size",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 400,
+   "f1": 2600,
+   "gain": 0.04
+  }
+ ]
+}

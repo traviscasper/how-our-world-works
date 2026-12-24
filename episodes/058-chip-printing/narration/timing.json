@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 4.06,
+  "s_coat": 4.103,
+  "s_mask": 5.118,
+  "s_step": 4.037,
+  "s_wash": 6.148,
+  "s_tin": 6.715
+ },
+ "episode": {}
+}

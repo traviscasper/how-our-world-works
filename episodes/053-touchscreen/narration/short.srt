@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,302
+A touchscreen does not feel you push.
+
+2
+00:00:02,302 --> 00:00:05,021
+It feels you take a little of its electric field.
+
+3
+00:00:05,421 --> 00:00:09,834
+Under the glass are two sets of see-through wires, crossing like streets on a map.
+
+4
+00:00:10,234 --> 00:00:14,288
+A chip sends pulses down the rows and listens on the columns.
+
+5
+00:00:14,288 --> 00:00:17,944
+At every crossing, a tiny electric field links the two.
+
+6
+00:00:18,344 --> 00:00:20,234
+Your finger conducts electricity.
+
+7
+00:00:20,234 --> 00:00:23,329
+When it comes close, it pulls some of that field away.
+
+8
+00:00:23,729 --> 00:00:27,776
+The chip sees which crossings got weaker, and finds the middle of the dip.
+
+9
+00:00:27,776 --> 00:00:29,472
+That is where you are touching.
+
+10
+00:00:29,872 --> 00:00:34,020
+A thick glove keeps your finger too far away, so the screen never notices you.

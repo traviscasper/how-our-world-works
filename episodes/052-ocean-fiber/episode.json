@@ -1,0 +1,8 @@
+{
+ "number": 52,
+ "title": "How a video crosses an ocean inside glass",
+ "spec": "spec.json",
+ "models": {
+  "machine": "ocean-fiber.glb"
+ }
+}

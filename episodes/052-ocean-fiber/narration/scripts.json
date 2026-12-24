@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This video may have crossed an ocean, inside a thread of glass."
+  ],
+  [
+   "s_blink",
+   "The thread is about as thin as a hair. At one end, a laser blinks billions of times a second."
+  ],
+  [
+   "s_bounce",
+   "So why does the light not leak out? The core is wrapped in a slightly different glass. Light that skims the edge bounces back in."
+  ],
+  [
+   "s_boost",
+   "After about sixty miles, the light grows faint. So a sealed tube on the seabed makes it bright again. And again."
+  ],
+  [
+   "s_armor",
+   "The rest of the cable is just armor. Steel, copper, and plastic, around a few hairs of glass."
+  ],
+  [
+   "s_end",
+   "Almost all the data between continents travels this way. Not by satellite."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_blink",
+   "to": "s_boost",
+   "d0": 0,
+   "d1": 0,
+   "f0": 180,
+   "gain": 0.03
+  },
+  {
+   "type": "bubbles",
+   "from": "s_boost",
+   "to": "s_armor",
+   "d0": 0,
+   "d1": 0,
+   "f0": 90,
+   "f1": 240,
+   "rate": 6,
+   "gain": 0.05
+  }
+ ]
+}

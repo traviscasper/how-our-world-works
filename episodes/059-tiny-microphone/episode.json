@@ -1,0 +1,8 @@
+{
+ "number": 59,
+ "title": "How a microphone fits on a grain of silicon",
+ "spec": "spec.json",
+ "models": {
+  "machine": "tiny-microphone.glb"
+ }
+}

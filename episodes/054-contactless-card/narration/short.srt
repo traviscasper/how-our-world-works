@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,377
+There is no battery in your bank card.
+
+2
+00:00:02,377 --> 00:00:03,665
+So what powers the tap?
+
+3
+00:00:04,066 --> 00:00:05,046
+The reader does.
+
+4
+00:00:05,046 --> 00:00:10,991
+A coil inside it makes a magnetic field, and flips it back and forth, millions of times a second.
+
+5
+00:00:11,391 --> 00:00:13,641
+Hidden in the card is a loop of wire.
+
+6
+00:00:13,641 --> 00:00:18,690
+The changing field pushes electrons around that loop, just enough to wake the chip.
+
+7
+00:00:19,090 --> 00:00:24,085
+The chip mixes a secret key with a counter, to make a code that only works once.
+
+8
+00:00:24,085 --> 00:00:27,082
+It answers by tugging on the reader's own field.
+
+9
+00:00:27,482 --> 00:00:29,855
+So a copied code is no use to a thief.
+
+10
+00:00:29,855 --> 00:00:31,666
+The next tap needs a new one.

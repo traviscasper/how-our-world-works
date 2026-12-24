@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 3.355,
+  "s_send": 5.937,
+  "s_late": 5.183,
+  "s_rings": 5.72,
+  "s_fourth": 5.902,
+  "s_end": 4.43
+ },
+ "episode": {}
+}
