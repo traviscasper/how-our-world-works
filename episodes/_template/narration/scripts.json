@@ -1,0 +1,12 @@
+{"voice": "af_heart", "speed": 0.97,
+ "film": [["open", "Show the machine at work and give one surprising number."], ["close", "Say what it does in one sentence."]],
+ "short": [["s_hook", "Start in the middle of the action."]],
+ "episode": [
+  {"id": "opening", "title": "", "stage": "Opening", "text": ["The machine in its natural environment."]},
+  {"id": "problem", "title": "", "stage": "The problem", "text": ["The human need."]},
+  {"id": "components", "title": "", "stage": "The components", "text": ["Exploded view, few parts, plain names."]},
+  {"id": "mechanism", "title": "", "stage": "The mechanism", "text": ["How they interact."]},
+  {"id": "science", "title": "", "stage": "The science", "text": ["The one principle underneath."]},
+  {"id": "application", "title": "", "stage": "The application", "text": ["Where it is used."]},
+  {"id": "future", "title": "", "stage": "The future", "text": ["What is on sale, what is experimental, what is speculative."]},
+  {"id": "handson", "title": "", "stage": "The interactive experience", "text": ["Hand over the controls."]}]}
