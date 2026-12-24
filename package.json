@@ -1,1 +1,1 @@
-{"name": "how-our-world-works", "private": true, "type": "module", "dependencies": {"three": "0.188.0", "esbuild": "0.28.2"}}
+{"name": "how-our-world-works", "private": true, "type": "module", "dependencies": {"three": "0.188.0", "esbuild": "0.28.2", "@fontsource/overpass": "^5.3.1", "@fontsource/overpass-mono": "^5.3.1", "topojson-client": "^3.1.0", "world-atlas": "^2.0.2"}}
