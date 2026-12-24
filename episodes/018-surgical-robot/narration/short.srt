@@ -1,0 +1,23 @@
+1
+00:00:00,250 --> 00:00:04,441
+This robot is in the operating room, but it never makes a move on its own.
+
+2
+00:00:04,841 --> 00:00:10,075
+A surgeon sits at a console, watches in three dimensions, and moves two hand controls.
+
+3
+00:00:10,475 --> 00:00:13,072
+The tools copy those moves, only smaller.
+
+4
+00:00:13,072 --> 00:00:18,267
+A big sweep of the hand becomes a tiny one, and the natural shake is filtered out.
+
+5
+00:00:18,667 --> 00:00:24,996
+Each arm swings around one fixed point, right where it passes through the skin, so the opening can stay small.
+
+6
+00:00:25,396 --> 00:00:29,862
+And at the tip, a little wrist bends and turns, in a space too tight for a hand.

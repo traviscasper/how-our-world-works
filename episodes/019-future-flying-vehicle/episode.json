@@ -1,0 +1,8 @@
+{
+ "number": 19,
+ "title": "How a future flying vehicle could work",
+ "spec": "spec.json",
+ "models": {
+  "machine": "future-flying-vehicle.glb"
+ }
+}

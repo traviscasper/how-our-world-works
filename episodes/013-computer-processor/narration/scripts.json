@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Deep down, a computer chip only does one thing. It flips switches."],
+ ["s_switch", "This is one switch. Put a voltage on the gate, and current gets through. Take it away, and the current stops."],
+ ["s_gate", "Put two in a row, and the lamp lights only when both are on. That is a decision."],
+ ["s_add", "Join a few decisions, and you can add. One plus zero is one. One plus one gives zero, and carries a one. In binary, that is two."],
+ ["s_end", "Now shrink those switches, and fit billions of them on one chip."]],
+ "fx": [{"type": "hum", "from": "s_hook", "to": "end", "f0": 90, "gain": 0.018}, {"type": "ticks", "from": "s_switch", "to": "s_end", "rate": 3, "f0": 1800, "gain": 0.02}, {"type": "whine", "from": "s_end", "to": "end", "f0": 200, "f1": 900, "gain": 0.018}]}

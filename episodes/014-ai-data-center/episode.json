@@ -1,0 +1,8 @@
+{
+ "number": 14,
+ "title": "How an AI data center works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "ai-data-center.glb"
+ }
+}

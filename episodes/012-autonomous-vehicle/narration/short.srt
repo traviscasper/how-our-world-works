@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,670
+A self driving car does not see a street.
+
+2
+00:00:02,670 --> 00:00:03,615
+It measures one.
+
+3
+00:00:04,015 --> 00:00:08,050
+A spinning laser fires pulses all around, and times each echo.
+
+4
+00:00:08,050 --> 00:00:11,175
+That builds a cloud of dots in three dimensions.
+
+5
+00:00:11,575 --> 00:00:14,053
+Radar adds speed, and works in rain.
+
+6
+00:00:14,053 --> 00:00:16,739
+Cameras read colors, signs and signals.
+
+7
+00:00:17,139 --> 00:00:20,581
+Software turns the dots into things: a van, a person.
+
+8
+00:00:20,581 --> 00:00:23,570
+Then it guesses where each one is about to go.
+
+9
+00:00:23,970 --> 00:00:28,356
+It draws many possible paths, throws out the risky ones, and picks one.
+
+10
+00:00:28,356 --> 00:00:31,261
+Then it does it all again, many times a second.

@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:02,674
+What happens if an elevator rope snaps?
+
+2
+00:00:02,674 --> 00:00:04,166
+Usually, almost nothing.
+
+3
+00:00:04,566 --> 00:00:08,820
+There are several ropes, and each one is strong enough to hold the car by itself.
+
+4
+00:00:09,219 --> 00:00:13,687
+A counterweight balances the car, so the motor only has to lift the difference.
+
+5
+00:00:14,088 --> 00:00:15,902
+But suppose every rope failed.
+
+6
+00:00:15,902 --> 00:00:19,168
+The car speeds up, and this spinning governor notices.
+
+7
+00:00:19,567 --> 00:00:23,613
+It grabs its own cable, and pulls steel wedges up against the rails.
+
+8
+00:00:23,613 --> 00:00:25,814
+The car's weight drives them tighter.
+
+9
+00:00:26,214 --> 00:00:27,322
+And the car stops.

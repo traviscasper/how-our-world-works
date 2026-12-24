@@ -1,0 +1,11 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 3.365,
+  "s_lidar": 7.16,
+  "s_fuse": 5.164,
+  "s_guess": 6.431,
+  "s_plan": 7.291
+ },
+ "episode": {}
+}

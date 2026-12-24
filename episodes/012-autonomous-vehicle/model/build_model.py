@@ -1,0 +1,20 @@
+"""Generic hatchback fitted with lidar, cameras and radar, on a city street. The car faces +Y."""
+import sys, os; H = os.path.dirname(os.path.abspath(__file__)); R0 = os.path.join(H, '../../..'); sys.path.insert(0, os.path.join(R0, 'pipeline'))
+from blender_kit import *
+reset(); out = lambda n: (export(os.path.join(R0, f'assets/models/{n}.glb')), print('ok', os.path.getsize(os.path.join(R0, f'assets/models/{n}.glb'))//1024, 'KB'))
+import random; random.seed(5)
+car = hatchback(.1, 'car', 'wheel', 'white')
+join('lidar', [cyl('b', 11, 0, 4, 'painted', n=48, bevel=1), cyl('h', 9.5, 4, 17, 'glass_dark', n=48, bevel=1), cyl('t', 10, 17, 20, 'painted', n=48, bevel=1), box('m', (-2, 2), (9.2, 10), (7, 14), 'accent')]).location = (0, -145, 159)
+join('rack', [box('r', (-52, 52), (y-3, y+3), (152, 156), 'painted', 1) for y in (-115, -175)]+[box('l', (-14, 14), (-178, -112), (154, 159), 'painted', 1.5)])
+join('cameras', [box('c', (x-5, x+5), (y-5, y+5), (z-4, z+4), 'accent', 1.2) for x, y, z in ((0, -108, 158), (-79, -84, 98), (79, -84, 98))]+[cyl('l', 2.8, -103.4, -101, 'glass_dark', 'Y', c=(0, 158), n=20)])
+join('radar', [box('r', (x-9, x+9), (81, 85), (42, 52), 'gold', 1.5) for x in (-52, 0, 52)])
+box('ground', (-520, 520), (-620, 1500), (-30, -6), 'concrete'); box('road', (-190, 190), (-620, 1500), (-6, 0), 'rubber'); join('kerbs', [box('k', sorted((s*190, s*520)), (-620, 1500), (-6, 5), 'concrete', 1) for s in (-1, 1)])
+join('markings', [box('d', (-97, -92), (y, y+90), (.05, .5), 'white') for y in range(-600, 1490, 180)]+[box('z', (x-11, x+11), (640, 740), (.05, .5), 'white') for x in range(-170, 180, 45)]+[box('sl', (-88, 186), (600, 612), (.05, .5), 'white')])
+box('van', (105, 183), (330, 540), (24, 190), 'white', 10); join('van_parts', [prism('g', [(330, 110), (322, 110), (342, 178), (350, 178)], 112, 176, 'glass_dark')]+[cyl('w', 27, *sorted((144+s*36, 144+s*20)), 'rubber', 'X', c=(y, 27), n=32) for s in (-1, 1) for y in (375, 500)]+[box('lt', (x, x+12), (326, 331), (50, 66), 'cut_face') for x in (110, 166)])
+def person(n): return join(n, [shift(lathe('h', [(0, -11), (8, -8), (10.5, 0), (8, 8), (0, 11)], 'sand', 20), z=160), loft('t', [(0, 0, 0, 1, 1, 2)]*2, 'gold') if False else lathe('t', [(0, 80), (15, 82), (17, 100), (19, 134), (13, 146), (5, 150), (0, 150)], 'gold', 24)])
+person('person').location = (300, 690, 5)
+for s, n in ((-1, 'leg_a'), (1, 'leg_b')): o = cyl(n, 7, -80, 2, 'painted', n=16, bevel=2); o.location = (300, 690+s*8, 87)
+mini = None
+join('buildings', [building('b', (-430, -270), (y, y+w), h, m, f) for y, w, h, m, f in ((-560, 260, 420, 'white', 6), (-280, 300, 560, 'sand', 8), (50, 240, 380, 'concrete', 5), (310, 280, 640, 'white', 9), (840, 300, 480, 'sand', 7), (1160, 300, 560, 'white', 8))]+[building('b', (330, 480), (y, y+w), h, m, f) for y, w, h, m, f in ((820, 280, 420, 'concrete', 6), (1120, 320, 560, 'white', 8))])
+join('trees', [tree('t', x, y, 5) for x, y in ((-225, -300), (-225, 20), (-225, 340), (-225, 900), (235, 230), (235, 900), (235, 1200))])
+out('autonomous-vehicle')

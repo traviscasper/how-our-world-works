@@ -1,0 +1,8 @@
+{
+ "number": 17,
+ "title": "How a magnetic levitation train works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "maglev-train.glb"
+ }
+}

@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,586
+Ask an AI a question, and somewhere a building warms up.
+
+2
+00:00:03,985 --> 00:00:09,064
+Electricity comes in from the grid, is stepped down, and is fed to rows of racks.
+
+3
+00:00:09,064 --> 00:00:11,823
+One packed rack can use a hundred kilowatts.
+
+4
+00:00:12,222 --> 00:00:15,966
+Inside, chips work side by side on billions of small sums.
+
+5
+00:00:15,966 --> 00:00:18,418
+Almost all that power ends up as heat.
+
+6
+00:00:18,819 --> 00:00:23,874
+So cool liquid runs through metal plates pressed onto the chips, and carries the heat away.
+
+7
+00:00:24,274 --> 00:00:26,838
+Outside, big fans pass that heat to the air.
+
+8
+00:00:26,838 --> 00:00:28,820
+Then the liquid goes around again.

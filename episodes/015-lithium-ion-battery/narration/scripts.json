@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Inside this battery is one long sandwich, rolled up tight."],
+ ["s_layers", "Two metal foils carry two coatings. A thin plastic sheet keeps them apart."],
+ ["s_charge", "Charging pushes lithium through that sheet, and parks it between layers of graphite."],
+ ["s_use", "Switch something on, and the lithium drifts back. But electrons cannot cross. They have to go the long way round, through your phone."],
+ ["s_end", "That detour is the electricity."]],
+ "fx": [{"type": "hiss", "from": "s_hook", "to": "s_layers", "f0": 300, "f1": 2400, "gain": 0.02}, {"type": "whine", "from": "s_charge", "to": "s_use", "f0": 180, "f1": 420, "gain": 0.022}, {"type": "ticks", "from": "s_charge", "to": "s_use", "f0": 700, "f1": 1100, "rate": 7, "gain": 0.022}, {"type": "hum", "from": "s_use", "to": "end", "d0": 1, "f0": 120, "gain": 0.022}, {"type": "ticks", "from": "s_use", "to": "end", "d0": 1, "f0": 900, "f1": 600, "rate": 6, "gain": 0.02}]}

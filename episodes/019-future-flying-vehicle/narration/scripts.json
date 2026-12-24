@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "The hard part of a flying taxi is not flying. It is hovering."],
+ ["s_hover", "To hang in the air, the rotors must hold up the whole weight by themselves. That drains a battery fast."],
+ ["s_tilt", "So this concept tilts. The rotors swing forward, it picks up speed, and the wing starts to lift."],
+ ["s_cruise", "Once the wing carries the weight, staying up takes only a fraction of the power."],
+ ["s_land", "But it has to keep enough charge to hover one more time, and land. That reserve is a big part of what limits the range."]],
+ "fx": [{"type": "chop", "from": "s_hook", "to": "s_cruise", "f0": 120, "gain": 0.035}, {"type": "whine", "from": "s_hook", "to": "s_tilt", "f0": 240, "f1": 300, "gain": 0.03}, {"type": "whine", "from": "s_tilt", "to": "s_land", "f0": 290, "f1": 190, "gain": 0.025}, {"type": "whine", "from": "s_land", "to": "end", "f0": 200, "f1": 300, "gain": 0.028}, {"type": "hiss", "from": "s_tilt", "to": "s_land", "d0": 1.5, "f0": 200, "f1": 2200, "gain": 0.045}]}

@@ -1,0 +1,8 @@
+{
+ "number": 16,
+ "title": "How a rocket reaches orbit",
+ "spec": "spec.json",
+ "models": {
+  "machine": "rocket-to-orbit.glb"
+ }
+}

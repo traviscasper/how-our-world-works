@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,769
+Inside this battery is one long sandwich, rolled up tight.
+
+2
+00:00:04,169 --> 00:00:06,356
+Two metal foils carry two coatings.
+
+3
+00:00:06,356 --> 00:00:08,731
+A thin plastic sheet keeps them apart.
+
+4
+00:00:09,131 --> 00:00:13,675
+Charging pushes lithium through that sheet, and parks it between layers of graphite.
+
+5
+00:00:14,075 --> 00:00:16,915
+Switch something on, and the lithium drifts back.
+
+6
+00:00:16,915 --> 00:00:18,480
+But electrons cannot cross.
+
+7
+00:00:18,480 --> 00:00:21,668
+They have to go the long way round, through your phone.
+
+8
+00:00:22,067 --> 00:00:23,894
+That detour is the electricity.

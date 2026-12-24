@@ -1,0 +1,8 @@
+{
+ "number": 10,
+ "title": "How an elevator works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "elevator.glb"
+ }
+}

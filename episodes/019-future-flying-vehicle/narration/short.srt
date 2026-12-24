@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:03,148
+The hard part of a flying taxi is not flying.
+
+2
+00:00:03,148 --> 00:00:04,114
+It is hovering.
+
+3
+00:00:04,514 --> 00:00:09,036
+To hang in the air, the rotors must hold up the whole weight by themselves.
+
+4
+00:00:09,036 --> 00:00:10,665
+That drains a battery fast.
+
+5
+00:00:11,065 --> 00:00:12,405
+So this concept tilts.
+
+6
+00:00:12,405 --> 00:00:16,852
+The rotors swing forward, it picks up speed, and the wing starts to lift.
+
+7
+00:00:17,252 --> 00:00:21,524
+Once the wing carries the weight, staying up takes only a fraction of the power.
+
+8
+00:00:21,924 --> 00:00:25,999
+But it has to keep enough charge to hover one more time, and land.
+
+9
+00:00:25,999 --> 00:00:29,210
+That reserve is a big part of what limits the range.

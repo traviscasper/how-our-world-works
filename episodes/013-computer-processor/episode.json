@@ -1,0 +1,8 @@
+{
+ "number": 13,
+ "title": "How a computer processor works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "computer-processor.glb"
+ }
+}

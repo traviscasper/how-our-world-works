@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Ask an AI a question, and somewhere a building warms up."],
+ ["s_power", "Electricity comes in from the grid, is stepped down, and is fed to rows of racks. One packed rack can use a hundred kilowatts."],
+ ["s_chip", "Inside, chips work side by side on billions of small sums. Almost all that power ends up as heat."],
+ ["s_cool", "So cool liquid runs through metal plates pressed onto the chips, and carries the heat away."],
+ ["s_end", "Outside, big fans pass that heat to the air. Then the liquid goes around again."]],
+ "fx": [{"type": "hum", "from": "s_hook", "to": "end", "f0": 60, "gain": 0.04}, {"type": "hiss", "from": "s_hook", "to": "end", "f0": 250, "f1": 2600, "gain": 0.03}, {"type": "ticks", "from": "s_chip", "to": "s_cool", "rate": 18, "f0": 2800, "gain": 0.012}, {"type": "bubbles", "from": "s_cool", "to": "end", "f0": 200, "f1": 520, "rate": 6, "gain": 0.02}, {"type": "chop", "from": "s_end", "to": "end", "f0": 70, "gain": 0.03}]}

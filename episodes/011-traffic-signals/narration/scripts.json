@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Hitting every green light is not luck. Somebody planned it."],
+ ["s_sense", "Many signals can feel you coming. A loop of wire under the road notices the metal in your car."],
+ ["s_box", "A computer in a roadside box counts the cars, and shares out the green time."],
+ ["s_wave", "Then the signals work as a team. Each one turns green a few seconds after the last, just as the cars arrive."],
+ ["s_end", "Hold a steady speed, and you ride the wave. Race ahead, and you only reach the red light sooner."]],
+ "fx": [{"type": "hiss", "from": "s_hook", "to": "end", "f0": 120, "f1": 900, "gain": 0.035}, {"type": "hum", "from": "s_hook", "to": "end", "f0": 74, "gain": 0.02}, {"type": "ticks", "from": "s_box", "to": "s_wave", "rate": 6, "f0": 1700, "gain": 0.02}, {"type": "whine", "from": "s_sense", "to": "s_box", "d0": 2, "f0": 520, "f1": 420, "gain": 0.015}]}

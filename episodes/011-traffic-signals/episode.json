@@ -1,0 +1,8 @@
+{
+ "number": 11,
+ "title": "How a traffic signal network works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "traffic-signals.glb"
+ }
+}

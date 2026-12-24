@@ -1,0 +1,8 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "What happens if an elevator rope snaps? Usually, almost nothing."],
+ ["s_ropes", "There are several ropes, and each one is strong enough to hold the car by itself."],
+ ["s_weight", "A counterweight balances the car, so the motor only has to lift the difference."],
+ ["s_gov", "But suppose every rope failed. The car speeds up, and this spinning governor notices."],
+ ["s_brake", "It grabs its own cable, and pulls steel wedges up against the rails. The car's weight drives them tighter."],
+ ["s_end", "And the car stops."]],
+ "fx": [{"type": "hum", "from": "s_hook", "to": "s_gov", "f0": 90, "gain": 0.025}, {"type": "thump", "from": "s_hook", "to": "s_ropes", "d0": 1.9, "f0": 220, "gain": 0.22, "decay": 9}, {"type": "thump", "from": "s_gov", "to": "s_brake", "d0": 1.5, "f0": 160, "gain": 0.3, "decay": 7}, {"type": "whine", "from": "s_gov", "to": "s_brake", "d0": 1.6, "f0": 160, "f1": 760, "gain": 0.03}, {"type": "hiss", "from": "s_brake", "to": "s_end", "d0": 2.6, "d1": -0.4, "f0": 1800, "f1": 6500, "gain": 0.06}, {"type": "thump", "from": "s_end", "to": "end", "d0": -0.3, "f0": 60, "gain": 0.45}]}

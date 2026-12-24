@@ -1,0 +1,8 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Going up is the easy part of reaching space."],
+ ["s_lift", "A rocket is mostly fuel. It throws hot gas down, and the gas pushes it up."],
+ ["s_drop", "Once the first tanks are empty, they are dead weight, so it drops them."],
+ ["s_side", "Then it does the hard part. It turns, and races sideways, to about seventeen and a half thousand miles an hour."],
+ ["s_fall", "Too slow, and it falls back to the ground. But at that speed, the Earth curves away as fast as the ship falls."],
+ ["s_end", "So it keeps falling, and never lands. That is an orbit."]],
+ "fx": [{"type": "hiss", "from": "s_hook", "to": "s_drop", "d0": 1.2, "f0": 60, "f1": 1400, "gain": 0.09}, {"type": "hum", "from": "s_hook", "to": "s_drop", "d0": 1.2, "f0": 41, "gain": 0.07}, {"type": "thump", "from": "s_drop", "to": "s_side", "d0": 1.6, "f0": 60, "gain": 0.12}, {"type": "hiss", "from": "s_side", "to": "s_fall", "f0": 90, "f1": 700, "gain": 0.035}, {"type": "hum", "from": "s_fall", "to": "end", "f0": 82, "gain": 0.018}]}

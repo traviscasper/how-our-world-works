@@ -1,0 +1,27 @@
+1
+00:00:00,250 --> 00:00:03,112
+At full speed, this train touches nothing but air.
+
+2
+00:00:03,512 --> 00:00:07,890
+It starts out on rubber wheels, because this kind only floats once it is moving.
+
+3
+00:00:08,290 --> 00:00:13,544
+Magnets on the train sweep past coils in the walls, and that stirs up electric currents.
+
+4
+00:00:13,544 --> 00:00:18,978
+The currents turn the coils into magnets too, and they hold the train about four inches up.
+
+5
+00:00:19,378 --> 00:00:23,171
+Other coils pull the train from ahead, and push it from behind.
+
+6
+00:00:23,171 --> 00:00:25,640
+It is an electric motor, rolled out flat.
+
+7
+00:00:26,040 --> 00:00:30,849
+The record, set in a test in Japan, is three hundred seventy five miles an hour.

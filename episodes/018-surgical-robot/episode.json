@@ -1,0 +1,8 @@
+{
+ "number": 18,
+ "title": "How a robotic surgical system works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "surgical-robot.glb"
+ }
+}

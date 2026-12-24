@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,840
+Going up is the easy part of reaching space.
+
+2
+00:00:03,239 --> 00:00:04,823
+A rocket is mostly fuel.
+
+3
+00:00:04,823 --> 00:00:08,057
+It throws hot gas down, and the gas pushes it up.
+
+4
+00:00:08,457 --> 00:00:12,130
+Once the first tanks are empty, they are dead weight, so it drops them.
+
+5
+00:00:12,530 --> 00:00:14,171
+Then it does the hard part.
+
+6
+00:00:14,171 --> 00:00:19,219
+It turns, and races sideways, to about seventeen and a half thousand miles an hour.
+
+7
+00:00:19,619 --> 00:00:22,194
+Too slow, and it falls back to the ground.
+
+8
+00:00:22,194 --> 00:00:26,303
+But at that speed, the Earth curves away as fast as the ship falls.
+
+9
+00:00:26,704 --> 00:00:28,841
+So it keeps falling, and never lands.
+
+10
+00:00:28,841 --> 00:00:29,824
+That is an orbit.

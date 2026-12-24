@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 3.916,
+  "s_ropes": 4.254,
+  "s_weight": 4.468,
+  "s_gov": 5.08,
+  "s_brake": 6.246,
+  "s_end": 1.108
+ },
+ "episode": {}
+}

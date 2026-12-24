@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:02,436
+Hitting every green light is not luck.
+
+2
+00:00:02,436 --> 00:00:03,588
+Somebody planned it.
+
+3
+00:00:03,988 --> 00:00:06,064
+Many signals can feel you coming.
+
+4
+00:00:06,064 --> 00:00:09,841
+A loop of wire under the road notices the metal in your car.
+
+5
+00:00:10,241 --> 00:00:14,722
+A computer in a roadside box counts the cars, and shares out the green time.
+
+6
+00:00:15,122 --> 00:00:17,131
+Then the signals work as a team.
+
+7
+00:00:17,131 --> 00:00:21,841
+Each one turns green a few seconds after the last, just as the cars arrive.
+
+8
+00:00:22,241 --> 00:00:24,835
+Hold a steady speed, and you ride the wave.
+
+9
+00:00:24,835 --> 00:00:27,973
+Race ahead, and you only reach the red light sooner.

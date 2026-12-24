@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "A self driving car does not see a street. It measures one."],
+ ["s_lidar", "A spinning laser fires pulses all around, and times each echo. That builds a cloud of dots in three dimensions."],
+ ["s_fuse", "Radar adds speed, and works in rain. Cameras read colors, signs and signals."],
+ ["s_guess", "Software turns the dots into things: a van, a person. Then it guesses where each one is about to go."],
+ ["s_plan", "It draws many possible paths, throws out the risky ones, and picks one. Then it does it all again, many times a second."]],
+ "fx": [{"type": "hum", "from": "s_hook", "to": "end", "f0": 82, "gain": 0.025}, {"type": "whine", "from": "s_lidar", "to": "s_guess", "f0": 340, "f1": 480, "gain": 0.014}, {"type": "ticks", "from": "s_lidar", "to": "s_fuse", "rate": 20, "f0": 2600, "gain": 0.014}, {"type": "ticks", "from": "s_guess", "to": "end", "rate": 8, "f0": 1500, "gain": 0.018}, {"type": "hiss", "from": "s_hook", "to": "end", "f0": 120, "f1": 800, "gain": 0.022}]}

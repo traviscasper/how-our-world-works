@@ -1,0 +1,47 @@
+1
+00:00:00,250 --> 00:00:03,096
+Deep down, a computer chip only does one thing.
+
+2
+00:00:03,096 --> 00:00:04,186
+It flips switches.
+
+3
+00:00:04,587 --> 00:00:05,696
+This is one switch.
+
+4
+00:00:05,696 --> 00:00:08,734
+Put a voltage on the gate, and current gets through.
+
+5
+00:00:08,734 --> 00:00:10,837
+Take it away, and the current stops.
+
+6
+00:00:11,237 --> 00:00:14,805
+Put two in a row, and the lamp lights only when both are on.
+
+7
+00:00:14,805 --> 00:00:15,935
+That is a decision.
+
+8
+00:00:16,335 --> 00:00:18,963
+Join a few decisions, and you can add.
+
+9
+00:00:18,963 --> 00:00:20,415
+One plus zero is one.
+
+10
+00:00:20,415 --> 00:00:23,389
+One plus one gives zero, and carries a one.
+
+11
+00:00:23,389 --> 00:00:24,980
+In binary, that is two.
+
+12
+00:00:25,380 --> 00:00:28,973
+Now shrink those switches, and fit billions of them on one chip.

@@ -1,0 +1,8 @@
+{
+ "number": 15,
+ "title": "How a lithium-ion battery works",
+ "spec": "spec.json",
+ "models": {
+  "machine": "lithium-ion-battery.glb"
+ }
+}

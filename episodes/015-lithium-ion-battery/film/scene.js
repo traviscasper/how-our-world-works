@@ -1,0 +1,20 @@
+import { Machine, Flow, Cloud, P, seg, lin, win, L } from '../../../kit/machine.js'; import { mixCam, lerp, ease, clamp01 } from '../../../kit/stage.js';
+const STEPS = [['Layers', '#7D868A'], ['Charge', '#1C7BD4'], ['Use', '#FFE04A', '#0E1E26']], ROLL = ['copper', 'graphite', 'sep1', 'oxide', 'alu', 'sep2'].map(k => 'roll_' + k), CELL = ['can', 'cap', 'gasket'];
+const A = { t: [0, 0, 0], az: 34, el: 12, d: 17, fov: 30 }, B = { t: [0, 0, 0], az: 8, el: 5, d: 15.6, fov: 30 }, C = { t: [0, .5, .33], az: 3, el: 2, d: 2.6, fov: 30 }, S = { t: [0, .95, 0], az: 15, el: 10, d: 17.2, fov: 30 }, S2 = { t: [0, .95, 0], az: 9, el: 8, d: 16.6, fov: 30 };
+let ions, elec; const bz = Q => [...Array(9)].map((_, i) => { const u = i / 8, k = 1 - u, w = [k * k * k, 3 * k * k * u, 3 * k * u * u, u * u * u]; return [0, 1, 2].map(j => w.reduce((a, b, q) => a + b * Q[q][j], 0)); });
+export default {
+  build(c) { c.group.scale.setScalar(1); ions = new Cloud(c.group, 72, { seed: 5 }); elec = new Flow(c.group, [...bz([[0, -145, 100], [0, -150, 215], [0, -130, 235], [0, -17, 235]]), [0, 0, 262], ...bz([[0, 145, 100], [0, 150, 215], [0, 130, 235], [0, 17, 235]]).reverse()], { n: 30, size: 5.4, color: c.tok.flow.electricity }); c.M.own('lamp_filament').own('lamp_glass'); },
+  direct(t, c) {
+    const z = c.s_layers.at + 1.1, ch = c.s_charge, us = c.s_use, s = { floor: -260, stack: t > z, cut: lin(t, .7, 2.3), steps: STEPS, pos: t < ch.at ? lin(t, c.s_layers.at, ch.at) : t < us.at ? 1 + lin(t, ch.at, us.at) : 2 + lin(t, us.at, c.total) * .999 };
+    s.cam = t < z ? mixCam(mixCam(A, B, seg(t, .4, 2.8)), C, seg(t, c.s_layers.at - .5, z)) : mixCam(mixCam({ ...S, d: 6 }, S, seg(t, z, z + 1.5)), S2, seg(t, ch.at, us.at)); if (t > us.at) s.cam = { ...S2, az: 9 + 8 * lin(t, us.at, c.total) };
+    s.q = t < us.at ? seg(t, ch.at + .3, us.at - .3) : 1 - .86 * lin(t, us.at + .7, c.total + .8); s.e = t < us.at ? win(t, ch.at + .3, us.at - .3) : win(t, us.at + .7, 99); s.dir = t < us.at ? -1 : 1; s.lamp = s.dir > 0 ? s.e : 0; if (t < c.s_layers.at) s.steps = null;
+    s.labels = t < z ? [] : [L(t, z + .5, ch.at + .2, 'Copper foil', [60, -145, 105], { side: 'l', dy: -3 }), L(t, z + .9, ch.at + .2, 'Graphite', [60, -52, -20], { side: 'l', dy: 1 }), L(t, z + 1.3, ch.at + .2, 'Aluminum foil', [60, 145, 105], { side: 'r', dy: -3 }), L(t, z + 1.7, ch.at + .2, 'Lithium oxide', [60, 49, 10], { side: 'r', dy: 0 }), L(t, z + 2.1, ch.at + .2, 'Plastic sheet', [62, 4, -60], { side: 'r', dy: 1 }),
+      L(t, ch.at + 1, us.at - .1, 'Lithium', [60, -40, -60], { side: 'l', fill: '#1C7BD4', color: '#fff' }), L(t, us.at + 3.4, c.s_end.at + 5, 'Electrons', [0, -70, 235], { side: 'l', dy: 2.4, fill: '#FFE04A' }), L(t, us.at + 1, us.at + 4.4, 'Lithium', [60, 40, -60], { side: 'r', fill: '#1C7BD4', color: '#fff' })];
+    return s;
+  },
+  pose({ M }, s, t) {
+    M.cut({ axis: 'x', from: 80, to: 0, t: s.cut }); for (const k of ROLL) M.n[k].visible = !s.stack; M.n.mandrel.visible = !s.stack; for (const k in M.n) if (/^(stack|wire|lamp)/.test(k)) M.n[k].visible = s.stack; if (s.stack) for (const k of CELL) M.n[k + '_full'].visible = M.n[k + '_cut'].visible = false;
+    ions.update(s.stack, (i, d) => { const gi = Math.floor(d[0] * 7), hx = -42 + 28 * Math.floor(d[1] * 4), hz = -84 + 28 * Math.floor(d[2] * 7), ax = (d[3] - .5) * 104, az = (d[4] - .5) * 190, yA = -122.5 + 12 * gi, yC = 55.5 + 13 * Math.floor(d[1] * 6), w = .3, p = clamp01((s.q * (1 + w) - d[2] * 1) / w), j = Math.sin(t * 3 + i) * 1.2, cx = (d[0] - .5) * 104, cz = (d[1] * 7 % 1 - .5) * 190; let x, y, z; if (p < .5) { const u = ease(p * 2); x = lerp(cx, hx, u); z = lerp(cz, hz, u); y = lerp(yC, 0, u); } else { const u = ease(p * 2 - 1); x = lerp(hx, ax, u); z = lerp(hz, az, u); y = lerp(0, yA, u); } return [x, y + j * .4, z + j, 5.4, '#2C8CEB']; });
+    elec.update(t * .11 * s.dir, s.e); const f = M.mat('lamp_filament'); f.color.set('#5a4a2a').lerp(f.color.clone().set('#fff1b0'), s.lamp); f.emissive.set('#FFC23A'); f.emissiveIntensity = s.lamp * 5; const g = M.mat('lamp_glass'); g.emissive.set('#FFD35A'); g.emissiveIntensity = s.lamp * .9; g.opacity = .28 + .3 * s.lamp;
+  }
+};

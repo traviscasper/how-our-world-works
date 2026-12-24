@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "At full speed, this train touches nothing but air."],
+ ["s_roll", "It starts out on rubber wheels, because this kind only floats once it is moving."],
+ ["s_lift", "Magnets on the train sweep past coils in the walls, and that stirs up electric currents. The currents turn the coils into magnets too, and they hold the train about four inches up."],
+ ["s_push", "Other coils pull the train from ahead, and push it from behind. It is an electric motor, rolled out flat."],
+ ["s_end", "The record, set in a test in Japan, is three hundred seventy five miles an hour."]],
+ "fx": [{"type": "hum", "from": "s_hook", "to": "end", "f0": 70, "gain": 0.03}, {"type": "hiss", "from": "s_hook", "to": "end", "f0": 200, "f1": 1800, "gain": 0.035}, {"type": "chop", "from": "s_roll", "to": "s_lift", "f0": 90, "gain": 0.03}, {"type": "whine", "from": "s_lift", "to": "end", "f0": 160, "f1": 620, "gain": 0.03}, {"type": "hiss", "from": "s_end", "to": "end", "f0": 300, "f1": 4500, "gain": 0.06}]}
