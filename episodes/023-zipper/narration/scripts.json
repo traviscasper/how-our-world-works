@@ -1,0 +1,50 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Pull a closed zipper sideways as hard as you can. It holds. Then one little slider opens it with two fingers."
+  ],
+  [
+   "s_teeth",
+   "Each tooth has a bump on top and a hollow underneath, and the bumps sit inside the hollows."
+  ],
+  [
+   "s_trap",
+   "So every tooth is trapped by its neighbors. It cannot slip out sideways."
+  ],
+  [
+   "s_slide",
+   "Inside, the slider is shaped like the letter Y. It tilts the teeth in, one at a time, so each bump finds its hollow."
+  ],
+  [
+   "s_open",
+   "Slide it back, and a wedge in the middle pries them apart."
+  ],
+  [
+   "s_lock",
+   "And on many zippers, when the tab lies flat, a tiny pin drops between the teeth to lock it."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "ticks",
+   "from": "s_slide",
+   "to": "s_lock",
+   "d0": 0,
+   "d1": -0.4,
+   "f0": 2600,
+   "rate": 14,
+   "gain": 0.06
+  },
+  {
+   "type": "thump",
+   "from": "s_lock",
+   "to": "end",
+   "d0": 3.1,
+   "f0": 320,
+   "gain": 0.14
+  }
+ ]
+}

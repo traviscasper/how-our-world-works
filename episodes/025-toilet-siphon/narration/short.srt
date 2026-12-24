@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:02,437
+A toilet has no motor and no pump.
+
+2
+00:00:02,437 --> 00:00:04,367
+So what pulls everything away?
+
+3
+00:00:04,767 --> 00:00:07,119
+Push the handle, and a rubber flap lifts.
+
+4
+00:00:07,119 --> 00:00:10,219
+All the water in the tank drops into the bowl at once.
+
+5
+00:00:10,619 --> 00:00:13,662
+That rush climbs over a hidden bend in the pipe.
+
+6
+00:00:13,662 --> 00:00:19,115
+Once the bend is full, water falling down the far side pulls the rest along behind it.
+
+7
+00:00:19,515 --> 00:00:21,793
+When the bowl runs low, air slips in.
+
+8
+00:00:21,793 --> 00:00:22,224
+Gurgle.
+
+9
+00:00:22,224 --> 00:00:23,395
+And the pull stops.
+
+10
+00:00:23,795 --> 00:00:27,319
+Meanwhile, a float sank with the water and opened a valve.
+
+11
+00:00:27,319 --> 00:00:30,905
+The tank fills, the float rises, and shuts the valve again.

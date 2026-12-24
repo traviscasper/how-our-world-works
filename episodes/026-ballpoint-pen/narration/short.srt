@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:04,332
+At the tip of this pen is one tiny metal ball, and it does all the work.
+
+2
+00:00:04,732 --> 00:00:07,947
+The ball sits in a socket that wraps past its middle.
+
+3
+00:00:07,947 --> 00:00:10,131
+It can spin, but it cannot fall out.
+
+4
+00:00:10,531 --> 00:00:12,879
+As you write, the paper turns the ball.
+
+5
+00:00:12,879 --> 00:00:16,132
+The top picks up ink, and rolls it down onto the page.
+
+6
+00:00:16,532 --> 00:00:18,678
+The ink is thick, almost like paste.
+
+7
+00:00:18,678 --> 00:00:21,064
+Thin ink would leak right past the ball.
+
+8
+00:00:21,464 --> 00:00:24,117
+And when you stop, the ball is also the cap.
+
+9
+00:00:24,117 --> 00:00:26,529
+It keeps the ink inside from drying out.

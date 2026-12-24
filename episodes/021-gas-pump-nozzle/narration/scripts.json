@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "This nozzle has no electronics, and it still knows when your tank is full."],
+ ["s_flow", "Squeeze the handle, and fuel races through a narrow throat. That speed makes suction."],
+ ["s_sip", "The suction sips air through a little tube, from a tiny hole near the tip."],
+ ["s_block", "Then the fuel rises and covers the hole. No more air. Now the suction can only pull on this thin rubber disk."],
+ ["s_snap", "The disk jumps up, the pin lets go of the handle, and a spring slams the valve shut. Click."]],
+ "fx": [{"type": "hiss", "from": "s_flow", "to": "s_snap", "d0": 0.9, "d1": 1.8, "f0": 200, "f1": 2400, "gain": 0.05}, {"type": "bubbles", "from": "s_flow", "to": "s_snap", "d0": 1.2, "d1": 1.6, "f0": 180, "f1": 520, "rate": 12, "gain": 0.035}, {"type": "thump", "from": "s_snap", "to": "end", "d0": 1.6, "f0": 130, "gain": 0.22}]}

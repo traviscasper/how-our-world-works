@@ -1,0 +1,8 @@
+{
+ "number": 21,
+ "title": "How a gas pump knows when to stop",
+ "spec": "spec.json",
+ "models": {
+  "machine": "gas-pump-nozzle.glb"
+ }
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:04,256
+This nozzle has no electronics, and it still knows when your tank is full.
+
+2
+00:00:04,656 --> 00:00:08,059
+Squeeze the handle, and fuel races through a narrow throat.
+
+3
+00:00:08,059 --> 00:00:09,501
+That speed makes suction.
+
+4
+00:00:09,901 --> 00:00:13,884
+The suction sips air through a little tube, from a tiny hole near the tip.
+
+5
+00:00:14,283 --> 00:00:16,783
+Then the fuel rises and covers the hole.
+
+6
+00:00:16,783 --> 00:00:17,532
+No more air.
+
+7
+00:00:17,532 --> 00:00:20,968
+Now the suction can only pull on this thin rubber disk.
+
+8
+00:00:21,369 --> 00:00:26,309
+The disk jumps up, the pin lets go of the handle, and a spring slams the valve shut.
+
+9
+00:00:26,309 --> 00:00:26,662
+Click.

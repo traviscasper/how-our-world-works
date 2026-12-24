@@ -1,0 +1,1 @@
+import { run } from '../../../kit/short-runner.js'; import timing from '../narration/timing.json'; import scripts from '../narration/scripts.json'; import ep from './scene.js'; run(ep, timing, scripts);

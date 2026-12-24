@@ -1,0 +1,20 @@
+import { seg, lin, L } from '../../../kit/machine.js'; import { mixCam, lerp } from '../../../kit/stage.js';
+const STEPS = [['Block', '#D63A1E'], ['Lift', '#1C7BD4'], ['Line up', '#F0B400', '#0E1E26'], ['Wrong key', '#C92C86']], C = (y, z, d, az = 10, el = 6) => ({ t: [0, z / 100, -y / 100], az, el, d, fov: 30 }), PY = [40, 85, 130, 175, 220], CUT = [0, -14, 8, -20, -4], WRONG = [0, -14, 8, 6, -4], rad = Math.PI / 180;
+// the same key profile as the model, so the pins really ride on the notches
+const prof = (c, y) => y > 254 ? -34 : Math.max(-34, Math.min(20, ...c.map((h, i) => h + Math.max(0, Math.abs(y - PY[i]) - 7) * .95), -30 + (254 - y) * .95)), OUT = -330;
+export default {
+  build({ M }) { for (const k of ['line', 'kp_3', 'dp_3']) M.own(k); },
+  direct(t, c) {
+    const a = c.s_block.at, b = c.s_lift.at, p = c.s_line.at, w = c.s_wrong.at, s = { a, b, p, w, floor: null, shadow: 7, steps: t < a ? null : STEPS, pos: t < b ? lin(t, a, b) : t < p ? 1 + lin(t, b, p) : t < w ? 2 + lin(t, p, w) : 3 + .999 * lin(t, w, c.total) };
+    s.good = t < b + .4 ? lerp(OUT, -285, seg(t, 0, a)) : t < w + .3 ? lerp(-285, 0, seg(t, b + .4, b + 3.4)) : lerp(0, OUT - 150, seg(t, w + .3, w + .9)); s.bad = lerp(OUT - 100, 0, seg(t, w + .7, w + 2)); s.useBad = t > w + .65;
+    const jig = (x, n) => t > x && t < x + n ? 2.2 * Math.abs(Math.sin((t - x) * 9)) * Math.min(1, (x + n - t) * 4) : 0; s.turn = 90 * (seg(t, p + 4.7, p + 5.7) - seg(t, w - .15, w + .25)); s.jig = jig(a + 5.6, 1.2) + jig(w + 3.2, 1.3); s.cut = 1 - seg(t, p + 3.7, p + 4.5) + seg(t, w + .1, w + .5); s.glow = seg(t, p + 2.1, p + 2.6) * (1 - seg(t, p + 4, p + 4.6)); s.red = seg(t, w + 2, w + 2.5);
+    s.cam = mixCam(C(-45, 45, 24, 24, 12), C(-20, 50, 21, 14, 8), seg(t, 0, a)); s.cam = mixCam(s.cam, C(130, 70, 10.6, 8, 5), seg(t, a - .1, a + 1.5)); s.cam = mixCam(s.cam, C(60, 45, 15.5, 10, 7), seg(t, b - .3, b + .7)); s.cam = mixCam(s.cam, C(130, 45, 11, 8, 6), seg(t, b + 1.6, b + 3.6)); s.cam = mixCam(s.cam, C(130, 40, 14, 38, 15), seg(t, p + 3.6, p + 4.9)); s.cam = mixCam(s.cam, C(100, 45, 14.5, 10, 6), seg(t, w - .1, w + .8)); s.cam = mixCam(s.cam, C(160, 50, 9.4, 8, 5), seg(t, w + 1.5, w + 2.9));
+    s.labels = [L(t, a + 1.3, b - .2, 'Two pins', [11, 85, 50], { side: 'l', dy: 2 }), L(t, a + 2.4, b - .2, 'Spring', [9, 220, 150], { side: 'r', dy: -2 }), L(t, a + 4.2, b - .2, 'Jammed here', [11, 220, 60], { side: 'r', dy: 3, fill: '#D63A1E', color: '#fff' }), L(t, b + 2.2, p + .3, 'Notches', [5, 130, 0], { side: 'l', dy: 4, fill: '#1C7BD4', color: '#fff' }), L(t, p + 2.3, p + 3.9, 'One line', [12, 262, 60], { side: 'r', dy: -3, fill: '#F0B400' }), L(t, p + 5, w - .1, 'It turns', [0, 284, 30], { side: 'r', dy: 2, fill: '#F0B400' }), L(t, w + 2.4, 99, 'Too high', [11, 175, 60], { side: 'r', dy: -3, fill: '#D63A1E', color: '#fff' })]; return s;
+  },
+  pose({ M }, s) {
+    const f = s.turn + s.jig, S = Math.sin(f * rad), K = Math.cos(f * rad), set = (k, y, z) => { M.n[k].position.set(z * S, z * K, -y); M.spin(k, 'y', f); };
+    M.cut({ axis: 'x', from: 62, to: 0, t: Math.min(1, s.cut) }); M.n.cam.visible = true; M.show(['plug_full'], s.cut < 1); for (const k of ['plug_full', 'plug_cut', 'cam']) M.spin(k, 'y', f); M.show('key', !s.useBad); M.show('key_wrong', s.useBad); set('key', s.good, 0); set('key_wrong', s.bad, 0); const c = s.useBad ? WRONG : CUT, off = s.useBad ? s.bad : s.good;
+    PY.forEach((y, i) => { const len = 60 - CUT[i], z = Math.max(-34, prof(c, y - off)); set('kp_' + i, y, z); const top = Math.abs(s.turn) > 1 ? 60 : z + len; M.move('dp_' + i, 0, 0, top); M.move('sp_' + i, 0, 0, top + 42); M.n['sp_' + i].scale.y = (196 - top - 42) / 100; });
+    const l = M.mat('line'); l.color.set('#FFD23C'); l.emissive.set('#FFC400'); l.emissiveIntensity = 1.4; M.show('line', s.glow > .02); M.n.line.scale.set(1, 1, Math.max(.01, s.glow)); for (const k of ['kp_3', 'dp_3']) { const m = M.mat(k); if (k === 'kp_3') m.color.set(s.red > .5 ? '#D63A1E' : '#1C7BD4'); m.emissive.set('#FF2A10'); m.emissiveIntensity = .5 * s.red * (k === 'kp_3' ? 1 : 0); }
+  }
+};

@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:04,880
+Drop in a coin, and this machine has less than a second to decide if it is real.
+
+2
+00:00:05,280 --> 00:00:08,569
+The coin rolls down a slope, past a row of sensors.
+
+3
+00:00:08,569 --> 00:00:09,859
+It never even stops.
+
+4
+00:00:10,259 --> 00:00:12,284
+First, it crosses beams of light.
+
+5
+00:00:12,284 --> 00:00:15,416
+The longer the beams stay dark, the wider the coin.
+
+6
+00:00:15,816 --> 00:00:19,403
+Then it passes a coil of wire with a small magnetic field.
+
+7
+00:00:19,403 --> 00:00:22,310
+Every metal disturbs that field in its own way.
+
+8
+00:00:22,710 --> 00:00:25,616
+The chip compares the results with coins it knows.
+
+9
+00:00:25,616 --> 00:00:28,464
+A match opens the gate, and out comes your snack.
+
+10
+00:00:28,864 --> 00:00:33,224
+A fake fails the test, the gate stays shut, and it drops into the return.

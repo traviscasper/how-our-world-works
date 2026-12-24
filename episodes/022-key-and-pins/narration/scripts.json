@@ -1,0 +1,54 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This lock has five tiny gates, and the right key opens them all at once."
+  ],
+  [
+   "s_block",
+   "Each gate is a stack of two pins. With no key, springs push the top pins down, and they jam the cylinder in place."
+  ],
+  [
+   "s_lift",
+   "Slide in a key, and every notch lifts its stack by a different amount."
+  ],
+  [
+   "s_line",
+   "With the right key, all five splits land on one line. Nothing crosses the gap, so the cylinder turns."
+  ],
+  [
+   "s_wrong",
+   "Cut just one notch wrong, and one pin sits across the line. It stays locked."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "ticks",
+   "from": "s_lift",
+   "to": "s_line",
+   "d0": 0.4,
+   "d1": 0,
+   "f0": 2400,
+   "rate": 7,
+   "gain": 0.08
+  },
+  {
+   "type": "thump",
+   "from": "s_line",
+   "to": "s_wrong",
+   "d0": 5.0,
+   "f0": 180,
+   "gain": 0.2
+  },
+  {
+   "type": "thump",
+   "from": "s_wrong",
+   "to": "end",
+   "d0": 3.2,
+   "f0": 240,
+   "gain": 0.16
+  }
+ ]
+}

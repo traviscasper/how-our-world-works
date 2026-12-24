@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,294
+This alarm shines a light that it hopes it will never see.
+
+2
+00:00:03,694 --> 00:00:05,682
+Inside is a dark little chamber.
+
+3
+00:00:05,682 --> 00:00:10,902
+The light shines across it, but the sensor sits off to the side, so it sees nothing.
+
+4
+00:00:11,302 --> 00:00:15,481
+Curved black fins around the edge let air drift in, but keep room light out.
+
+5
+00:00:15,881 --> 00:00:21,057
+When smoke gets inside, the tiny particles bounce some of that light into the sensor.
+
+6
+00:00:21,057 --> 00:00:23,311
+Enough light, and the alarm goes off.
+
+7
+00:00:23,711 --> 00:00:30,520
+Another kind of alarm uses a speck of radioactive material, and it is quicker with fast, flaming fires.
+
+8
+00:00:30,520 --> 00:00:31,975
+Having both is safest.

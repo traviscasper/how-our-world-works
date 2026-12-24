@@ -1,0 +1,11 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 4.763,
+  "s_gas": 5.155,
+  "s_lift": 7.914,
+  "s_seesaw": 7.821,
+  "s_stay": 4.181
+ },
+ "episode": {}
+}

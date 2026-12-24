@@ -1,0 +1,8 @@
+{
+ "number": 26,
+ "title": "How a ballpoint pen rolls ink onto paper",
+ "spec": "spec.json",
+ "models": {
+  "machine": "ballpoint-pen.glb"
+ }
+}

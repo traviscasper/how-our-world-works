@@ -1,0 +1,68 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This little tab does two different jobs, and it switches between them in a split second."
+  ],
+  [
+   "s_gas",
+   "Gas inside the can pushes up on the lid, so shoving the little door down would be hard work."
+  ],
+  [
+   "s_lift",
+   "So job one is to let the gas out. As you lift, the nose presses down, the rivet pulls up, and a thin groove cracks. Psst."
+  ],
+  [
+   "s_seesaw",
+   "Now the pressure is gone, and job two begins. The tab tips over the rivet like a seesaw, and its nose pushes the door down."
+  ],
+  [
+   "s_stay",
+   "The groove stops before it goes all the way around, so the door stays attached."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "bubbles",
+   "from": "s_gas",
+   "to": "s_lift",
+   "d0": 0,
+   "d1": 0,
+   "f0": 400,
+   "f1": 1200,
+   "rate": 14,
+   "gain": 0.03
+  },
+  {
+   "type": "thump",
+   "from": "s_lift",
+   "to": "end",
+   "d0": 6.3,
+   "f0": 420,
+   "decay": 14,
+   "gain": 0.25
+  },
+  {
+   "type": "hiss",
+   "from": "s_lift",
+   "to": "s_seesaw",
+   "d0": 6.3,
+   "d1": 0.8,
+   "f0": 2500,
+   "f1": 9000,
+   "gain": 0.09
+  },
+  {
+   "type": "ticks",
+   "from": "s_seesaw",
+   "to": "s_stay",
+   "d0": 2.6,
+   "d1": -0.6,
+   "f0": 900,
+   "rate": 11,
+   "gain": 0.05
+  }
+ ]
+}

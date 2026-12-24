@@ -1,0 +1,8 @@
+{
+ "number": 25,
+ "title": "How a toilet empties itself with no motor",
+ "spec": "spec.json",
+ "models": {
+  "machine": "toilet-siphon.glb"
+ }
+}

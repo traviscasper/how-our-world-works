@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:03,383
+Pull a closed zipper sideways as hard as you can.
+
+2
+00:00:03,383 --> 00:00:03,959
+It holds.
+
+3
+00:00:03,959 --> 00:00:07,093
+Then one little slider opens it with two fingers.
+
+4
+00:00:07,493 --> 00:00:12,700
+Each tooth has a bump on top and a hollow underneath, and the bumps sit inside the hollows.
+
+5
+00:00:13,100 --> 00:00:15,673
+So every tooth is trapped by its neighbors.
+
+6
+00:00:15,673 --> 00:00:17,350
+It cannot slip out sideways.
+
+7
+00:00:17,750 --> 00:00:20,764
+Inside, the slider is shaped like the letter Y.
+
+8
+00:00:20,764 --> 00:00:25,126
+It tilts the teeth in, one at a time, so each bump finds its hollow.
+
+9
+00:00:25,526 --> 00:00:28,549
+Slide it back, and a wedge in the middle pries them apart.
+
+10
+00:00:28,948 --> 00:00:34,503
+And on many zippers, when the tab lies flat, a tiny pin drops between the teeth to lock it.

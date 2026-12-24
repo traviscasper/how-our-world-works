@@ -1,0 +1,8 @@
+{
+ "number": 23,
+ "title": "How a zipper locks itself shut",
+ "spec": "spec.json",
+ "models": {
+  "machine": "zipper.glb"
+ }
+}

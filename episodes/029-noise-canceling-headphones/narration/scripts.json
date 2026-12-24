@@ -1,0 +1,56 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "These headphones add more sound, and that is what makes it quiet."
+  ],
+  [
+   "s_hear",
+   "Sound is air, squeezed and stretched in waves. A tiny microphone hears the rumble coming."
+  ],
+  [
+   "s_flip",
+   "A chip makes the mirror image. Where the noise squeezes, the new sound stretches."
+  ],
+  [
+   "s_add",
+   "The speaker plays it right next to your ear, and the two add up to almost nothing."
+  ],
+  [
+   "s_limit",
+   "It works best on a low, steady rumble. High sounds change too fast, so the soft cushion has to block those."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "s_add",
+   "d0": -0.2,
+   "d1": 1.6,
+   "f0": 90,
+   "gain": 0.16
+  },
+  {
+   "type": "hum",
+   "from": "s_add",
+   "to": "s_limit",
+   "d0": 1.6,
+   "d1": 0,
+   "f0": 90,
+   "gain": 0.02
+  },
+  {
+   "type": "hiss",
+   "from": "s_limit",
+   "to": "end",
+   "d0": 2.6,
+   "d1": 0,
+   "f0": 2500,
+   "f1": 7000,
+   "gain": 0.03
+  }
+ ]
+}

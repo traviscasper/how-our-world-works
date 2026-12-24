@@ -1,0 +1,48 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This alarm shines a light that it hopes it will never see."
+  ],
+  [
+   "s_dark",
+   "Inside is a dark little chamber. The light shines across it, but the sensor sits off to the side, so it sees nothing."
+  ],
+  [
+   "s_fins",
+   "Curved black fins around the edge let air drift in, but keep room light out."
+  ],
+  [
+   "s_smoke",
+   "When smoke gets inside, the tiny particles bounce some of that light into the sensor. Enough light, and the alarm goes off."
+  ],
+  [
+   "s_other",
+   "Another kind of alarm uses a speck of radioactive material, and it is quicker with fast, flaming fires. Having both is safest."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hiss",
+   "from": "s_fins",
+   "to": "s_other",
+   "d0": 0,
+   "d1": 0,
+   "f0": 200,
+   "f1": 900,
+   "gain": 0.03
+  },
+  {
+   "type": "ticks",
+   "from": "s_smoke",
+   "to": "s_other",
+   "d0": 6.0,
+   "d1": -0.1,
+   "f0": 3100,
+   "rate": 4,
+   "gain": 0.09
+  }
+ ]
+}

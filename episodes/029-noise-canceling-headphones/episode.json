@@ -1,0 +1,8 @@
+{
+ "number": 29,
+ "title": "How headphones erase sound with more sound",
+ "spec": "spec.json",
+ "models": {
+  "machine": "noise-canceling-headphones.glb"
+ }
+}

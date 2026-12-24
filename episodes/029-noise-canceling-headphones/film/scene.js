@@ -1,0 +1,26 @@
+import { Cloud, seg, lin, win, L } from '../../../kit/machine.js'; import { mixCam, lerp, clamp01 } from '../../../kit/stage.js';
+const STEPS = [['Hear', '#1C7BD4'], ['Flip', '#C92C86'], ['Add', '#F0B400', '#0E1E26'], ['Limit', '#D63A1E']], C = (y, z, d, az = 10, el = 6) => ({ t: [0, z / 100, -y / 100], az, el, d, fov: 30 }), K = 2 * Math.PI / 125, TAU = .018; let air, ear, ph; const DT = 1 / 120;
+// pitch of the noise on screen (cycles per second, slowed down); it climbs in the last scene. The mirror wave is always TAU late, as in a real circuit.
+const at = T => { const q = Math.max(0, Math.min(ph.length - 2, (T + 5) / DT)), i = Math.floor(q); return lerp(ph[i], ph[i + 1], q - i); }, noise = T => Math.sin(at(T)), anti = T => -Math.sin(at(T - TAU));
+export default {
+  build({ group, M }) { air = new Cloud(group, 1100, { seed: 4 }); ear = new Cloud(group, 190, { seed: 9 }); for (const k of ['wire_a', 'wire_b', 'mic', 'chip', 'cushion']) M.own(k); },
+  direct(t, c) {
+    if (!ph) { ph = [0]; for (let T = -5; T < c.total + 3; T += DT) ph.push(ph.at(-1) + 2 * Math.PI * lerp(1.15, 7, seg(T, c.s_limit.at + 2.6, c.s_limit.at + 4)) * DT); }
+    const h = c.s_hear.at, f = c.s_flip.at, a = c.s_add.at, l = c.s_limit.at, s = { h, f, a, l, floor: null, shadow: 8, steps: t < h ? null : STEPS, pos: t < f ? lin(t, h, f) : t < a ? 1 + lin(t, f, a) : t < l ? 2 + lin(t, a, l) : 3 + .999 * lin(t, l, c.total) };
+    s.on = seg(t, a + .3, a + 1.4); s.hi = seg(t, l + 2.6, l + 4); s.gr = win(t, h + 3.2, 99, .5);
+    s.cam = mixCam(C(-40, 170, 24, 26, 8), C(20, 120, 20, 14, 6), seg(t, 0, h)); s.cam = mixCam(s.cam, C(150, 45, 13.5, 8, 5), seg(t, h - .2, h + 1.4)); s.cam = mixCam(s.cam, C(105, 0, 9.4, 12, 6), seg(t, h + 3.2, f)); s.cam = mixCam(s.cam, C(70, -22, 9.6, 14, 8), seg(t, f + .2, f + 1.6)); s.cam = mixCam(s.cam, C(25, -22, 9.6, 8, 5), seg(t, a - .2, a + 1.2)); s.cam = mixCam(s.cam, C(75, 5, 12.6, 10, 6), seg(t, l, l + 1.8));
+    s.labels = [L(t, h + 1.4, h + 3.4, 'Rumble', [10, 200, 60], { side: 'r', dy: -3, fill: '#1C7BD4', color: '#fff' }), L(t, h + 3.8, f + .4, 'Microphone', [9, 118, 62], { side: 'r', dy: -3, fill: '#F0B400' }), L(t, f + .5, a + .1, 'Chip', [6, 95, -44], { side: 'r', dy: 1 }), L(t, f + 2, a + .2, 'Speaker', [2, 57, 30], { side: 'l', dy: -4, fill: '#C92C86', color: '#fff' }), L(t, a + 1.9, l + .2, 'Quiet air', [6, 4, 26], { side: 'l', dy: -4, fill: '#F0B400' }), L(t, l + 4.9, 99, 'Soft cushion', [2, 24, 98], { side: 'l', dy: -3, fill: '#D63A1E', color: '#fff' })]; return s;
+  },
+  pose({ M }, s, t) {
+    const w = at(t), kk = K * lerp(1, 2.6, s.hi), A = lerp(17, 6.5, s.hi), tone = q => q > .35 ? '#0B4F9C' : q > -.2 ? '#4E93CC' : '#C4DDEB';
+    air.update(true, (i, d) => { const y = 128 + 330 * d[0], z = -190 + 420 * d[1], x = -40 + 60 * d[2], sq = -Math.cos(kk * y + w); return [x, y + A * Math.sin(kk * y + w), z, 2.7 * Math.min(1, (458 - y) / 60, (y - 126) / 6), tone(sq)]; });
+    const left = lerp(1, Math.abs(noise(t) + anti(t)) < 9 ? 2 * Math.sin(Math.PI * lerp(1.15, 7, s.hi) * TAU) : 1, s.on) * (1 - .75 * s.hi * (1 - s.on)), B = 11 * left; ear.update(true, (i, d) => { const y = -70 + 112 * d[0], r = y < 6 ? 7 : lerp(14, 62, clamp01((y - 6) / 30)), an = d[1] * 6.283, q = Math.sqrt(d[2]) * r; return [Math.abs(q * Math.cos(an)) * .5 + 1, y + B * Math.sin(K * y + w), q * Math.sin(an), 1.9, s.on > .5 && s.hi < .3 ? '#F7E3A1' : tone(-Math.cos(K * y + w) * left)]; });
+    M.move('driver', 0, 2.6 * Math.sin(w + Math.PI) * seg(t, s.f + 1.6, s.f + 2.4), 0); const glow = (k, c, v) => { const m = M.mat(k); m.emissive.set(c); m.emissiveIntensity = v; }; const beat = .5 + .5 * Math.sin(w); glow('mic', '#F0B400', .5 * win(t, s.h + 3.4, s.f + 1, .4)); glow('wire_a', '#FFB000', 1.2 * beat * seg(t, s.h + 3.4, s.h + 4)); glow('wire_b', '#FF2F92', 1.4 * (1 - beat) * seg(t, s.f + 1.4, s.f + 2)); glow('cushion', '#D63A1E', .5 * seg(t, s.l + 4.7, s.l + 5.2));
+  },
+  // live traces: the noise, its mirror image, and the true sum of the two
+  draw(x, c, s, t, W, H, u) {
+    if (s.gr < .02) return; const X = 54 * u, Y = 1206 * u, w = 886 * u, h = 204 * u, mid = Y + 122 * u, amp = 46 * u, span = 2.6; x.save(); x.globalAlpha = s.gr; x.fillStyle = '#12303B'; x.beginPath(); x.roundRect(X, Y, w, h, 14 * u); x.fill(); x.textBaseline = 'middle'; x.font = `700 ${31 * u}px Overpass`;
+    const line = (fn, col, wd, from, al = 1) => { if (t < from) return; x.globalAlpha = s.gr * al; x.strokeStyle = col; x.lineWidth = wd * u; x.beginPath(); for (let i = 0; i <= 400; i++) { const T = t - span * (1 - i / 400); if (T < from) continue; const px = X + 20 * u + (w - 40 * u) * i / 400, py = mid - amp * fn(T); T - span / 400 < from || i === 0 ? x.moveTo(px, py) : x.lineTo(px, py); } x.stroke(); }, dim = seg(t, s.a + 1.2, s.a + 2);
+    line(noise, '#6FB6EE', 5, -9, lerp(1, .5, dim)); line(anti, '#FF77BD', 5, s.f + 1.5, lerp(1, .5, dim)); line(T => noise(T) + anti(T), '#FFE04A', 8, s.a + 1.2); x.globalAlpha = s.gr; const tx = (q, col, px) => { x.fillStyle = col; x.fillText(q, X + px * u, Y + 32 * u); }; tx('Noise', '#6FB6EE', 24); if (t > s.f + 1.5) tx('Mirror', '#FF77BD', 150); if (t > s.a + 1.2) tx(s.hi > .6 ? 'Left over: a lot' : 'Left over: almost nothing', '#FFE04A', 290); x.restore();
+  }
+};

@@ -1,0 +1,68 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Drop in a coin, and this machine has less than a second to decide if it is real."
+  ],
+  [
+   "s_roll",
+   "The coin rolls down a slope, past a row of sensors. It never even stops."
+  ],
+  [
+   "s_light",
+   "First, it crosses beams of light. The longer the beams stay dark, the wider the coin."
+  ],
+  [
+   "s_coil",
+   "Then it passes a coil of wire with a small magnetic field. Every metal disturbs that field in its own way."
+  ],
+  [
+   "s_yes",
+   "The chip compares the results with coins it knows. A match opens the gate, and out comes your snack."
+  ],
+  [
+   "s_no",
+   "A fake fails the test, the gate stays shut, and it drops into the return."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "ticks",
+   "from": "s_hook",
+   "to": "s_yes",
+   "d0": 0.6,
+   "d1": 0,
+   "f0": 3200,
+   "rate": 5,
+   "gain": 0.04
+  },
+  {
+   "type": "hum",
+   "from": "s_coil",
+   "to": "s_yes",
+   "d0": 0,
+   "d1": 0,
+   "f0": 220,
+   "gain": 0.03
+  },
+  {
+   "type": "thump",
+   "from": "s_yes",
+   "to": "s_no",
+   "d0": 4.9,
+   "f0": 110,
+   "gain": 0.2
+  },
+  {
+   "type": "thump",
+   "from": "s_no",
+   "to": "end",
+   "d0": 3.2,
+   "f0": 700,
+   "decay": 12,
+   "gain": 0.14
+  }
+ ]
+}

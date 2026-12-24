@@ -1,0 +1,8 @@
+{
+ "number": 24,
+ "title": "The two jobs hidden in a soda can tab",
+ "spec": "spec.json",
+ "models": {
+  "machine": "soda-can-tab.glb"
+ }
+}

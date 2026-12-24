@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:04,519
+This lock has five tiny gates, and the right key opens them all at once.
+
+2
+00:00:04,919 --> 00:00:07,028
+Each gate is a stack of two pins.
+
+3
+00:00:07,028 --> 00:00:12,144
+With no key, springs push the top pins down, and they jam the cylinder in place.
+
+4
+00:00:12,544 --> 00:00:16,492
+Slide in a key, and every notch lifts its stack by a different amount.
+
+5
+00:00:16,892 --> 00:00:20,185
+With the right key, all five splits land on one line.
+
+6
+00:00:20,185 --> 00:00:23,106
+Nothing crosses the gap, so the cylinder turns.
+
+7
+00:00:23,506 --> 00:00:27,226
+Cut just one notch wrong, and one pin sits across the line.
+
+8
+00:00:27,226 --> 00:00:28,235
+It stays locked.

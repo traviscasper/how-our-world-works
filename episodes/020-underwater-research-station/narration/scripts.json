@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Picture a laboratory on the seabed, with nobody inside. This one is imagined, but its main parts already exist."],
+ ["s_squeeze", "Every ten meters down adds the push of another whole atmosphere. So the hull is a ball, which spreads the squeeze evenly."],
+ ["s_power", "A cable from shore brings in electricity, and sends data back as flashes of light."],
+ ["s_explore", "Robot submarines swim out to map, film and collect. To get home, they listen for a sound from the station."],
+ ["s_dock", "They slide into a dock and recharge with no plug, across a small gap. In Norway, a robot has already done this ninety meters down."]],
+ "fx": [{"type": "hiss", "from": "s_hook", "to": "end", "f0": 60, "f1": 420, "gain": 0.05}, {"type": "bubbles", "from": "s_hook", "to": "end", "f0": 180, "f1": 480, "rate": 3, "gain": 0.02}, {"type": "hum", "from": "s_power", "to": "end", "f0": 58, "gain": 0.022}, {"type": "whine", "from": "s_explore", "to": "end", "f0": 210, "gain": 0.014}, {"type": "ticks", "from": "s_explore", "to": "s_dock", "d0": 2.6, "rate": 1.4, "f0": 1300, "gain": 0.05}]}

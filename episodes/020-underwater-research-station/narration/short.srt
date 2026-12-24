@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:03,944
+Picture a laboratory on the seabed, with nobody inside.
+
+2
+00:00:03,944 --> 00:00:07,639
+This one is imagined, but its main parts already exist.
+
+3
+00:00:08,039 --> 00:00:11,874
+Every ten meters down adds the push of another whole atmosphere.
+
+4
+00:00:11,874 --> 00:00:15,231
+So the hull is a ball, which spreads the squeeze evenly.
+
+5
+00:00:15,631 --> 00:00:20,622
+A cable from shore brings in electricity, and sends data back as flashes of light.
+
+6
+00:00:21,022 --> 00:00:24,224
+Robot submarines swim out to map, film and collect.
+
+7
+00:00:24,224 --> 00:00:27,615
+To get home, they listen for a sound from the station.
+
+8
+00:00:28,015 --> 00:00:32,557
+They slide into a dock and recharge with no plug, across a small gap.
+
+9
+00:00:32,557 --> 00:00:36,507
+In Norway, a robot has already done this ninety meters down.

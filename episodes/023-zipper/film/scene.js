@@ -1,0 +1,18 @@
+import { seg, lin, L } from '../../../kit/machine.js'; import { mixCam, lerp } from '../../../kit/stage.js';
+const STEPS = [['Teeth', '#1C7BD4'], ['Trap', '#D63A1E'], ['Close', '#F0B400', '#0E1E26'], ['Open', '#2E8B57'], ['Lock', '#C92C86']], C = (y, z, d, az = 10, el = 6) => ({ t: [0, z / 100, -y / 100], az, el, d, fov: 30 }), N = 26, Z0 = -260, D = z => 55 * (1 - Math.exp(-((Math.max(0, z + 25) / 70) ** 2)));
+export default {
+  build({ M }) { for (const k of ['front', 'crown', 'tl_7', 'tr_7', 'tr_6']) M.own(k); for (const k of ['tl_7', 'tr_7', 'tr_6']) M.n[k].traverse(m => { if (m.isMesh && m.userData.mat === 'painted') { m.material = M.mats.painted; m.userData.own = 0; } }); },
+  direct(t, c) {
+    const a = c.s_teeth.at, b = c.s_trap.at, p = c.s_slide.at, o = c.s_open.at, k = c.s_lock.at, s = { a, b, p, o, k, floor: null, shadow: 7, steps: t < a ? null : STEPS, pos: t < b ? lin(t, a, b) : t < p ? 1 + lin(t, b, p) : t < o ? 2 + lin(t, p, o) : t < k ? 3 + lin(t, o, k) : 4 + .999 * lin(t, k, c.total) };
+    // slider height: opens in the hook, sits high for the close-up, then closes, opens and closes again
+    s.z = 190 - 170 * seg(t, 4.4, 6.4) + 190 * seg(t, a + .1, a + 1.5); s.z = lerp(s.z, -40, seg(t, p - .1, p + .9)); s.z += 150 * lin(t, p + 1.6, o - .1) - 130 * seg(t, o + .1, k - .1) + 60 * seg(t, k + .2, k + 1.5);
+    s.pull = (t > 1 && t < 4.2 ? Math.max(0, Math.sin((t - 1) * 4)) : 0) + (t > b + 1.6 && t < p - .2 ? Math.max(0, Math.sin((t - b - 1.6) * 5)) : 0); s.clear = seg(t, p + .7, p + 1.7) * (1 - seg(t, k + 1.6, k + 2.4) * .6); s.flat = seg(t, k + 2.6, k + 3.3); s.lift = seg(t, 3.9, 4.5) * (1 - s.flat); s.near = seg(t, a + .5, a + 1.5) * (1 - seg(t, p - .1, p + .4));
+    s.cam = mixCam(C(0, 20, 17, 18, 8), C(0, -10, 14, 14, 6), seg(t, 0, 4)); s.cam = mixCam(s.cam, C(0, -117, 3.7, 6, 4), seg(t, a - .1, a + 1.8)); s.cam = mixCam(s.cam, C(0, 0, 6.8, 8, 5), seg(t, p - .2, p + 1.2)); const f = C(0, s.z + 8, 6.8, 10, 5); s.cam = mixCam(s.cam, f, seg(t, p + 1.2, p + 2.2)); s.cam = mixCam(s.cam, C(0, s.z, 6.4, 62, 8), seg(t, k + .5, k + 2.2));
+    s.labels = [L(t, a + 1.7, b - .1, 'Bump', [6.2, 3, 6], { side: 'l', dy: -3, node: 'tl_7', fill: '#1C7BD4', color: '#fff' }), L(t, a + 2.5, b - .1, 'Hollow', [6.2, 4, -3], { side: 'r', dy: 3, node: 'tr_7' }), L(t, b + 1.3, p - .2, 'Trapped', [6.2, 6, 0], { side: 'r', dy: -3, node: 'tr_7', fill: '#D63A1E', color: '#fff' }), L(t, p + 1.6, p + 4, 'Y shape', [8, 34, 22], { side: 'r', dy: -3, node: 'slider' }), L(t, p + 4, o - .1, 'Tilted tooth', [6, -14, 5], { side: 'l', dy: 3, node: 'slider', fill: '#F0B400' }), L(t, o + .7, k - .1, 'Wedge', [10, 0, 24], { side: 'r', dy: -3, node: 'slider', fill: '#D63A1E', color: '#fff' }), L(t, k + 2.4, 99, 'Tiny pin', [-4, 1, -23], { side: 'l', dy: 3, node: 'tab', fill: '#C92C86', color: '#fff' })]; return s;
+  },
+  pose({ M }, s, t) {
+    for (let i = 0; i < N; i++) for (const [k, sg, o] of [['tl_', -1, 0], ['tr_', 1, 10]]) { const z = Z0 + 20 * i + o, r = z - s.z, d = D(r), sl = (D(r + 2) - D(r - 2)) / 4, near = Math.exp(-((z + 110) ** 2) / 9000); M.move(k + i, 0, sg * (d + s.pull * .8 * near), z); M.spin(k + i, 'x', -sg * Math.atan(sl) * 57.3); }
+    for (const k of ['slider', 'wedge', 'front', 'crown', 'tab']) M.move(k, 0, 0, s.z); M.spin('tab', 'y', lerp(-1, -78, s.lift)); for (const k of ['front', 'crown']) { const m = M.mat(k); m.transparent = true; m.opacity = 1 - .9 * s.clear; m.depthWrite = s.clear < .5; } M.show('tab', s.clear < .6 || t > s.k + .4);
+    for (const k of ['tl_7', 'tr_7', 'tr_6']) M.n[k].traverse(m => { if (m.isMesh && m.userData.mat !== 'painted') { m.material.emissive.set('#FF3A10'); m.material.emissiveIntensity = .35 * s.pull * s.near; } });
+  }
+};

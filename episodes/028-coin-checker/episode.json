@@ -1,0 +1,8 @@
+{
+ "number": 28,
+ "title": "How a vending machine spots a fake coin",
+ "spec": "spec.json",
+ "models": {
+  "machine": "coin-checker.glb"
+ }
+}

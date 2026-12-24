@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,787
+These headphones add more sound, and that is what makes it quiet.
+
+2
+00:00:04,186 --> 00:00:07,192
+Sound is air, squeezed and stretched in waves.
+
+3
+00:00:07,192 --> 00:00:09,937
+A tiny microphone hears the rumble coming.
+
+4
+00:00:10,337 --> 00:00:12,041
+A chip makes the mirror image.
+
+5
+00:00:12,041 --> 00:00:14,882
+Where the noise squeezes, the new sound stretches.
+
+6
+00:00:15,282 --> 00:00:19,497
+The speaker plays it right next to your ear, and the two add up to almost nothing.
+
+7
+00:00:19,897 --> 00:00:22,323
+It works best on a low, steady rumble.
+
+8
+00:00:22,323 --> 00:00:26,666
+High sounds change too fast, so the soft cushion has to block those.

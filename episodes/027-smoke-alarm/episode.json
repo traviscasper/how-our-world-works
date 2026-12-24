@@ -1,0 +1,8 @@
+{
+ "number": 27,
+ "title": "How a smoke alarm sees smoke",
+ "spec": "spec.json",
+ "models": {
+  "machine": "smoke-alarm.glb"
+ }
+}
