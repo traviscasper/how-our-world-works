@@ -1,0 +1,49 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This boat is sailing toward the wind, with nothing pushing it from behind."
+  ],
+  [
+   "s_wing",
+   "A sail works like a wing standing on its end. Wind curves around it, and that pulls it sideways, and a little bit forward."
+  ],
+  [
+   "s_keel",
+   "Sideways is no use. So under the water there is a big fin, called a keel. It is very hard to push it sideways through the water."
+  ],
+  [
+   "s_sum",
+   "The keel cancels the sideways part. Only the forward part is left, so the boat slides ahead."
+  ],
+  [
+   "s_zig",
+   "It cannot point straight at the wind. About forty five degrees is as close as most boats get, so it zigzags its way there."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hiss",
+   "from": "s_hook",
+   "to": "end",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 250,
+   "f1": 1300,
+   "gain": 0.045
+  },
+  {
+   "type": "bubbles",
+   "from": "s_hook",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 160,
+   "f1": 420,
+   "rate": 5,
+   "gain": 0.03
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:03,956
+Take a curve fast enough, and your coffee slides right off the table.
+
+2
+00:00:04,356 --> 00:00:05,785
+Nothing is shoving the cup.
+
+3
+00:00:05,785 --> 00:00:09,226
+It is trying to go straight, while the train turns underneath it.
+
+4
+00:00:09,626 --> 00:00:12,745
+So this train leans into the curve, like a bicycle.
+
+5
+00:00:12,745 --> 00:00:16,416
+Now gravity pulls back the other way, and the cup stays put.
+
+6
+00:00:16,816 --> 00:00:22,176
+Sensors feel the curve begin, and pistons tilt the body by up to about eight degrees.
+
+7
+00:00:22,176 --> 00:00:24,321
+The wheels stay flat on the rails.
+
+8
+00:00:24,721 --> 00:00:26,994
+The lean is not there to stop a crash.
+
+9
+00:00:26,994 --> 00:00:30,465
+It lets the train go faster without throwing you sideways.

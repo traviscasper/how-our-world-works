@@ -1,0 +1,8 @@
+{
+ "number": 47,
+ "title": "How an airbag decides in a blink",
+ "spec": "spec.json",
+ "models": {
+  "machine": "airbag.glb"
+ }
+}

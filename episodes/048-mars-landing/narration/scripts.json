@@ -1,0 +1,61 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "To land a car on Mars, you have about seven minutes to stop."
+  ],
+  [
+   "s_shield",
+   "It hits the air at over twelve thousand miles an hour. A heat shield does most of the braking."
+  ],
+  [
+   "s_chute",
+   "Then a giant parachute opens, while it is still faster than sound."
+  ],
+  [
+   "s_jet",
+   "But the air is too thin to finish the job. So the rover drops free, under a jetpack."
+  ],
+  [
+   "s_crane",
+   "Near the ground, the jetpack slows to a crawl, and lowers the rover on cables."
+  ],
+  [
+   "s_away",
+   "The wheels touch down. The cables are cut, and the jetpack flies off to crash far away."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hiss",
+   "from": "s_shield",
+   "to": "s_chute",
+   "d0": 0.2,
+   "d1": 0,
+   "f0": 120,
+   "f1": 1500,
+   "gain": 0.12
+  },
+  {
+   "type": "thump",
+   "from": "s_chute",
+   "to": "s_jet",
+   "d0": 1.1,
+   "d1": 0,
+   "f0": 80,
+   "gain": 0.25
+  },
+  {
+   "type": "hiss",
+   "from": "s_jet",
+   "to": "end",
+   "d0": 2.6,
+   "d1": -1.4,
+   "f0": 300,
+   "f1": 2400,
+   "gain": 0.08
+  }
+ ]
+}

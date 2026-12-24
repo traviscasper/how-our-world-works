@@ -1,0 +1,8 @@
+{
+ "number": 46,
+ "title": "How a train leans into a curve",
+ "spec": "spec.json",
+ "models": {
+  "machine": "tilting-train.glb"
+ }
+}

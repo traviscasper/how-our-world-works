@@ -1,0 +1,8 @@
+{
+ "number": 45,
+ "title": "How an icebreaker uses its own weight",
+ "spec": "spec.json",
+ "models": {
+  "machine": "icebreaker.glb"
+ }
+}

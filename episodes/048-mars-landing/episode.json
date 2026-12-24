@@ -1,0 +1,8 @@
+{
+ "number": 48,
+ "title": "How to land a car-sized rover on Mars",
+ "spec": "spec.json",
+ "models": {
+  "machine": "mars-landing.glb"
+ }
+}

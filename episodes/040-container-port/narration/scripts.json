@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Every box on this ship has the same eight corners. That is the whole trick."
+  ],
+  [
+   "s_lock",
+   "A crane lowers a steel frame onto the box. At each corner, a pin drops into a hole, and twists."
+  ],
+  [
+   "s_lift",
+   "Locked. The crane lifts it off the ship, and sets it on a truck. Then it goes back for the next one."
+  ],
+  [
+   "s_stack",
+   "In the yard, boxes wait in stacks, sorted by where they go next."
+  ],
+  [
+   "s_many",
+   "Several cranes work on one ship at once. Even so, a giant ship can take a day or more."
+  ],
+  [
+   "s_why",
+   "Before this, people carried cargo off by hand, piece by piece."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "thump",
+   "from": "s_lock",
+   "to": "s_lift",
+   "d0": 4.2,
+   "d1": 0,
+   "f0": 420,
+   "decay": 14,
+   "gain": 0.18
+  },
+  {
+   "type": "hum",
+   "from": "s_lift",
+   "to": "s_why",
+   "d0": 0,
+   "d1": 0,
+   "f0": 70,
+   "f1": 95,
+   "gain": 0.06
+  }
+ ]
+}

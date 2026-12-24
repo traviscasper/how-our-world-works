@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Spin a ship's propeller too hard, and the water around it starts to boil, while it is still cold."],
+ ["s_low", "One face of each blade pulls so hard that the pressure crashes. At low enough pressure, water turns to vapor with no heat at all."],
+ ["s_burst", "The bubbles drift back into normal pressure, and collapse. Next to metal, each one fires a tiny jet of water at the surface."],
+ ["s_pit", "One jet does almost nothing. Millions of them can chew holes in solid metal."],
+ ["s_end", "So designers make blades wide and gently curved, to spread the pull, and keep the bubbles away."]],
+ "fx": [{"type": "hum", "from": "s_hook", "to": "end", "f0": 56, "gain": 0.04}, {"type": "chop", "from": "s_hook", "to": "s_burst", "f0": 70, "gain": 0.04}, {"type": "bubbles", "from": "s_hook", "to": "s_burst", "d0": 1.2, "f0": 500, "f1": 2200, "rate": 30, "gain": 0.03}, {"type": "ticks", "from": "s_pit", "to": "s_end", "rate": 26, "f0": 2200, "gain": 0.03}, {"type": "chop", "from": "s_end", "to": "end", "f0": 60, "gain": 0.03}]}

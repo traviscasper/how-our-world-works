@@ -1,0 +1,70 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This is a car crash, slowed down hundreds of times."
+  ],
+  [
+   "s_sense",
+   "A tiny chip feels the car slow down. In a few thousandths of a second, it has to decide. Pothole, or crash?"
+  ],
+  [
+   "s_fire",
+   "It is a crash. A spark sets off a chemical, and it turns into a burst of gas."
+  ],
+  [
+   "s_fill",
+   "The bag fills in about thirty thousandths of a second. You could not even blink that fast."
+  ],
+  [
+   "s_vent",
+   "Then it does something surprising. It lets the gas back out, through small holes, so your head sinks in softly."
+  ],
+  [
+   "s_belt",
+   "It works best together with your seat belt, which holds you in the right place."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "thump",
+   "from": "s_hook",
+   "to": "end",
+   "d0": 2.2,
+   "f0": 45,
+   "decay": 1.6,
+   "gain": 0.3
+  },
+  {
+   "type": "thump",
+   "from": "s_fire",
+   "to": "end",
+   "d0": 2.0,
+   "f0": 70,
+   "decay": 2.5,
+   "gain": 0.25
+  },
+  {
+   "type": "hiss",
+   "from": "s_fire",
+   "to": "s_vent",
+   "d0": 2.0,
+   "d1": -1.5,
+   "f0": 300,
+   "f1": 2500,
+   "gain": 0.06
+  },
+  {
+   "type": "hiss",
+   "from": "s_vent",
+   "to": "s_belt",
+   "d0": 2.2,
+   "d1": 0,
+   "f0": 1200,
+   "f1": 6000,
+   "gain": 0.03
+  }
+ ]
+}

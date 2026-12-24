@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,338
+This ship is about to climb a hill, and no pump will help it.
+
+2
+00:00:03,738 --> 00:00:07,715
+It sails into a giant concrete box, and the gates close behind it.
+
+3
+00:00:08,115 --> 00:00:09,242
+Then a valve opens.
+
+4
+00:00:09,242 --> 00:00:15,945
+Water from the lake above runs down through tunnels in the floor, and the ship floats up like a toy in a bathtub.
+
+5
+00:00:16,344 --> 00:00:20,456
+When the water is level with the next step, the gates ahead swing open.
+
+6
+00:00:20,456 --> 00:00:22,252
+It sails in, and does it again.
+
+7
+00:00:22,652 --> 00:00:25,752
+In Panama, ships climb eighty five feet this way.
+
+8
+00:00:25,752 --> 00:00:28,283
+The only engine lifting them is gravity.

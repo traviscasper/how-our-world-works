@@ -1,0 +1,61 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "A black box is not black. It is bright orange, so searchers can find it."
+  ],
+  [
+   "s_tail",
+   "It rides near the tail, the part of a plane most likely to hold together."
+  ],
+  [
+   "s_core",
+   "What matters is a few memory chips, sealed inside a shell of steel or titanium."
+  ],
+  [
+   "s_hit",
+   "That shell has to take a hit of thirty four hundred times the force of gravity."
+  ],
+  [
+   "s_fire",
+   "Thick insulation slows the heat. It is tested in fire, at two thousand degrees, for up to an hour."
+  ],
+  [
+   "s_ping",
+   "And if it sinks, water switches on a beacon. It can call out for ninety days."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "thump",
+   "from": "s_hit",
+   "to": "s_fire",
+   "d0": 2.0,
+   "d1": 0,
+   "f0": 70,
+   "gain": 0.32
+  },
+  {
+   "type": "hiss",
+   "from": "s_fire",
+   "to": "s_ping",
+   "d0": 0.8,
+   "d1": 0,
+   "f0": 200,
+   "f1": 1400,
+   "gain": 0.08
+  },
+  {
+   "type": "ticks",
+   "from": "s_ping",
+   "to": "end",
+   "d0": 1.2,
+   "d1": 0,
+   "f0": 1800,
+   "rate": 1,
+   "gain": 0.09
+  }
+ ]
+}

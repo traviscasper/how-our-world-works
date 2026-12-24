@@ -1,0 +1,18 @@
+import { Flow, Cloud, seg, lin, win, L } from '../../../kit/machine.js'; import { mixCam, lerp, clamp01 } from '../../../kit/stage.js';
+const STEPS = [['Enter', '#7D868A'], ['Fill', '#1C7BD4'], ['Next step', '#2B9E97'], ['Lake', '#F0B400', '#0E1E26']], C = (y, z, d, az = 14, el = 9) => ({ t: [-.3, z / 100, -y / 100], az, el, d, fov: 30 }); let f1, f0, up1, up0;
+const T1 = [[-14, 660, 104], [-14, 600, 60], [-14, 540, 0], [-14, 480, -22], [-14, 400, -26], [-14, 200, -26]], T0 = [[-14, 230, -20], [-14, 160, -60], [-14, 120, -84], [-14, 20, -88], [-14, -120, -88]];
+export default {
+  build(c) { const g = c.group, M = c.M; M.own('sea').own('water_1').own('water_2').own('lake'); c.S.camera.far = 400; f1 = new Flow(g, T1, { n: 80, size: 4, spread: 18, color: '#4FB0FF' }); f0 = new Flow(g, T0, { n: 70, size: 4, spread: 18, color: '#4FB0FF' }); up1 = new Cloud(g, 70, { seed: 4 }); up0 = new Cloud(g, 70, { seed: 5 }); },
+  direct(t, c) {
+    const a = c.s_enter.at, b = c.s_fill.at, n = c.s_next.at, e = c.s_end.at, s = { a, b, n, e, floor: null, shadow: 13, fog: [70, 200], bg: '#B7C6CB', steps: t < a ? null : STEPS, pos: t < b ? lin(t, a, b) : t < n ? 1 + lin(t, b, n) : t < e ? 2 + lin(t, n, e) : 3 + .999 * lin(t, e, c.total) };
+    s.ga = 1 - seg(t, a + 2.2, b + .3); s.l1 = 70 * seg(t, b + 1, n - .1); s.v0 = win(t, b + .5, n - .1, .5); s.gb = seg(t, n + .3, n + 1.5) * (1 - seg(t, n + 3.3, n + 4)); s.l2 = 70 + 70 * seg(t, n + 4, e + .3); s.v1 = win(t, n + 3.8, e + .2, .4); s.gc = seg(t, e + .3, e + 1.4);
+    s.y = lerp(-520, 0, seg(t, -.6, a + 2.4)) + 310 * seg(t, n + 1.1, n + 3.6) + 560 * seg(t, e + 1.1, c.total + 2.2); s.z = s.y < 80 ? s.l1 : s.l2; if (t > n && s.y < 200) s.z = 70;
+    s.cam = mixCam(C(-330, 40, 26, 30, 10), C(-160, 40, 24, 22, 9), seg(t, 0, a)); s.cam = mixCam(s.cam, C(20, 20, 17.5, 16, 8), seg(t, a, b)); s.cam = mixCam(s.cam, C(170, 40, 25, 12, 7), seg(t, b + .2, b + 1.8)); s.cam = mixCam(s.cam, C(60, 30, 18, 14, 7), seg(t, b + 3.4, n - .3)); s.cam = mixCam(s.cam, C(310, 80, 20, 16, 8), seg(t, n + .8, n + 3.2)); s.cam = mixCam(s.cam, C(330, 90, 38, 24, 11), seg(t, e, e + 3.2));
+    s.labels = [L(t, .9, a - .1, 'Sea level', [-22, -260, 0], { side: 'l', dy: 3, fill: '#1C7BD4', color: '#fff' }), L(t, a + 2, b - .1, 'Gate shuts', [-30, -150, 60], { side: 'l', dy: -3 }), L(t, b + 1.4, b + 4, 'Valve', [-14, 190, -30], { side: 'l', dy: 3, fill: '#F0B400' }), L(t, b + 2.4, n - .2, 'Tunnel', [-14, 20, -88], { side: 'r', dy: 2.4 }), L(t, n + 4.4, e - .1, 'Fills again', [-22, 400, s.l2 - 12], { side: 'r', dy: 2.6, fill: '#1C7BD4', color: '#fff' }), L(t, e + 2.4, 99, 'Lake', [-22, 640, 138], { side: 'r', dy: -3, fill: '#1C7BD4', color: '#fff' })]; return s;
+  },
+  pose({ M }, s, t) {
+    const lv = [['sea', -100, 0], ['water_1', -49.5, s.l1], ['water_2', 20.5, s.l2], ['lake', 90.5, 140]]; for (const [k, z0, z1] of lv) { M.n[k].scale.y = (z1 - z0) / 100; const m = M.mat(k); m.color.set('#1C7BD4'); m.opacity = .66; } const o = 88; M.spin('gate_a', 'z', -o * s.ga); M.spin('gate_b', 'z', o * s.gb); M.spin('gate_c', 'z', o * s.gc); M.move('valve_0', 0, 0, 30 * Math.max(s.v0, s.v1)); M.move('valve_1', 0, 0, 30 * s.v0);
+    M.move('ship', 0, s.y, s.z + .8 * Math.sin(t * 1.3)); M.spin('ship', 'x', .35 * Math.sin(t * 1.1)); f0.update(t * .28, s.v0); f1.update(t * .24, Math.max(s.v0, s.v1));
+    const jet = (cl, v, ys, z0, z1) => cl.update(v > .02, (i, d) => { const u = (d[0] + t * .7) % 1, r = 16 * u; return [-26 - 14 * d[1], ys[i % 4] + r * (d[2] - .5) * 2, lerp(z0, z1, u), (1.6 + 2.6 * u) * v * Math.min(1, u * 8, (1 - u) * 4), i % 3 ? '#8CCBFF' : '#FFFFFF']; }); jet(up0, s.v0, [-100, -40, 20, 80], -72, Math.min(-8, s.l1 - 34)); jet(up1, s.v1, [210, 270, 330, 390], -8, Math.min(72, s.l2 - 40));
+  }
+};

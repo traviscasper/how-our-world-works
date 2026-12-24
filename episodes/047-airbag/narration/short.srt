@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:03,121
+This is a car crash, slowed down hundreds of times.
+
+2
+00:00:03,521 --> 00:00:05,909
+A tiny chip feels the car slow down.
+
+3
+00:00:05,909 --> 00:00:09,293
+In a few thousandths of a second, it has to decide.
+
+4
+00:00:09,293 --> 00:00:10,488
+Pothole, or crash?
+
+5
+00:00:10,888 --> 00:00:11,770
+It is a crash.
+
+6
+00:00:11,770 --> 00:00:15,681
+A spark sets off a chemical, and it turns into a burst of gas.
+
+7
+00:00:16,081 --> 00:00:19,097
+The bag fills in about thirty thousandths of a second.
+
+8
+00:00:19,097 --> 00:00:21,052
+You could not even blink that fast.
+
+9
+00:00:21,452 --> 00:00:23,398
+Then it does something surprising.
+
+10
+00:00:23,398 --> 00:00:27,750
+It lets the gas back out, through small holes, so your head sinks in softly.
+
+11
+00:00:28,150 --> 00:00:32,104
+It works best together with your seat belt, which holds you in the right place.

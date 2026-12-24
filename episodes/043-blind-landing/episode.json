@@ -1,0 +1,8 @@
+{
+ "number": 43,
+ "title": "How a plane lands when the pilot cannot see",
+ "spec": "spec.json",
+ "models": {
+  "machine": "blind-landing.glb"
+ }
+}

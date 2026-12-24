@@ -1,0 +1,65 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This ship does not cut through the ice. It climbs on top of it."
+  ],
+  [
+   "s_bow",
+   "The bow is not sharp. It slopes, like the back of a spoon, so the engines can push it up onto the ice."
+  ],
+  [
+   "s_bend",
+   "Now thousands of tons are leaning on the edge. Ice is hard to crush, but much easier to bend."
+  ],
+  [
+   "s_crack",
+   "So it snaps, and the bow drops back down. Then it climbs, and does it again."
+  ],
+  [
+   "s_clear",
+   "The wide hull shoves the broken pieces aside, and leaves an open path for other ships."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 45,
+   "gain": 0.14
+  },
+  {
+   "type": "hiss",
+   "from": "s_hook",
+   "to": "end",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 100,
+   "f1": 500,
+   "gain": 0.04
+  },
+  {
+   "type": "thump",
+   "from": "s_crack",
+   "to": "end",
+   "d0": 0.45,
+   "f0": 60,
+   "decay": 2.5,
+   "gain": 0.3
+  },
+  {
+   "type": "thump",
+   "from": "s_crack",
+   "to": "end",
+   "d0": 4.2,
+   "f0": 55,
+   "decay": 2.5,
+   "gain": 0.22
+  }
+ ]
+}

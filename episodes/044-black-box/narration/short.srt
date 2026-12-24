@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:01,826
+A black box is not black.
+
+2
+00:00:01,826 --> 00:00:04,726
+It is bright orange, so searchers can find it.
+
+3
+00:00:05,126 --> 00:00:09,091
+It rides near the tail, the part of a plane most likely to hold together.
+
+4
+00:00:09,491 --> 00:00:14,292
+What matters is a few memory chips, sealed inside a shell of steel or titanium.
+
+5
+00:00:14,692 --> 00:00:19,034
+That shell has to take a hit of thirty four hundred times the force of gravity.
+
+6
+00:00:19,434 --> 00:00:21,454
+Thick insulation slows the heat.
+
+7
+00:00:21,454 --> 00:00:25,560
+It is tested in fire, at two thousand degrees, for up to an hour.
+
+8
+00:00:25,960 --> 00:00:28,569
+And if it sinks, water switches on a beacon.
+
+9
+00:00:28,569 --> 00:00:30,468
+It can call out for ninety days.

@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 3.179,
+  "s_beams": 6.224,
+  "s_even": 4.641,
+  "s_slope": 5.895,
+  "s_cross": 4.333,
+  "s_decide": 6.61
+ },
+ "episode": {}
+}

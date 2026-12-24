@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "This ship is about to climb a hill, and no pump will help it."],
+ ["s_enter", "It sails into a giant concrete box, and the gates close behind it."],
+ ["s_fill", "Then a valve opens. Water from the lake above runs down through tunnels in the floor, and the ship floats up like a toy in a bathtub."],
+ ["s_next", "When the water is level with the next step, the gates ahead swing open. It sails in, and does it again."],
+ ["s_end", "In Panama, ships climb eighty five feet this way. The only engine lifting them is gravity."]],
+ "fx": [{"type": "hiss", "from": "s_hook", "to": "end", "f0": 120, "f1": 900, "gain": 0.03}, {"type": "hum", "from": "s_hook", "to": "s_fill", "f0": 52, "gain": 0.035}, {"type": "hiss", "from": "s_fill", "to": "s_next", "d0": 0.8, "f0": 160, "f1": 2200, "gain": 0.05}, {"type": "bubbles", "from": "s_fill", "to": "s_next", "d0": 1, "f0": 150, "f1": 460, "rate": 14, "gain": 0.035}, {"type": "hiss", "from": "s_next", "to": "s_end", "d0": 3.4, "f0": 160, "f1": 2200, "gain": 0.045}, {"type": "hum", "from": "s_next", "to": "end", "f0": 52, "gain": 0.03}]}

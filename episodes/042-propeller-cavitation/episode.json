@@ -1,0 +1,8 @@
+{
+ "number": 42,
+ "title": "How bubbles chew holes in a propeller",
+ "spec": "spec.json",
+ "models": {
+  "machine": "propeller-cavitation.glb"
+ }
+}

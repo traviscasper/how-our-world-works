@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:02,997
+Every box on this ship has the same eight corners.
+
+2
+00:00:02,997 --> 00:00:04,316
+That is the whole trick.
+
+3
+00:00:04,716 --> 00:00:07,503
+A crane lowers a steel frame onto the box.
+
+4
+00:00:07,503 --> 00:00:10,954
+At each corner, a pin drops into a hole, and twists.
+
+5
+00:00:11,354 --> 00:00:11,746
+Locked.
+
+6
+00:00:11,746 --> 00:00:14,887
+The crane lifts it off the ship, and sets it on a truck.
+
+7
+00:00:14,887 --> 00:00:16,850
+Then it goes back for the next one.
+
+8
+00:00:17,250 --> 00:00:21,134
+In the yard, boxes wait in stacks, sorted by where they go next.
+
+9
+00:00:21,535 --> 00:00:24,205
+Several cranes work on one ship at once.
+
+10
+00:00:24,205 --> 00:00:27,210
+Even so, a giant ship can take a day or more.
+
+11
+00:00:27,610 --> 00:00:31,494
+Before this, people carried cargo off by hand, piece by piece.

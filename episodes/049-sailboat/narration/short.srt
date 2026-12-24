@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:04,330
+This boat is sailing toward the wind, with nothing pushing it from behind.
+
+2
+00:00:04,730 --> 00:00:07,457
+A sail works like a wing standing on its end.
+
+3
+00:00:07,457 --> 00:00:12,064
+Wind curves around it, and that pulls it sideways, and a little bit forward.
+
+4
+00:00:12,464 --> 00:00:13,665
+Sideways is no use.
+
+5
+00:00:13,665 --> 00:00:17,018
+So under the water there is a big fin, called a keel.
+
+6
+00:00:17,018 --> 00:00:20,435
+It is very hard to push it sideways through the water.
+
+7
+00:00:20,835 --> 00:00:23,072
+The keel cancels the sideways part.
+
+8
+00:00:23,072 --> 00:00:26,652
+Only the forward part is left, so the boat slides ahead.
+
+9
+00:00:27,052 --> 00:00:29,251
+It cannot point straight at the wind.
+
+10
+00:00:29,251 --> 00:00:34,246
+About forty five degrees is as close as most boats get, so it zigzags its way there.

@@ -1,0 +1,50 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "The pilot cannot see the runway. But the plane can hear it."
+  ],
+  [
+   "s_beams",
+   "Beyond the far end, an antenna sends out two radio beams, side by side, each with its own tone."
+  ],
+  [
+   "s_even",
+   "Hear both tones equally, and you are lined up. More of one, and you have drifted."
+  ],
+  [
+   "s_slope",
+   "A second antenna does the same thing, up and down. It marks a gentle slope, about three degrees."
+  ],
+  [
+   "s_cross",
+   "On the screen, that becomes a cross. Keep it centered, and you are on the path."
+  ],
+  [
+   "s_decide",
+   "On most of these landings, the pilot must see the lights by a set height. If not, they climb away and try again."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 95,
+   "gain": 0.05
+  },
+  {
+   "type": "hum",
+   "from": "s_beams",
+   "to": "s_slope",
+   "d0": 0,
+   "d1": 0,
+   "f0": 300,
+   "gain": 0.02
+  }
+ ]
+}

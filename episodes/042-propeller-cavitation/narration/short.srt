@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:05,766
+Spin a ship's propeller too hard, and the water around it starts to boil, while it is still cold.
+
+2
+00:00:06,166 --> 00:00:10,005
+One face of each blade pulls so hard that the pressure crashes.
+
+3
+00:00:10,005 --> 00:00:13,967
+At low enough pressure, water turns to vapor with no heat at all.
+
+4
+00:00:14,367 --> 00:00:18,045
+The bubbles drift back into normal pressure, and collapse.
+
+5
+00:00:18,045 --> 00:00:22,169
+Next to metal, each one fires a tiny jet of water at the surface.
+
+6
+00:00:22,569 --> 00:00:24,263
+One jet does almost nothing.
+
+7
+00:00:24,263 --> 00:00:27,108
+Millions of them can chew holes in solid metal.
+
+8
+00:00:27,508 --> 00:00:33,136
+So designers make blades wide and gently curved, to spread the pull, and keep the bubbles away.

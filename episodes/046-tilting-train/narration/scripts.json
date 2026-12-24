@@ -1,0 +1,57 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Take a curve fast enough, and your coffee slides right off the table."
+  ],
+  [
+   "s_why",
+   "Nothing is shoving the cup. It is trying to go straight, while the train turns underneath it."
+  ],
+  [
+   "s_lean",
+   "So this train leans into the curve, like a bicycle. Now gravity pulls back the other way, and the cup stays put."
+  ],
+  [
+   "s_how",
+   "Sensors feel the curve begin, and pistons tilt the body by up to about eight degrees. The wheels stay flat on the rails."
+  ],
+  [
+   "s_fast",
+   "The lean is not there to stop a crash. It lets the train go faster without throwing you sideways."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 75,
+   "gain": 0.08
+  },
+  {
+   "type": "hiss",
+   "from": "s_hook",
+   "to": "end",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 120,
+   "f1": 700,
+   "gain": 0.04
+  },
+  {
+   "type": "whine",
+   "from": "s_how",
+   "to": "s_fast",
+   "d0": 2,
+   "d1": -1.5,
+   "f0": 150,
+   "f1": 190,
+   "gain": 0.04
+  }
+ ]
+}

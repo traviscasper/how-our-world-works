@@ -1,0 +1,8 @@
+{
+ "number": 41,
+ "title": "How a ship climbs over land",
+ "spec": "spec.json",
+ "models": {
+  "machine": "canal-lock.glb"
+ }
+}

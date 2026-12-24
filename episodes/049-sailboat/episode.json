@@ -1,0 +1,8 @@
+{
+ "number": 49,
+ "title": "How a sailboat moves toward the wind",
+ "spec": "spec.json",
+ "models": {
+  "machine": "sailboat.glb"
+ }
+}

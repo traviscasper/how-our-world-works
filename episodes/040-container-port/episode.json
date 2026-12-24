@@ -1,0 +1,8 @@
+{
+ "number": 40,
+ "title": "How a port empties a ship of thousands of boxes",
+ "spec": "spec.json",
+ "models": {
+  "machine": "container-port.glb"
+ }
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:03,717
+To land a car on Mars, you have about seven minutes to stop.
+
+2
+00:00:04,118 --> 00:00:07,227
+It hits the air at over twelve thousand miles an hour.
+
+3
+00:00:07,227 --> 00:00:09,474
+A heat shield does most of the braking.
+
+4
+00:00:09,874 --> 00:00:13,569
+Then a giant parachute opens, while it is still faster than sound.
+
+5
+00:00:13,969 --> 00:00:16,568
+But the air is too thin to finish the job.
+
+6
+00:00:16,568 --> 00:00:19,106
+So the rover drops free, under a jetpack.
+
+7
+00:00:19,506 --> 00:00:24,305
+Near the ground, the jetpack slows to a crawl, and lowers the rover on cables.
+
+8
+00:00:24,705 --> 00:00:26,071
+The wheels touch down.
+
+9
+00:00:26,071 --> 00:00:30,045
+The cables are cut, and the jetpack flies off to crash far away.
