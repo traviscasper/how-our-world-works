@@ -1,0 +1,27 @@
+1
+00:00:00,250 --> 00:00:02,896
+Where do escalator steps go when they disappear?
+
+2
+00:00:02,896 --> 00:00:04,164
+Follow this yellow one.
+
+3
+00:00:04,564 --> 00:00:09,485
+Under the floor, a motor turns a big toothed wheel, and the wheel pulls a chain of steps.
+
+4
+00:00:09,885 --> 00:00:13,550
+Every step rolls on two sets of wheels, on two separate tracks.
+
+5
+00:00:13,550 --> 00:00:16,517
+The gap between those tracks keeps your step level.
+
+6
+00:00:16,917 --> 00:00:21,127
+Near the top, the tracks level out, so the stairs melt into a flat floor.
+
+7
+00:00:21,527 --> 00:00:26,782
+Then the step rolls around the wheel and heads back down, upside down, right under your feet.

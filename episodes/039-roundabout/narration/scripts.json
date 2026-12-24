@@ -1,0 +1,41 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This intersection has thirty two places where two cars can meet. This one has eight."
+  ],
+  [
+   "s_cross",
+   "At a normal crossing, paths cut straight across each other, and one mistake can happen at full speed."
+  ],
+  [
+   "s_circle",
+   "A roundabout bends every path into one circle. Everyone goes around the same way."
+  ],
+  [
+   "s_yield",
+   "The rule is simple. Let the cars already in the circle go first."
+  ],
+  [
+   "s_flow",
+   "Nobody sits at an empty red light. You slow down, find a gap, and slip in."
+  ],
+  [
+   "s_safe",
+   "Crashes still happen, but slower, and at an angle. Deadly ones drop by about ninety percent."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 85,
+   "gain": 0.04
+  }
+ ]
+}

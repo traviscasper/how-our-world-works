@@ -1,0 +1,8 @@
+{
+ "number": 36,
+ "title": "How a subway train knows the next one is ahead",
+ "spec": "spec.json",
+ "models": {
+  "machine": "subway-spacing.glb"
+ }
+}

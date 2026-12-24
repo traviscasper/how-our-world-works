@@ -1,0 +1,8 @@
+{
+ "number": 39,
+ "title": "How a roundabout beats a red light",
+ "spec": "spec.json",
+ "models": {
+  "machine": "roundabout.glb"
+ }
+}

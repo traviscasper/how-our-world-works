@@ -1,0 +1,8 @@
+{
+ "number": 37,
+ "title": "How a building falls into its own footprint",
+ "spec": "spec.json",
+ "models": {
+  "machine": "building-demolition.glb"
+ }
+}

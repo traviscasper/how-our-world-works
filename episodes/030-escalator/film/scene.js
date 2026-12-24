@@ -1,0 +1,15 @@
+import { seg, lin, L } from '../../../kit/machine.js'; import { mixCam, lerp } from '../../../kit/stage.js'; import PT from './path.json';
+const STEPS = [['Pull', '#1C7BD4'], ['Two tracks', '#D63A1E'], ['Flatten', '#F0B400', '#0E1E26'], ['Return', '#2E8B57']], C = (y, z, d, az = 10, el = 6) => ({ t: [0, z / 100, -y / 100], az, el, d, fov: 30 }), n = PT.pts.length, at = s => { const q = ((s / PT.total) % 1 + 1) % 1 * n, i = Math.floor(q), a = PT.pts[i % n], b = PT.pts[(i + 1) % n], u = q - i; let d = b[2] - a[2]; if (d > 180) d -= 360; if (d < -180) d += 360; return [lerp(a[0], b[0], u), lerp(a[1], b[1], u), a[2] + d * u]; }; let topS;
+export default {
+  build({ M }) { let b = 1e9; PT.pts.forEach((p, i) => { const d = Math.abs(p[0] - PT.ye) + Math.abs(p[1] - 254); if (d < b) b = d, topS = i / n * PT.total; }); M.own('step_0'); },
+  direct(t, c) {
+    const a = c.s_chain.at, b = c.s_track.at, f = c.s_flat.at, u = c.s_under.at, s = { a, b, f, u, floor: null, shadow: 11, steps: t < a ? null : STEPS, pos: t < b ? lin(t, a, b) : t < f ? 1 + lin(t, b, f) : t < u ? 2 + lin(t, f, u) : 3 + .999 * lin(t, u, c.total) };
+    const v = 42; s.S = topS + v * (t - u); const [y, z] = at(s.S); s.y = y; s.zz = z;
+    s.cam = mixCam(C(-30, 120, 30, 16, 6), C(-40, 110, 28, 12, 5), seg(t, 0, a)); s.cam = mixCam(s.cam, C(PT.ye - 30, 200, 10.5, 24, 5), seg(t, a - .1, a + 1.5)); s.cam = mixCam(s.cam, C(y + 8, z - 4, 7, 14, 4), seg(t, b - .3, b + 1.4)); s.cam = mixCam(s.cam, C(PT.ye - 70, 222, 9.5, 14, 5), seg(t, f - .3, f + 1.2)); s.cam = mixCam(s.cam, C(PT.ye - 40, 195, 9.5, 14, 4), seg(t, u - .2, u + 1.3)); s.cam = mixCam(s.cam, C(20, 110, 26, 12, 5), seg(t, c.total - 1.9, c.total + .2));
+    s.labels = [L(t, 1.7, a - .1, 'This step', [60, 0, 9], { side: 'r', dy: 4, node: 'step_0', fill: '#F0B400' }), L(t, c.total - 1.2, 99, 'Here it is', [60, 0, 0], { side: 'r', dy: 4, node: 'step_0', fill: '#F0B400' }), L(t, a + 1.4, b - .2, 'Motor', [10, PT.ye - 70, 118], { side: 'l', dy: 3, fill: '#1C7BD4', color: '#fff' }), L(t, a + 2.4, b - .2, 'Toothed wheel', [80, PT.ye + 24, 236], { side: 'r', dy: 2 }), L(t, b + 1.5, f - .2, 'Wheel on track 1', [72, 0, 0], { side: 'r', dy: -4, node: 'step_0' }), L(t, b + 2.6, f - .2, 'Wheel on track 2', [59, -13, -19], { side: 'l', dy: 3, node: 'step_0', fill: '#D63A1E', color: '#fff' }), L(t, f + 1.5, u - .1, 'Flat floor', [60, PT.ye - 80, 264], { side: 'l', dy: -3, fill: '#F0B400' }), L(t, u + 2.6, c.total - 1.6, 'Upside down', [60, 0, 0], { side: 'l', dy: 3, node: 'step_0', fill: '#2E8B57', color: '#fff' })]; return s;
+  },
+  pose({ M }, s) {
+    const put = (k, S, d = 0) => { const [y, z, a] = at(S); M.move(k, 0, y, z); M.spin(k, 'x', a); return [y, z, a]; }; for (let i = 0; i < PT.n; i++) put('step_' + i, s.S + i * PT.total / PT.n); const w = -s.S / 34 * 57.2958; M.spin('drive', 'x', w); M.spin('idler', 'x', w);
+    const r = at(s.S - 3 * PT.total / PT.n); M.move('rider', -8, r[0] - 2, r[1] + 10); M.show('rider', r[2] === 0 && r[0] < PT.ye - 24 && r[0] > -345);
+  }
+};

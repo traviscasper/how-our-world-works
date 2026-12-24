@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 2.605,
+  "s_cable": 5.294,
+  "s_water": 5.021,
+  "s_gas": 3.771,
+  "s_sewer": 6.532,
+  "s_paint": 4.656
+ },
+ "episode": {}
+}

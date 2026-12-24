@@ -1,0 +1,8 @@
+{
+ "number": 38,
+ "title": "How a whole power grid keeps the same beat",
+ "spec": "spec.json",
+ "models": {
+  "machine": "grid-frequency.glb"
+ }
+}

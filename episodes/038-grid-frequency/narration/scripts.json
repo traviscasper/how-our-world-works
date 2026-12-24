@@ -1,0 +1,71 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "These power plants are far apart, and yet they all spin to the same beat."
+  ],
+  [
+   "s_beat",
+   "In the United States, that beat is sixty pulses every second, on one shared set of wires."
+  ],
+  [
+   "s_more",
+   "Now a whole city switches on. The generators suddenly have to push harder, and the beat starts to slow."
+  ],
+  [
+   "s_gov",
+   "A controller feels it slip and opens the valve. More steam, more push, and the beat recovers."
+  ],
+  [
+   "s_shed",
+   "If it fell too far, some neighborhoods would be switched off to save the rest."
+  ],
+  [
+   "s_new",
+   "Solar panels and batteries have no heavy spinning parts, so their electronics can be taught to help hold the beat."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "s_more",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 60,
+   "gain": 0.15
+  },
+  {
+   "type": "hum",
+   "from": "s_more",
+   "to": "s_gov",
+   "d0": 0,
+   "d1": 0,
+   "f0": 60,
+   "f1": 54,
+   "gain": 0.17
+  },
+  {
+   "type": "hum",
+   "from": "s_gov",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 54,
+   "f1": 60,
+   "gain": 0.15
+  },
+  {
+   "type": "hiss",
+   "from": "s_gov",
+   "to": "s_shed",
+   "d0": 1,
+   "d1": 0,
+   "f0": 900,
+   "f1": 5000,
+   "gain": 0.03
+  }
+ ]
+}

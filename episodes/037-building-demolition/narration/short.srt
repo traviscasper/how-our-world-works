@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:04,423
+This tower will fall straight down, and gravity will do almost all of the work.
+
+2
+00:00:04,823 --> 00:00:07,563
+First, crews strip the building down to its skeleton.
+
+3
+00:00:07,963 --> 00:00:09,846
+A building stands on its columns.
+
+4
+00:00:09,846 --> 00:00:13,612
+Break the right few, and the floors above have nothing under them.
+
+5
+00:00:14,012 --> 00:00:17,458
+So the columns go in order, a fraction of a second apart.
+
+6
+00:00:17,458 --> 00:00:18,789
+The middle goes first.
+
+7
+00:00:19,189 --> 00:00:23,127
+The falling middle pulls the outer walls inward, away from the neighbors.
+
+8
+00:00:23,527 --> 00:00:26,203
+A few seconds of falling can take months of planning.

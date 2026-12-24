@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:03,924
+This intersection has thirty two places where two cars can meet.
+
+2
+00:00:03,924 --> 00:00:05,015
+This one has eight.
+
+3
+00:00:05,415 --> 00:00:11,085
+At a normal crossing, paths cut straight across each other, and one mistake can happen at full speed.
+
+4
+00:00:11,485 --> 00:00:14,366
+A roundabout bends every path into one circle.
+
+5
+00:00:14,366 --> 00:00:16,496
+Everyone goes around the same way.
+
+6
+00:00:16,896 --> 00:00:18,023
+The rule is simple.
+
+7
+00:00:18,023 --> 00:00:20,635
+Let the cars already in the circle go first.
+
+8
+00:00:21,035 --> 00:00:23,243
+Nobody sits at an empty red light.
+
+9
+00:00:23,243 --> 00:00:25,776
+You slow down, find a gap, and slip in.
+
+10
+00:00:26,176 --> 00:00:29,329
+Crashes still happen, but slower, and at an angle.
+
+11
+00:00:29,329 --> 00:00:31,916
+Deadly ones drop by about ninety percent.

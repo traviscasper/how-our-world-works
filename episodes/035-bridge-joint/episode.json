@@ -1,0 +1,8 @@
+{
+ "number": 35,
+ "title": "Why bridges need room to stretch",
+ "spec": "spec.json",
+ "models": {
+  "machine": "bridge-joint.glb"
+ }
+}

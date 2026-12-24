@@ -1,0 +1,8 @@
+{
+ "number": 33,
+ "title": "How a tower crane makes itself taller",
+ "spec": "spec.json",
+ "models": {
+  "machine": "tower-crane.glb"
+ }
+}

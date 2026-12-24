@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:04,346
+These power plants are far apart, and yet they all spin to the same beat.
+
+2
+00:00:04,746 --> 00:00:10,339
+In the United States, that beat is sixty pulses every second, on one shared set of wires.
+
+3
+00:00:10,739 --> 00:00:12,449
+Now a whole city switches on.
+
+4
+00:00:12,449 --> 00:00:16,755
+The generators suddenly have to push harder, and the beat starts to slow.
+
+5
+00:00:17,155 --> 00:00:20,143
+A controller feels it slip and opens the valve.
+
+6
+00:00:20,143 --> 00:00:23,005
+More steam, more push, and the beat recovers.
+
+7
+00:00:23,405 --> 00:00:27,490
+If it fell too far, some neighborhoods would be switched off to save the rest.
+
+8
+00:00:27,890 --> 00:00:34,194
+Solar panels and batteries have no heavy spinning parts, so their electronics can be taught to help hold the beat.

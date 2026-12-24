@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:02,855
+Under this street corner, there is a second city.
+
+2
+00:00:03,255 --> 00:00:04,866
+Near the top are the cables.
+
+3
+00:00:04,866 --> 00:00:08,549
+Power, phone, and internet, threaded through pipes of their own.
+
+4
+00:00:08,949 --> 00:00:11,167
+A little deeper is the drinking water.
+
+5
+00:00:11,167 --> 00:00:13,969
+It is under pressure, so it can even run uphill.
+
+6
+00:00:14,370 --> 00:00:18,141
+Gas often keeps to the other side of the street, away from the water.
+
+7
+00:00:18,541 --> 00:00:20,780
+Deepest of all is usually the sewer.
+
+8
+00:00:20,780 --> 00:00:25,073
+It has no pressure, only gravity, so every pipe has to lean downhill.
+
+9
+00:00:25,473 --> 00:00:28,150
+So before anyone digs, crews paint the street.
+
+10
+00:00:28,150 --> 00:00:30,128
+Each color marks a different pipe.

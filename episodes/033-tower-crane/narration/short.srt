@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:01,373
+Who lifts the crane?
+
+2
+00:00:01,373 --> 00:00:02,216
+The crane does.
+
+3
+00:00:02,616 --> 00:00:05,902
+First, a steel cage wraps around the top of the tower.
+
+4
+00:00:05,902 --> 00:00:09,068
+The crew takes out the bolts, and the cage holds on.
+
+5
+00:00:09,468 --> 00:00:13,770
+Then a hydraulic ram pushes everything above it higher, and a gap opens.
+
+6
+00:00:14,170 --> 00:00:17,028
+The crane has already picked up its own next piece.
+
+7
+00:00:17,028 --> 00:00:19,719
+It rolls into the gap, and the crew bolts it in.
+
+8
+00:00:20,119 --> 00:00:23,923
+Do that again and again, and the crane grows right along with the building.

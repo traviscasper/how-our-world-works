@@ -1,0 +1,60 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "In a dark tunnel, the driver may not see the next train. So the rails watch for it."
+  ],
+  [
+   "s_block",
+   "The track is split into sections. A small electric current runs through the rails of each one, to a signal."
+  ],
+  [
+   "s_short",
+   "When a train rolls in, its steel wheels join the two rails, and the current takes the shortcut."
+  ],
+  [
+   "s_red",
+   "The signal loses its current, and that turns the light red for the train behind."
+  ],
+  [
+   "s_fail",
+   "A broken rail does the same thing. If something fails, it fails to red."
+  ],
+  [
+   "s_radio",
+   "Newer trains also report by radio, so the safe gap can move along with them."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_block",
+   "to": "s_short",
+   "d0": 0,
+   "d1": 0,
+   "f0": 120,
+   "gain": 0.04
+  },
+  {
+   "type": "thump",
+   "from": "s_short",
+   "to": "s_red",
+   "d0": 1.2,
+   "d1": 0,
+   "f0": 120,
+   "gain": 0.18
+  },
+  {
+   "type": "hum",
+   "from": "s_radio",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 70,
+   "f1": 110,
+   "gain": 0.05
+  }
+ ]
+}

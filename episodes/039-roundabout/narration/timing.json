@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 4.765,
+  "s_cross": 5.67,
+  "s_circle": 5.011,
+  "s_yield": 3.739,
+  "s_flow": 4.741,
+  "s_safe": 5.74
+ },
+ "episode": {}
+}

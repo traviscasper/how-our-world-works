@@ -1,0 +1,8 @@
+{
+ "number": 34,
+ "title": "How a tunnel gets dug under a living city",
+ "spec": "spec.json",
+ "models": {
+  "machine": "tunnel-boring-machine.glb"
+ }
+}

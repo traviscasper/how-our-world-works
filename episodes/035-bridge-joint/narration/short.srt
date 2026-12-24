@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:03,102
+This bridge is longer in summer than it is in winter.
+
+2
+00:00:03,502 --> 00:00:05,871
+Steel swells a tiny bit as it warms.
+
+3
+00:00:05,871 --> 00:00:07,253
+But bridges are long.
+
+4
+00:00:07,253 --> 00:00:13,309
+A thousand feet of steel can grow almost eight inches, between a freezing day and a hot one.
+
+5
+00:00:13,709 --> 00:00:16,774
+Lock both ends in place, and it has nowhere to go.
+
+6
+00:00:16,774 --> 00:00:19,289
+It would bend, or break its own supports.
+
+7
+00:00:19,689 --> 00:00:23,787
+So one end is held, and the other end rests on a bearing that can slide.
+
+8
+00:00:24,187 --> 00:00:27,555
+And in the road, steel fingers fit between each other.
+
+9
+00:00:27,555 --> 00:00:31,298
+The gap opens and closes, and your tires roll right over it.

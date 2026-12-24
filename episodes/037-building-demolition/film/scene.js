@@ -1,0 +1,20 @@
+import { Cloud, seg, lin, win, L } from '../../../kit/machine.js'; import { mixCam, lerp, clamp01 } from '../../../kit/stage.js';
+const STEPS = [['Strip', '#5C6468'], ['Columns', '#D63A1E'], ['Order', '#F0B400', '#0E1E26'], ['Pull in', '#1C7BD4'], ['Plan', '#2E8B57']], C = (y, z, d, az = 30, el = 6) => ({ t: [0, z / 100, -y / 100], az, el, d, fov: 30 }), flat = c => m => { m.onBeforeCompile = () => {}; m.customProgramCacheKey = () => 'flat' + c; m.color.set(c); m.roughness = .92; }, H = 46, N = 9, BY = [-100, 0, 100]; let dust, puff;
+export default {
+  tune: { gravel: flat('#A79F92'), concrete: flat('#B9B4A8'), insulation: flat('#C8B49A') }, build({ group, S }) { S.camera.far = 400; dust = new Cloud(group, 460, { seed: 3 }); puff = new Cloud(group, 90, { seed: 5 }); },
+  direct(t, c) {
+    const a = c.s_strip.at, b = c.s_columns.at, o = c.s_order.at, p = c.s_pull.at, e = c.s_plan.at, s = { a, b, o, p, e, floor: null, shadow: 13, fog: [70, 230], bg: '#B9C6CA', steps: t < a ? null : STEPS, pos: t < b ? lin(t, a, b) : t < o ? 1 + lin(t, b, o) : t < p ? 2 + lin(t, o, p) : t < e ? 3 + lin(t, p, e) : 4 + .999 * lin(t, e, c.total) };
+    s.go = o + 2.6; s.outer = p + .35 - s.go; s.cam = mixCam(C(0, 190, 38, 36, 5), C(0, 190, 35, 30, 5), seg(t, 0, a)); s.cam = mixCam(s.cam, C(0, 60, 17, 30, 8), seg(t, b, b + 1.6)); s.cam = mixCam(s.cam, C(0, 170, 34, 22, 6), seg(t, o, o + 1.6)); s.cam = mixCam(s.cam, C(0, 130, 34, 26, 8), seg(t, p + .5, e));
+    s.labels = [L(t, a + 1, b, 'Walls out', [92, 0, 330], { side: 'l', dy: -5 }), L(t, b + 1, o, 'Column', [84, -50, 24], { side: 'l', dy: 3, fill: '#D63A1E', color: '#fff' }), L(t, b + 2.2, o, 'Floor', [92, 60, 42], { side: 'r', dy: -5 }), L(t, o + 1.2, p - .2, 'Middle first', [84, 0, 30], { side: 'r', dy: -5, fill: '#F0B400' }), L(t, p + .3, e - .6, 'Walls lean in', [92, -150, 300], { side: 'l', dy: -5, fill: '#1C7BD4', color: '#fff' }), L(t, e + .6, 99, 'Neighbor still stands', [90, 300, 330], { side: 'r', dy: -4, fill: '#2E8B57', color: '#fff' })]; return s;
+  },
+  pose({ M }, s, t) {
+    const strip = f => seg(t, s.a + .4 + (N - 1 - f) * .13, s.a + 1.1 + (N - 1 - f) * .13); let max = 0;
+    for (let b = 0; b < 3; b++) for (let f = 0; f < N; f++) {
+      const delay = s.go + (b === 1 ? 0 : s.outer) + f * .05, z0 = f * H, dt = Math.max(0, t - delay), rest = 5 + f * 6.2 * (b === 1 ? 1 : .8), fall = Math.min(z0 - rest > 0 ? z0 - rest : z0 * .4 + 30, 84 * dt * dt), k = clamp01(fall / Math.max(60, z0)), hit = fall >= (z0 - rest) && dt > .3 ? 1 : 0, side = b === 0 ? 1 : b === 2 ? -1 : 0, lean = side * clamp01(dt / 1.5), z = z0 - fall, dy = lean * (18 + 5.5 * f), tilt = side * 13 * clamp01(dt / 1.1) * (1 - .6 * hit) + (b === 1 ? 5 * Math.sin(f * 2.1) * clamp01(dt) : 0);
+      M.move(`slab_${b}_${f}`, 0, dy, z - z0); M.spin(`slab_${b}_${f}`, 'x', -tilt); M.show(`slab_${b}_${f}`, dt < 3.4); const cut = (f === 0 || f === 1 || f === 4); M.move(`col_${b}_${f}`, 0, dy, z - z0); M.spin(`col_${b}_${f}`, 'x', -tilt); M.show(`col_${b}_${f}`, cut ? dt < .04 : dt < 1.8 + .05 * f); max = Math.max(max, dt); const q = strip(f), n = `skin_${b}_${f}`; M.show(n, q < .98); M.move(n, 60 * q, 0, -30 * q); M.n[n].scale.x = 1;
+    }
+    M.show('rubble', max > 2.6); M.move('rubble', 0, 0, -60 * (1 - seg(max, 2.6, 4)));
+    const T = t - s.go, g = clamp01(T / 3.8), fade = 1 - .8 * seg(t, s.e + .4, s.e + 3); dust.update(T > .1, (i, d) => { const b = clamp01(T * .75 - d[0] * 1.8); if (b <= 0) return null; const y = 330 * (d[1] - .5) * (1 + .5 * g), z = (20 + 150 * d[2] * g) * (.35 + .65 * b) * (1 - .55 * Math.abs(y) / 260), x = -120 + 300 * d[3]; return [x, y, z, (9 + 19 * d[4]) * b * fade * g ** .5, d[2] > .5 ? '#E2DDD2' : '#CFC8BA']; });
+    puff.update(T > -.05 && T < s.outer + 1, (i, d) => { const mid = i % 3 !== 0, t0 = mid ? 0 : s.outer, f = [0, 1, 4][i % 9 % 3], u = (T - t0) / .7; if (u < 0 || u > 1) return null; const y = mid ? (i % 2 ? 50 : -50) : (i % 2 ? 150 : -150); return [80 + 40 * u * d[0], y + 46 * u * (d[1] - .5) * 2, f * H + 20 + 30 * (d[2] - .5), 11 * u ** .5 * (1 - u) + 2, '#E9E4DA']; });
+  }
+};

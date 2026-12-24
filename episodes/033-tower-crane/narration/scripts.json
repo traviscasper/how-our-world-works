@@ -1,0 +1,56 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Who lifts the crane? The crane does."
+  ],
+  [
+   "s_hold",
+   "First, a steel cage wraps around the top of the tower. The crew takes out the bolts, and the cage holds on."
+  ],
+  [
+   "s_push",
+   "Then a hydraulic ram pushes everything above it higher, and a gap opens."
+  ],
+  [
+   "s_slot",
+   "The crane has already picked up its own next piece. It rolls into the gap, and the crew bolts it in."
+  ],
+  [
+   "s_again",
+   "Do that again and again, and the crane grows right along with the building."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "whine",
+   "from": "s_push",
+   "to": "s_slot",
+   "d0": 0.6,
+   "d1": 0,
+   "f0": 140,
+   "f1": 190,
+   "gain": 0.05
+  },
+  {
+   "type": "thump",
+   "from": "s_slot",
+   "to": "s_again",
+   "d0": 4.4,
+   "f0": 90,
+   "gain": 0.22
+  },
+  {
+   "type": "ticks",
+   "from": "s_slot",
+   "to": "s_again",
+   "d0": 4.7,
+   "d1": 0.2,
+   "f0": 1500,
+   "rate": 9,
+   "gain": 0.05
+  }
+ ]
+}

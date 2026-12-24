@@ -1,0 +1,12 @@
+{
+ "film": {},
+ "short": {
+  "s_hook": 4.173,
+  "s_strip": 2.74,
+  "s_columns": 5.649,
+  "s_order": 4.777,
+  "s_pull": 3.938,
+  "s_plan": 2.676
+ },
+ "episode": {}
+}

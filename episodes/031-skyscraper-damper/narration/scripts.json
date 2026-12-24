@@ -1,0 +1,7 @@
+{"voice": "af_heart", "speed": 0.97, "short": [
+ ["s_hook", "Near the top of some skyscrapers hangs a giant weight, and all it does is swing."],
+ ["s_sway", "Wind can rock a tall tower in a slow rhythm, a little more each time, like pushing a child on a swing."],
+ ["s_lag", "So engineers hang a huge weight inside, tuned to that same slow beat. When the tower leans one way, the weight lags behind."],
+ ["s_soak", "It drags against big shock absorbers, and they soak up the motion and turn it into heat."],
+ ["s_end", "One tower in Taipei hangs a six hundred and sixty ton ball. It can cut the swaying by up to forty percent."]],
+ "fx": [{"type": "hiss", "from": "s_hook", "to": "end", "f0": 90, "f1": 700, "gain": 0.06}, {"type": "hum", "from": "s_sway", "to": "s_soak", "f0": 48, "gain": 0.04}, {"type": "whine", "from": "s_lag", "to": "end", "f0": 95, "f1": 110, "gain": 0.012}]}

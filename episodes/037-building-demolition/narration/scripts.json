@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This tower will fall straight down, and gravity will do almost all of the work."
+  ],
+  [
+   "s_strip",
+   "First, crews strip the building down to its skeleton."
+  ],
+  [
+   "s_columns",
+   "A building stands on its columns. Break the right few, and the floors above have nothing under them."
+  ],
+  [
+   "s_order",
+   "So the columns go in order, a fraction of a second apart. The middle goes first."
+  ],
+  [
+   "s_pull",
+   "The falling middle pulls the outer walls inward, away from the neighbors."
+  ],
+  [
+   "s_plan",
+   "A few seconds of falling can take months of planning."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "ticks",
+   "from": "s_order",
+   "to": "s_pull",
+   "d0": 2.2,
+   "d1": 0,
+   "f0": 140,
+   "rate": 5,
+   "gain": 0.16
+  },
+  {
+   "type": "hiss",
+   "from": "s_pull",
+   "to": "end",
+   "d0": 0,
+   "d1": -1,
+   "f0": 90,
+   "f1": 900,
+   "gain": 0.13
+  }
+ ]
+}

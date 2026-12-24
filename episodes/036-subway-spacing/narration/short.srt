@@ -1,0 +1,35 @@
+1
+00:00:00,250 --> 00:00:03,396
+In a dark tunnel, the driver may not see the next train.
+
+2
+00:00:03,396 --> 00:00:04,858
+So the rails watch for it.
+
+3
+00:00:05,258 --> 00:00:07,236
+The track is split into sections.
+
+4
+00:00:07,236 --> 00:00:11,613
+A small electric current runs through the rails of each one, to a signal.
+
+5
+00:00:12,013 --> 00:00:17,322
+When a train rolls in, its steel wheels join the two rails, and the current takes the shortcut.
+
+6
+00:00:17,722 --> 00:00:22,124
+The signal loses its current, and that turns the light red for the train behind.
+
+7
+00:00:22,524 --> 00:00:24,664
+A broken rail does the same thing.
+
+8
+00:00:24,664 --> 00:00:26,930
+If something fails, it fails to red.
+
+9
+00:00:27,330 --> 00:00:32,117
+Newer trains also report by radio, so the safe gap can move along with them.

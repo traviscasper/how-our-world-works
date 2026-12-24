@@ -1,0 +1,47 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Where do escalator steps go when they disappear? Follow this yellow one."
+  ],
+  [
+   "s_chain",
+   "Under the floor, a motor turns a big toothed wheel, and the wheel pulls a chain of steps."
+  ],
+  [
+   "s_track",
+   "Every step rolls on two sets of wheels, on two separate tracks. The gap between those tracks keeps your step level."
+  ],
+  [
+   "s_flat",
+   "Near the top, the tracks level out, so the stairs melt into a flat floor."
+  ],
+  [
+   "s_under",
+   "Then the step rolls around the wheel and heads back down, upside down, right under your feet."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": -0.2,
+   "d1": 0,
+   "f0": 70,
+   "gain": 0.1
+  },
+  {
+   "type": "ticks",
+   "from": "s_chain",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 500,
+   "rate": 3,
+   "gain": 0.04
+  }
+ ]
+}

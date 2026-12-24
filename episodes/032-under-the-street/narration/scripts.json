@@ -1,0 +1,62 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "Under this street corner, there is a second city."
+  ],
+  [
+   "s_cable",
+   "Near the top are the cables. Power, phone, and internet, threaded through pipes of their own."
+  ],
+  [
+   "s_water",
+   "A little deeper is the drinking water. It is under pressure, so it can even run uphill."
+  ],
+  [
+   "s_gas",
+   "Gas often keeps to the other side of the street, away from the water."
+  ],
+  [
+   "s_sewer",
+   "Deepest of all is usually the sewer. It has no pressure, only gravity, so every pipe has to lean downhill."
+  ],
+  [
+   "s_paint",
+   "So before anyone digs, crews paint the street. Each color marks a different pipe."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_cable",
+   "to": "s_water",
+   "d0": 0,
+   "d1": 0,
+   "f0": 60,
+   "gain": 0.05
+  },
+  {
+   "type": "bubbles",
+   "from": "s_water",
+   "to": "s_gas",
+   "d0": 0,
+   "d1": 0,
+   "f0": 200,
+   "f1": 400,
+   "rate": 6,
+   "gain": 0.05
+  },
+  {
+   "type": "hiss",
+   "from": "s_paint",
+   "to": "end",
+   "d0": 0.8,
+   "d1": -0.6,
+   "f0": 2500,
+   "f1": 6000,
+   "gain": 0.04
+  }
+ ]
+}

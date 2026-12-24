@@ -1,0 +1,8 @@
+{
+ "number": 31,
+ "title": "Why a skyscraper hangs a giant weight near its top",
+ "spec": "spec.json",
+ "models": {
+  "machine": "skyscraper-damper.glb"
+ }
+}

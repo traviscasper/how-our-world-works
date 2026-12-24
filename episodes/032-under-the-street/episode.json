@@ -1,0 +1,8 @@
+{
+ "number": 32,
+ "title": "What is under one street corner",
+ "spec": "spec.json",
+ "models": {
+  "machine": "under-the-street.glb"
+ }
+}

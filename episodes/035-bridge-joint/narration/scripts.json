@@ -1,0 +1,54 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "This bridge is longer in summer than it is in winter."
+  ],
+  [
+   "s_grow",
+   "Steel swells a tiny bit as it warms. But bridges are long. A thousand feet of steel can grow almost eight inches, between a freezing day and a hot one."
+  ],
+  [
+   "s_trap",
+   "Lock both ends in place, and it has nowhere to go. It would bend, or break its own supports."
+  ],
+  [
+   "s_slide",
+   "So one end is held, and the other end rests on a bearing that can slide."
+  ],
+  [
+   "s_finger",
+   "And in the road, steel fingers fit between each other. The gap opens and closes, and your tires roll right over it."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "whine",
+   "from": "s_trap",
+   "to": "s_slide",
+   "d0": 1.6,
+   "d1": -0.2,
+   "f0": 70,
+   "f1": 130,
+   "gain": 0.05
+  },
+  {
+   "type": "thump",
+   "from": "s_finger",
+   "to": "end",
+   "d0": 4.6,
+   "f0": 80,
+   "gain": 0.14
+  },
+  {
+   "type": "thump",
+   "from": "s_finger",
+   "to": "end",
+   "d0": 4.85,
+   "f0": 80,
+   "gain": 0.14
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "number": 30,
+ "title": "Where an escalator\u2019s steps go",
+ "spec": "spec.json",
+ "models": {
+  "machine": "escalator.glb"
+ }
+}

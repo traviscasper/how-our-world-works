@@ -1,0 +1,27 @@
+1
+00:00:00,250 --> 00:00:04,982
+Near the top of some skyscrapers hangs a giant weight, and all it does is swing.
+
+2
+00:00:05,382 --> 00:00:11,344
+Wind can rock a tall tower in a slow rhythm, a little more each time, like pushing a child on a swing.
+
+3
+00:00:11,744 --> 00:00:16,340
+So engineers hang a huge weight inside, tuned to that same slow beat.
+
+4
+00:00:16,340 --> 00:00:19,871
+When the tower leans one way, the weight lags behind.
+
+5
+00:00:20,271 --> 00:00:25,177
+It drags against big shock absorbers, and they soak up the motion and turn it into heat.
+
+6
+00:00:25,577 --> 00:00:29,436
+One tower in Taipei hangs a six hundred and sixty ton ball.
+
+7
+00:00:29,436 --> 00:00:32,445
+It can cut the swaying by up to forty percent.
