@@ -1,0 +1,8 @@
+{
+ "number": 70,
+ "title": "How an elevator to space could work",
+ "spec": "spec.json",
+ "models": {
+  "machine": "space-elevator.glb"
+ }
+}

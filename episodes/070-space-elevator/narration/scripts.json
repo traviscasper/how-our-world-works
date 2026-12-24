@@ -1,0 +1,41 @@
+{
+ "voice": "af_heart",
+ "speed": 0.97,
+ "short": [
+  [
+   "s_hook",
+   "What if you could take an elevator to space?"
+  ],
+  [
+   "s_orbit",
+   "About twenty two thousand miles up, a satellite circles once a day. So it stays above one spot."
+  ],
+  [
+   "s_cable",
+   "From there, lower a cable to the ground. And run another one outward, with a weight on the end."
+  ],
+  [
+   "s_pull",
+   "Gravity pulls the bottom down. The spinning Earth flings the top away. So the cable stays tight."
+  ],
+  [
+   "s_climb",
+   "Electric cars could climb it. The ride would take about a week."
+  ],
+  [
+   "s_but",
+   "There is one big problem. Nobody can make a long cable strong enough. Not yet."
+  ]
+ ],
+ "fx": [
+  {
+   "type": "hum",
+   "from": "s_hook",
+   "to": "end",
+   "d0": 0,
+   "d1": 0,
+   "f0": 60,
+   "gain": 0.05
+  }
+ ]
+}

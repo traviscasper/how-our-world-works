@@ -1,0 +1,51 @@
+1
+00:00:00,250 --> 00:00:02,300
+What if you could take an elevator to space?
+
+2
+00:00:02,699 --> 00:00:06,908
+About twenty two thousand miles up, a satellite circles once a day.
+
+3
+00:00:06,908 --> 00:00:08,605
+So it stays above one spot.
+
+4
+00:00:09,005 --> 00:00:11,246
+From there, lower a cable to the ground.
+
+5
+00:00:11,246 --> 00:00:14,272
+And run another one outward, with a weight on the end.
+
+6
+00:00:14,672 --> 00:00:16,503
+Gravity pulls the bottom down.
+
+7
+00:00:16,503 --> 00:00:18,884
+The spinning Earth flings the top away.
+
+8
+00:00:18,884 --> 00:00:20,411
+So the cable stays tight.
+
+9
+00:00:20,811 --> 00:00:22,398
+Electric cars could climb it.
+
+10
+00:00:22,398 --> 00:00:24,205
+The ride would take about a week.
+
+11
+00:00:24,605 --> 00:00:26,223
+There is one big problem.
+
+12
+00:00:26,223 --> 00:00:29,007
+Nobody can make a long cable strong enough.
+
+13
+00:00:29,007 --> 00:00:29,525
+Not yet.
