@@ -1,0 +1,7 @@
+node_modules
+/build/*
+!/build/voice/
+!/build/queue.sh
+__pycache__
+site/work/
+site/public/video/
